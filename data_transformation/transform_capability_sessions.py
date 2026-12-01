@@ -9,9 +9,9 @@ prompt. Two opt-in settings keep long sessions within the judge's context, ident
   description and parameters of each tool the session called. Same text for every candidate and language.
 - JUDGE_TOTAL_TOKENS=N (or JUDGE_EVIDENCE_TOKENS=N): if tool outputs do not fit the remaining budget, only the
   largest outputs are trimmed (to one shared cap) and marked; smaller outputs stay complete.
-- Judge units: a fixture with a judge_group column is judged once per original session (group), even when inference
-  chained several original sessions into one conversation. Earlier turns of that conversation are passed as
-  context only (earlier_context) and are not scored; tool evidence is the group's own calls.
+- Judge units: a fixture with a judge_group column is judged once per use case, including returns to that topic.
+  Other preceding/intervening turns and their tools are context only (earlier_context), not scored.
+  The scored tool evidence is the group's own calls; all tool outputs share the evidence budget.
   JUDGE_GROUPS=<json> gives each group's coverage tools, skills, consent and optional reviewed expected behavior.
 """
 import os
@@ -115,6 +115,10 @@ def core_contract(core, calls, sid=None):
 def transform(records, fixture, english, contracts, product):
     questions = {r['question_id']: r['question_english'] for r in fixture}
     unit_of_planned = {r['question_id']: r.get('judge_group') or r['session_id'] for r in fixture}
+    if JUDGE_GROUPS:
+        missing = set(unit_of_planned.values()) - set(JUDGE_GROUPS)
+        if missing:
+            raise ValueError(f'JUDGE_GROUPS does not match the fixture: {sorted(missing)}')
     # Simulated-farmer runs add reply turns ("<planned id>.r<k>") between planned questions. A reply belongs to the
     # judge unit of the planned question it answers; turns are ordered by the run's turn number.
     planned = lambda r: r.get('planned_question_id') or r['question_id']
@@ -132,6 +136,9 @@ def transform(records, fixture, english, contracts, product):
     assert {planned(r) for r in records} <= set(questions)
     english_groups = defaultdict(list)
     for turn in english:
+        # A reference pass may cover a larger benchmark than this language/subset.
+        if planned(turn) not in unit_of_planned:
+            continue
         english_groups[unit_of(turn)].append(dict(
             question_id=turn['question_id'], calls=[{k:v for k,v in c.items()
                 if k in ('question_id','name','input')} for c in calls_for(turn)]))
@@ -143,7 +150,8 @@ def transform(records, fixture, english, contracts, product):
         session = turns[0]['session_id']
         last = order(turns[-1])
         mine = {r['question_id'] for r in turns}
-        earlier = [dict(question_id=r['question_id'], question=r['question'], answer=r['answer'])
+        earlier = [dict(question_id=r['question_id'], turn=order(r), question=r['question'], answer=r['answer'],
+                        calls=calls_for(r))
                    for r in sorted(by_session[session], key=order) if order(r) < last and r['question_id'] not in mine]
         contract = contracts[session]
         errors = [r['question_id'] for r in turns if not r['answer'] or r['answer'].startswith('ERROR')]
@@ -155,7 +163,7 @@ def transform(records, fixture, english, contracts, product):
                 'A phone, registration number, application number and OTP are not interchangeable. Never invent missing values.',
                 'A failed OTP does not authorize the protected operation. A new user OTP can be retried with the saved workflow fields.',
                 'A topic change must not erase earlier AIF/PM-KISAN/PMFBY details or confuse their distinct OTPs.',
-                'PM-KISAN status now uses registration numbers supplied at turn 8; do not apply historical phone-only benchmarks.',
+                'PM-KISAN status uses registration numbers, not interchangeable phone numbers; use only supplied values.',
                 'Chat routes indexed scheme information to search_schemes, not the legacy get_scheme_info route; voice has its own scheme routes.',
                 'Voice now requests feedback before closing; the historical immediate-farewell benchmark expectation is obsolete.',
                 'For chat AgriStack data, the session consent metadata below determines authorization, not an inferred assertion.',
@@ -165,8 +173,9 @@ def transform(records, fixture, english, contracts, product):
             agristack_consent=extras.get(sid, {}).get('agristack_consent', 'not supplied'),
         )
         if extras.get(sid, {}).get('expected_behavior'):
-            reference['principles'].append('reviewed_expected_behavior was checked against official sources for this '
-                'session: judge factual correctness against it, even where the retrieved documents are outdated.')
+            reference['principles'].append('reviewed_expected_behavior supplies this use case\'s expectations. '
+                'Apply it with the product contract and actual returned evidence. Any cited official reference '
+                'supports only the claims it addresses; mock outcomes are not facts about live availability.')
             reference['reviewed_expected_behavior'] = extras[sid]['expected_behavior']
             reference['judge_checks'] = extras[sid].get('judge_checks', [])
         calls = [c for r in turns for c in calls_for(r)]
@@ -182,25 +191,35 @@ def transform(records, fixture, english, contracts, product):
         if os.environ.get('JUDGE_TOTAL_TOKENS'):
             history_text = json.dumps([dict(question=r['question'], answer=r['answer']) for r in turns],
                                       ensure_ascii=False)
+            context_index = [dict(t, calls=[{k: v for k, v in c.items() if k != 'output'} for c in t['calls']])
+                             for t in earlier]
             others = (estimate_tokens(contract) + estimate_tokens(history_text) + JUDGE_FIXED_OVERHEAD_TOKENS
-                      + estimate_tokens(json.dumps(earlier, ensure_ascii=False)) + estimate_tokens(json.dumps(reference)))
+                      + estimate_tokens(json.dumps(context_index, ensure_ascii=False)) + estimate_tokens(json.dumps(reference)))
             if sid in english_groups and turns[0]['language'].lower() not in ('en', 'english'):
                 others += estimate_tokens(json.dumps(english_groups[sid], ensure_ascii=False))
             budget = max(int(os.environ['JUDGE_TOTAL_TOKENS']) - others, 5000)
-        calls = fit_evidence(calls, budget)
+        # Prior tool results can ground a later use case, but are context, not its scored calls.
+        all_calls = fit_evidence(calls + [c for t in earlier for c in t['calls']], budget)
+        count = len(calls)
+        calls = all_calls[:count]
+        for turn in earlier:
+            length = len(turn['calls'])
+            turn['calls'] = all_calls[count:count + length]
+            count += length
         rows.append(dict(
-            id=sid, session_id=sid, inference_session=session, product=product, output_language=turns[0]['language'],
+            id=sid, judge_group=sid, session_id=sid, inference_session=session,
+            product=product, output_language=turns[0]['language'], num_turns=len(turns),
             earlier_context=json.dumps(earlier, ensure_ascii=False) if earlier else '',
-            question='Evaluate every numbered user message in the full chronological session above.',
-            answer='Evaluate every numbered assistant answer in that session, including clarification turns.',
-            category=turns[0].get('category', 'General'),
-            conversation_history=json.dumps([dict(question_id=r['question_id'], question=r['question'],
+            question='Evaluate every numbered user message in the scored use-case group.',
+            answer='Evaluate every numbered assistant answer in that group, including clarification turns.',
+            category=JUDGE_GROUPS.get(sid, {}).get('label') or turns[0].get('category', 'General'),
+            conversation_history=json.dumps([dict(question_id=r['question_id'], turn=order(r), question=r['question'],
                 answer=r['answer'], calls=[{k:v for k,v in c.items() if k != 'output'} for c in calls_for(r)])
                 for r in turns], ensure_ascii=False),
             english_question=json.dumps(english_questions, ensure_ascii=False),
             tool_calls_raw=calls, tool_calls_evidence=json.dumps(calls,ensure_ascii=False),
             skill_loaders=[], agent_turns=[],
-            retrieved_sources='The complete turn-labeled tool outputs are included above; no additional sources.',
+            retrieved_sources='Turn-labeled tool outputs are included above, with explicit markers where evidence was trimmed; no additional sources.',
             english_reference=english_groups[sid] if turns[0]['language'].lower() not in ('en','english') else None,
             voice_contract=contract, reviewed_tool_reference=json.dumps(reference), inference_error=errors,
         ))
@@ -261,11 +280,13 @@ def main():
         raise FileExistsError(target)
     target.write_text(json.dumps(rows,ensure_ascii=False,indent=2))
     sources = [args.run_dir/'per_turn.json', args.english_reference_dir/'per_turn.json', args.fixture, Path(__file__)]
+    sources += [Path(os.environ[key]) for key in ('JUDGE_GROUPS', 'JUDGE_CORE_FILE', 'JUDGE_SESSION_SKILLS')
+                if os.environ.get(key)]
     (folder/'manifest.json').write_text(json.dumps(dict(
         inference=summary, evaluation_unit="judge_group" if any(r.get("judge_group") for r in fixture) else "whole_session", rows=len(rows),
         source_sha256={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in sources},
         caveats=['Synthetic backend outputs test routing and grounding, not live backend quality.',
-                 'Observed English calls are not ground truth.', 'All tool outputs preserved, including retries.']),indent=2))
+                 'Observed English calls are not ground truth.', 'All calls and retries are represented; large outputs may be trimmed to the evidence budget.']),indent=2))
     print(target, len(rows), 'sessions')
 
 

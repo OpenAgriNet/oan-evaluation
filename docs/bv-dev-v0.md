@@ -7,16 +7,18 @@ to compare; never point write/OTP workflows at real farmer services.
 
 ## Benchmark
 
+Start with the [question structure and inference guide](../data/combined_20261123/README.md).
+
 `data/combined_20261123/text.csv` contains 527 questions in 208 conversations,
-judged as 263 original units in 13 languages. Source counts:
+judged as 303 use-case groups in 13 languages. Source counts:
 
 | Source | Questions | Judge units |
 |---|---:|---:|
-| current-long | 120 | 60 |
-| current-short | 53 | 17 |
-| mined regression cases | 91 | 39 |
-| full benchmark without overlap | 211 | 141 |
-| FFS | 52 | 6 |
+| current-long | 120 | 70 |
+| current-short | 53 | 28 |
+| mined regression cases | 91 | 48 |
+| full benchmark without overlap | 211 | 150 |
+| FFS | 52 | 7 |
 
 Every multi-question conversation uses the simulated farmer in `sim_specs.json`.
 Its `user_messages` are sent in order; `facts` provide replies to extra questions.
@@ -42,7 +44,8 @@ python -m pytest -q data_transformation/test_capability_sessions.py \
   mock_server/beckn_search_proxy/test_current_status.py \
   mock_server/beckn_search_proxy/test_khc_discovery.py \
   mock_server/beckn_search_proxy/test_pmfby_contract.py \
-  mock_server/ffs_mock/test_mock_ffs.py mock_server/capability_aux/test_geocodes.py
+  mock_server/ffs_mock/test_mock_ffs.py \
+  data/combined_20261123/test_judge_plan.py mock_server/capability_aux/test_geocodes.py
 ```
 
 Rebuilding is local and uses the included source fixtures and translation cache;
@@ -64,7 +67,7 @@ python -m mock_server.ffs_mock.mock_ffs 17920
 
 FFS is always synthetic and never forwards. Its fake Backend is bundled locally,
 including the fixture AES key/IV, OTP, land records, stock and booking responses.
-The benchmark uses farmer ID `99000000001`, state 24, OTP `246810`; the unregistered
+The original scenarios use farmer ID `99000000001`, state 24, OTP `246810`; the unregistered
 ID, wrong OTP/state and retailer-zero booking failure are deliberate test cases.
 Configure the product APIs' `FFS_BASE_URL=http://127.0.0.1:17920`,
 `FFS_ESA_KEY` as 32 `K` characters, and `FFS_ESA_IV` as 16 `I` characters.
@@ -136,6 +139,8 @@ python data/combined_20261123/compare_combined.py bv_v0 english hindi
 
 Outputs live under the chosen `run_*` directory and `data/models/`; keep them local.
 Partial judge output is preserved for inspection rather than silently overwritten.
+Use a fresh run label and judge prefix for this revision: historical 263-group
+and current 303-group averages have different scoring units.
 
 ## Data review
 

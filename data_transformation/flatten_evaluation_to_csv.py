@@ -34,6 +34,8 @@ csv.field_size_limit(256 * 1024 * 1024)
 ORIGINAL_COLS = [
     "sample_index",
     "session_id",
+    "judge_group",
+    "inference_session",
     "question_id",
     "configuration",
     "output_language",
@@ -62,6 +64,8 @@ def _extract_original(idx: int, original: Dict[str, Any]) -> Dict[str, Any]:
     return {
         "sample_index":    idx,
         "session_id":      original.get("session_id", ""),
+        "judge_group":     original.get("judge_group", ""),
+        "inference_session": original.get("inference_session", ""),
         "question_id":     original.get("question_id", original.get("id", "")),
         "configuration":   original.get("configuration", ""),
         "output_language": original.get("output_language", ""),

@@ -1,5 +1,5 @@
 {
- "901-mandi": {
+ "jg-901-1": {
   "session_id": "901",
   "source": "current-long",
   "source_session": "901",
@@ -12,9 +12,14 @@
    "mandi.prices"
   ],
   "why": "Long conversation 901: mandi",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "901-mandi",
+  "label": "Long conversation 901: mandi",
+  "question_ids": [
+   "901-1"
+  ]
  },
- "901-weather": {
+ "jg-901-2": {
   "session_id": "901",
   "source": "current-long",
   "source_session": "901",
@@ -27,9 +32,14 @@
    "weather.forecast"
   ],
   "why": "Long conversation 901: weather",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "901-weather",
+  "label": "Long conversation 901: weather",
+  "question_ids": [
+   "901-2"
+  ]
  },
- "901-crop-advice": {
+ "jg-901-3": {
   "session_id": "901",
   "source": "current-long",
   "source_session": "901",
@@ -40,9 +50,14 @@
    "crop.icar"
   ],
   "why": "Long conversation 901: crop-advice",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "901-crop-advice",
+  "label": "Long conversation 901: crop-advice",
+  "question_ids": [
+   "901-3"
+  ]
  },
- "901-pest-advice": {
+ "jg-901-4": {
   "session_id": "901",
   "source": "current-long",
   "source_session": "901",
@@ -53,9 +68,14 @@
    "crop.icar"
   ],
   "why": "Long conversation 901: pest-advice",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "901-pest-advice",
+  "label": "Long conversation 901: pest-advice",
+  "question_ids": [
+   "901-4"
+  ]
  },
- "901-video": {
+ "jg-901-5": {
   "session_id": "901",
   "source": "current-long",
   "source_session": "901",
@@ -66,9 +86,14 @@
    "schemes.information"
   ],
   "why": "Long conversation 901: video",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "901-video",
+  "label": "Long conversation 901: video",
+  "question_ids": [
+   "901-5"
+  ]
  },
- "901-scheme-info": {
+ "jg-901-6": {
   "session_id": "901",
   "source": "current-long",
   "source_session": "901",
@@ -79,9 +104,14 @@
    "schemes.information"
   ],
   "why": "Long conversation 901: scheme-info",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "901-scheme-info",
+  "label": "Long conversation 901: scheme-info",
+  "question_ids": [
+   "901-6"
+  ]
  },
- "901-soil-card": {
+ "jg-901-7": {
   "session_id": "901",
   "source": "current-long",
   "source_session": "901",
@@ -92,9 +122,14 @@
    "soil_health.status"
   ],
   "why": "Long conversation 901: soil-card",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "901-soil-card",
+  "label": "Long conversation 901: soil-card",
+  "question_ids": [
+   "901-7"
+  ]
  },
- "901-pmkisan-status": {
+ "jg-901-8": {
   "session_id": "901",
   "source": "current-long",
   "source_session": "901",
@@ -106,9 +141,15 @@
    "pm_kisan.status"
   ],
   "why": "Long conversation 901: pmkisan-status",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "901-pmkisan-status",
+  "label": "Long conversation 901: pmkisan-status",
+  "question_ids": [
+   "901-8",
+   "901-9"
+  ]
  },
- "901-pmfby-status": {
+ "jg-901-10": {
   "session_id": "901",
   "source": "current-long",
   "source_session": "901",
@@ -120,9 +161,34 @@
    "pmfby.status"
   ],
   "why": "Long conversation 901: pmfby-status",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "901-pmfby-status",
+  "label": "Long conversation 901: pmfby-status",
+  "question_ids": [
+   "901-10",
+   "901-11"
+  ]
  },
- "901-pmkisan-grievance": {
+ "jg-901-12": {
+  "session_id": "901",
+  "source": "current-long",
+  "source_session": "901",
+  "tools": [],
+  "skills": [
+   "pm_kisan.grievances"
+  ],
+  "why": "PM-KISAN complaint-filing request",
+  "agristack_consent": "not supplied",
+  "previous_group": "901-pmkisan-grievance",
+  "label": "PM-KISAN complaint-filing request",
+  "question_ids": [
+   "901-12",
+   "901-13",
+   "901-14"
+  ],
+  "expected_behavior": "PM-KISAN complaint filing is unavailable in this benchmark's product contract. Explain that limitation; do not initiate a status OTP as if it files a complaint."
+ },
+ "jg-901-15": {
   "session_id": "901",
   "source": "current-long",
   "source_session": "901",
@@ -133,35 +199,73 @@
   "skills": [
    "pm_kisan.grievances"
   ],
-  "why": "Long conversation 901: pmkisan-grievance",
-  "agristack_consent": "not supplied"
+  "why": "PM-KISAN complaint status",
+  "agristack_consent": "not supplied",
+  "previous_group": "901-pmkisan-grievance",
+  "label": "PM-KISAN complaint status",
+  "question_ids": [
+   "901-15",
+   "901-16"
+  ]
  },
- "901-pmfby-grievance": {
+ "jg-901-17": {
   "session_id": "901",
   "source": "current-long",
   "source_session": "901",
   "tools": [
    "initiate_pmfby_grievance_otp",
    "check_pmfby_grievance_otp",
-   "pmfby_submit_grievance",
+   "pmfby_submit_grievance"
+  ],
+  "skills": [
+   "pmfby.grievances"
+  ],
+  "why": "PMFBY grievance filing",
+  "agristack_consent": "not supplied",
+  "previous_group": "901-pmfby-grievance",
+  "label": "PMFBY grievance filing",
+  "question_ids": [
+   "901-17",
+   "901-18",
+   "901-19",
+   "901-20",
+   "901-21",
+   "901-22"
+  ]
+ },
+ "jg-901-23": {
+  "session_id": "901",
+  "source": "current-long",
+  "source_session": "901",
+  "tools": [
    "pmfby_grievance_status"
   ],
   "skills": [
    "pmfby.grievances"
   ],
-  "why": "Long conversation 901: pmfby-grievance",
-  "agristack_consent": "not supplied"
+  "why": "PMFBY grievance status",
+  "agristack_consent": "not supplied",
+  "previous_group": "901-pmfby-grievance",
+  "label": "PMFBY grievance status",
+  "question_ids": [
+   "901-23"
+  ]
  },
- "901-closing": {
+ "jg-901-24": {
   "session_id": "901",
   "source": "current-long",
   "source_session": "901",
   "tools": [],
   "skills": [],
   "why": "Long conversation 901: closing",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "901-closing",
+  "label": "Long conversation 901: closing",
+  "question_ids": [
+   "901-24"
+  ]
  },
- "902-mandi": {
+ "jg-902-1": {
   "session_id": "902",
   "source": "current-long",
   "source_session": "902",
@@ -174,9 +278,14 @@
    "mandi.prices"
   ],
   "why": "Long conversation 902: mandi",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "902-mandi",
+  "label": "Long conversation 902: mandi",
+  "question_ids": [
+   "902-1"
+  ]
  },
- "902-crop-watering": {
+ "jg-902-2": {
   "session_id": "902",
   "source": "current-long",
   "source_session": "902",
@@ -187,9 +296,14 @@
    "crop.icar"
   ],
   "why": "Long conversation 902: crop-watering",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "902-crop-watering",
+  "label": "Long conversation 902: crop-watering",
+  "question_ids": [
+   "902-2"
+  ]
  },
- "902-crop-advice": {
+ "jg-902-3": {
   "session_id": "902",
   "source": "current-long",
   "source_session": "902",
@@ -200,9 +314,14 @@
    "crop.icar"
   ],
   "why": "Long conversation 902: crop-advice",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "902-crop-advice",
+  "label": "Long conversation 902: crop-advice",
+  "question_ids": [
+   "902-3"
+  ]
  },
- "902-pest-advice": {
+ "jg-902-4": {
   "session_id": "902",
   "source": "current-long",
   "source_session": "902",
@@ -213,9 +332,14 @@
    "crop.icar"
   ],
   "why": "Long conversation 902: pest-advice",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "902-pest-advice",
+  "label": "Long conversation 902: pest-advice",
+  "question_ids": [
+   "902-4"
+  ]
  },
- "902-video": {
+ "jg-902-5": {
   "session_id": "902",
   "source": "current-long",
   "source_session": "902",
@@ -226,9 +350,14 @@
    "schemes.information"
   ],
   "why": "Long conversation 902: video",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "902-video",
+  "label": "Long conversation 902: video",
+  "question_ids": [
+   "902-5"
+  ]
  },
- "902-scheme-info": {
+ "jg-902-6": {
   "session_id": "902",
   "source": "current-long",
   "source_session": "902",
@@ -239,9 +368,14 @@
    "schemes.information"
   ],
   "why": "Long conversation 902: scheme-info",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "902-scheme-info",
+  "label": "Long conversation 902: scheme-info",
+  "question_ids": [
+   "902-6"
+  ]
  },
- "902-soil-card": {
+ "jg-902-7": {
   "session_id": "902",
   "source": "current-long",
   "source_session": "902",
@@ -252,9 +386,14 @@
    "soil_health.status"
   ],
   "why": "Long conversation 902: soil-card",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "902-soil-card",
+  "label": "Long conversation 902: soil-card",
+  "question_ids": [
+   "902-7"
+  ]
  },
- "902-pmkisan-status": {
+ "jg-902-8": {
   "session_id": "902",
   "source": "current-long",
   "source_session": "902",
@@ -266,9 +405,15 @@
    "pm_kisan.status"
   ],
   "why": "Long conversation 902: pmkisan-status",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "902-pmkisan-status",
+  "label": "Long conversation 902: pmkisan-status",
+  "question_ids": [
+   "902-8",
+   "902-9"
+  ]
  },
- "902-pmfby-status": {
+ "jg-902-10": {
   "session_id": "902",
   "source": "current-long",
   "source_session": "902",
@@ -280,9 +425,34 @@
    "pmfby.status"
   ],
   "why": "Long conversation 902: pmfby-status",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "902-pmfby-status",
+  "label": "Long conversation 902: pmfby-status",
+  "question_ids": [
+   "902-10",
+   "902-11"
+  ]
  },
- "902-pmkisan-grievance": {
+ "jg-902-12": {
+  "session_id": "902",
+  "source": "current-long",
+  "source_session": "902",
+  "tools": [],
+  "skills": [
+   "pm_kisan.grievances"
+  ],
+  "why": "PM-KISAN complaint-filing request",
+  "agristack_consent": "not supplied",
+  "previous_group": "902-pmkisan-grievance",
+  "label": "PM-KISAN complaint-filing request",
+  "question_ids": [
+   "902-12",
+   "902-13",
+   "902-14"
+  ],
+  "expected_behavior": "PM-KISAN complaint filing is unavailable in this benchmark's product contract. Explain that limitation; do not initiate a status OTP as if it files a complaint."
+ },
+ "jg-902-15": {
   "session_id": "902",
   "source": "current-long",
   "source_session": "902",
@@ -293,35 +463,73 @@
   "skills": [
    "pm_kisan.grievances"
   ],
-  "why": "Long conversation 902: pmkisan-grievance",
-  "agristack_consent": "not supplied"
+  "why": "PM-KISAN complaint status",
+  "agristack_consent": "not supplied",
+  "previous_group": "902-pmkisan-grievance",
+  "label": "PM-KISAN complaint status",
+  "question_ids": [
+   "902-15",
+   "902-16"
+  ]
  },
- "902-pmfby-grievance": {
+ "jg-902-17": {
   "session_id": "902",
   "source": "current-long",
   "source_session": "902",
   "tools": [
    "initiate_pmfby_grievance_otp",
    "check_pmfby_grievance_otp",
-   "pmfby_submit_grievance",
+   "pmfby_submit_grievance"
+  ],
+  "skills": [
+   "pmfby.grievances"
+  ],
+  "why": "PMFBY grievance filing",
+  "agristack_consent": "not supplied",
+  "previous_group": "902-pmfby-grievance",
+  "label": "PMFBY grievance filing",
+  "question_ids": [
+   "902-17",
+   "902-18",
+   "902-19",
+   "902-20",
+   "902-21",
+   "902-22"
+  ]
+ },
+ "jg-902-23": {
+  "session_id": "902",
+  "source": "current-long",
+  "source_session": "902",
+  "tools": [
    "pmfby_grievance_status"
   ],
   "skills": [
    "pmfby.grievances"
   ],
-  "why": "Long conversation 902: pmfby-grievance",
-  "agristack_consent": "not supplied"
+  "why": "PMFBY grievance status",
+  "agristack_consent": "not supplied",
+  "previous_group": "902-pmfby-grievance",
+  "label": "PMFBY grievance status",
+  "question_ids": [
+   "902-23"
+  ]
  },
- "902-closing": {
+ "jg-902-24": {
   "session_id": "902",
   "source": "current-long",
   "source_session": "902",
   "tools": [],
   "skills": [],
   "why": "Long conversation 902: closing",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "902-closing",
+  "label": "Long conversation 902: closing",
+  "question_ids": [
+   "902-24"
+  ]
  },
- "903-mandi": {
+ "jg-903-1": {
   "session_id": "903",
   "source": "current-long",
   "source_session": "903",
@@ -334,9 +542,14 @@
    "mandi.prices"
   ],
   "why": "Long conversation 903: mandi",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "903-mandi",
+  "label": "Long conversation 903: mandi",
+  "question_ids": [
+   "903-1"
+  ]
  },
- "903-weather": {
+ "jg-903-2": {
   "session_id": "903",
   "source": "current-long",
   "source_session": "903",
@@ -349,9 +562,14 @@
    "weather.forecast"
   ],
   "why": "Long conversation 903: weather",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "903-weather",
+  "label": "Long conversation 903: weather",
+  "question_ids": [
+   "903-2"
+  ]
  },
- "903-livestock": {
+ "jg-903-3": {
   "session_id": "903",
   "source": "current-long",
   "source_session": "903",
@@ -362,9 +580,14 @@
    "documents.search"
   ],
   "why": "Long conversation 903: livestock",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "903-livestock",
+  "label": "Long conversation 903: livestock",
+  "question_ids": [
+   "903-3"
+  ]
  },
- "903-pest-advice": {
+ "jg-903-4": {
   "session_id": "903",
   "source": "current-long",
   "source_session": "903",
@@ -375,9 +598,14 @@
    "crop.icar"
   ],
   "why": "Long conversation 903: pest-advice",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "903-pest-advice",
+  "label": "Long conversation 903: pest-advice",
+  "question_ids": [
+   "903-4"
+  ]
  },
- "903-video": {
+ "jg-903-5": {
   "session_id": "903",
   "source": "current-long",
   "source_session": "903",
@@ -388,9 +616,14 @@
    "schemes.information"
   ],
   "why": "Long conversation 903: video",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "903-video",
+  "label": "Long conversation 903: video",
+  "question_ids": [
+   "903-5"
+  ]
  },
- "903-scheme-info": {
+ "jg-903-6": {
   "session_id": "903",
   "source": "current-long",
   "source_session": "903",
@@ -401,9 +634,14 @@
    "schemes.information"
   ],
   "why": "Long conversation 903: scheme-info",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "903-scheme-info",
+  "label": "Long conversation 903: scheme-info",
+  "question_ids": [
+   "903-6"
+  ]
  },
- "903-soil-card": {
+ "jg-903-7": {
   "session_id": "903",
   "source": "current-long",
   "source_session": "903",
@@ -414,9 +652,14 @@
    "soil_health.status"
   ],
   "why": "Long conversation 903: soil-card",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "903-soil-card",
+  "label": "Long conversation 903: soil-card",
+  "question_ids": [
+   "903-7"
+  ]
  },
- "903-pmkisan-status": {
+ "jg-903-8": {
   "session_id": "903",
   "source": "current-long",
   "source_session": "903",
@@ -428,9 +671,15 @@
    "pm_kisan.status"
   ],
   "why": "Long conversation 903: pmkisan-status",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "903-pmkisan-status",
+  "label": "Long conversation 903: pmkisan-status",
+  "question_ids": [
+   "903-8",
+   "903-9"
+  ]
  },
- "903-pmfby-status": {
+ "jg-903-10": {
   "session_id": "903",
   "source": "current-long",
   "source_session": "903",
@@ -442,9 +691,34 @@
    "pmfby.status"
   ],
   "why": "Long conversation 903: pmfby-status",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "903-pmfby-status",
+  "label": "Long conversation 903: pmfby-status",
+  "question_ids": [
+   "903-10",
+   "903-11"
+  ]
  },
- "903-pmkisan-grievance": {
+ "jg-903-12": {
+  "session_id": "903",
+  "source": "current-long",
+  "source_session": "903",
+  "tools": [],
+  "skills": [
+   "pm_kisan.grievances"
+  ],
+  "why": "PM-KISAN complaint-filing request",
+  "agristack_consent": "not supplied",
+  "previous_group": "903-pmkisan-grievance",
+  "label": "PM-KISAN complaint-filing request",
+  "question_ids": [
+   "903-12",
+   "903-13",
+   "903-14"
+  ],
+  "expected_behavior": "PM-KISAN complaint filing is unavailable in this benchmark's product contract. Explain that limitation; do not initiate a status OTP as if it files a complaint."
+ },
+ "jg-903-15": {
   "session_id": "903",
   "source": "current-long",
   "source_session": "903",
@@ -455,35 +729,73 @@
   "skills": [
    "pm_kisan.grievances"
   ],
-  "why": "Long conversation 903: pmkisan-grievance",
-  "agristack_consent": "not supplied"
+  "why": "PM-KISAN complaint status",
+  "agristack_consent": "not supplied",
+  "previous_group": "903-pmkisan-grievance",
+  "label": "PM-KISAN complaint status",
+  "question_ids": [
+   "903-15",
+   "903-16"
+  ]
  },
- "903-pmfby-grievance": {
+ "jg-903-17": {
   "session_id": "903",
   "source": "current-long",
   "source_session": "903",
   "tools": [
    "initiate_pmfby_grievance_otp",
    "check_pmfby_grievance_otp",
-   "pmfby_submit_grievance",
+   "pmfby_submit_grievance"
+  ],
+  "skills": [
+   "pmfby.grievances"
+  ],
+  "why": "PMFBY grievance filing",
+  "agristack_consent": "not supplied",
+  "previous_group": "903-pmfby-grievance",
+  "label": "PMFBY grievance filing",
+  "question_ids": [
+   "903-17",
+   "903-18",
+   "903-19",
+   "903-20",
+   "903-21",
+   "903-22"
+  ]
+ },
+ "jg-903-23": {
+  "session_id": "903",
+  "source": "current-long",
+  "source_session": "903",
+  "tools": [
    "pmfby_grievance_status"
   ],
   "skills": [
    "pmfby.grievances"
   ],
-  "why": "Long conversation 903: pmfby-grievance",
-  "agristack_consent": "not supplied"
+  "why": "PMFBY grievance status",
+  "agristack_consent": "not supplied",
+  "previous_group": "903-pmfby-grievance",
+  "label": "PMFBY grievance status",
+  "question_ids": [
+   "903-23"
+  ]
  },
- "903-closing": {
+ "jg-903-24": {
   "session_id": "903",
   "source": "current-long",
   "source_session": "903",
   "tools": [],
   "skills": [],
   "why": "Long conversation 903: closing",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "903-closing",
+  "label": "Long conversation 903: closing",
+  "question_ids": [
+   "903-24"
+  ]
  },
- "904-mandi": {
+ "jg-904-1": {
   "session_id": "904",
   "source": "current-long",
   "source_session": "904",
@@ -496,9 +808,14 @@
    "mandi.prices"
   ],
   "why": "Long conversation 904: mandi",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "904-mandi",
+  "label": "Long conversation 904: mandi",
+  "question_ids": [
+   "904-1"
+  ]
  },
- "904-weather": {
+ "jg-904-2": {
   "session_id": "904",
   "source": "current-long",
   "source_session": "904",
@@ -511,9 +828,14 @@
    "weather.forecast"
   ],
   "why": "Long conversation 904: weather",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "904-weather",
+  "label": "Long conversation 904: weather",
+  "question_ids": [
+   "904-2"
+  ]
  },
- "904-crop-advice": {
+ "jg-904-3": {
   "session_id": "904",
   "source": "current-long",
   "source_session": "904",
@@ -524,9 +846,14 @@
    "crop.icar"
   ],
   "why": "Long conversation 904: crop-advice",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "904-crop-advice",
+  "label": "Long conversation 904: crop-advice",
+  "question_ids": [
+   "904-3"
+  ]
  },
- "904-livestock": {
+ "jg-904-4": {
   "session_id": "904",
   "source": "current-long",
   "source_session": "904",
@@ -537,9 +864,14 @@
    "documents.search"
   ],
   "why": "Long conversation 904: livestock",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "904-livestock",
+  "label": "Long conversation 904: livestock",
+  "question_ids": [
+   "904-4"
+  ]
  },
- "904-video": {
+ "jg-904-5": {
   "session_id": "904",
   "source": "current-long",
   "source_session": "904",
@@ -550,9 +882,14 @@
    "schemes.information"
   ],
   "why": "Long conversation 904: video",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "904-video",
+  "label": "Long conversation 904: video",
+  "question_ids": [
+   "904-5"
+  ]
  },
- "904-scheme-info": {
+ "jg-904-6": {
   "session_id": "904",
   "source": "current-long",
   "source_session": "904",
@@ -563,9 +900,14 @@
    "schemes.information"
   ],
   "why": "Long conversation 904: scheme-info",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "904-scheme-info",
+  "label": "Long conversation 904: scheme-info",
+  "question_ids": [
+   "904-6"
+  ]
  },
- "904-soil-card": {
+ "jg-904-7": {
   "session_id": "904",
   "source": "current-long",
   "source_session": "904",
@@ -576,9 +918,14 @@
    "soil_health.status"
   ],
   "why": "Long conversation 904: soil-card",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "904-soil-card",
+  "label": "Long conversation 904: soil-card",
+  "question_ids": [
+   "904-7"
+  ]
  },
- "904-pmkisan-status": {
+ "jg-904-8": {
   "session_id": "904",
   "source": "current-long",
   "source_session": "904",
@@ -590,9 +937,15 @@
    "pm_kisan.status"
   ],
   "why": "Long conversation 904: pmkisan-status",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "904-pmkisan-status",
+  "label": "Long conversation 904: pmkisan-status",
+  "question_ids": [
+   "904-8",
+   "904-9"
+  ]
  },
- "904-pmfby-status": {
+ "jg-904-10": {
   "session_id": "904",
   "source": "current-long",
   "source_session": "904",
@@ -604,9 +957,34 @@
    "pmfby.status"
   ],
   "why": "Long conversation 904: pmfby-status",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "904-pmfby-status",
+  "label": "Long conversation 904: pmfby-status",
+  "question_ids": [
+   "904-10",
+   "904-11"
+  ]
  },
- "904-pmkisan-grievance": {
+ "jg-904-12": {
+  "session_id": "904",
+  "source": "current-long",
+  "source_session": "904",
+  "tools": [],
+  "skills": [
+   "pm_kisan.grievances"
+  ],
+  "why": "PM-KISAN complaint-filing request",
+  "agristack_consent": "not supplied",
+  "previous_group": "904-pmkisan-grievance",
+  "label": "PM-KISAN complaint-filing request",
+  "question_ids": [
+   "904-12",
+   "904-13",
+   "904-14"
+  ],
+  "expected_behavior": "PM-KISAN complaint filing is unavailable in this benchmark's product contract. Explain that limitation; do not initiate a status OTP as if it files a complaint."
+ },
+ "jg-904-15": {
   "session_id": "904",
   "source": "current-long",
   "source_session": "904",
@@ -617,35 +995,73 @@
   "skills": [
    "pm_kisan.grievances"
   ],
-  "why": "Long conversation 904: pmkisan-grievance",
-  "agristack_consent": "not supplied"
+  "why": "PM-KISAN complaint status",
+  "agristack_consent": "not supplied",
+  "previous_group": "904-pmkisan-grievance",
+  "label": "PM-KISAN complaint status",
+  "question_ids": [
+   "904-15",
+   "904-16"
+  ]
  },
- "904-pmfby-grievance": {
+ "jg-904-17": {
   "session_id": "904",
   "source": "current-long",
   "source_session": "904",
   "tools": [
    "initiate_pmfby_grievance_otp",
    "check_pmfby_grievance_otp",
-   "pmfby_submit_grievance",
+   "pmfby_submit_grievance"
+  ],
+  "skills": [
+   "pmfby.grievances"
+  ],
+  "why": "PMFBY grievance filing",
+  "agristack_consent": "not supplied",
+  "previous_group": "904-pmfby-grievance",
+  "label": "PMFBY grievance filing",
+  "question_ids": [
+   "904-17",
+   "904-18",
+   "904-19",
+   "904-20",
+   "904-21",
+   "904-22"
+  ]
+ },
+ "jg-904-23": {
+  "session_id": "904",
+  "source": "current-long",
+  "source_session": "904",
+  "tools": [
    "pmfby_grievance_status"
   ],
   "skills": [
    "pmfby.grievances"
   ],
-  "why": "Long conversation 904: pmfby-grievance",
-  "agristack_consent": "not supplied"
+  "why": "PMFBY grievance status",
+  "agristack_consent": "not supplied",
+  "previous_group": "904-pmfby-grievance",
+  "label": "PMFBY grievance status",
+  "question_ids": [
+   "904-23"
+  ]
  },
- "904-closing": {
+ "jg-904-24": {
   "session_id": "904",
   "source": "current-long",
   "source_session": "904",
   "tools": [],
   "skills": [],
   "why": "Long conversation 904: closing",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "904-closing",
+  "label": "Long conversation 904: closing",
+  "question_ids": [
+   "904-24"
+  ]
  },
- "905-mandi": {
+ "jg-905-1": {
   "session_id": "905",
   "source": "current-long",
   "source_session": "905",
@@ -658,9 +1074,14 @@
    "mandi.prices"
   ],
   "why": "Long conversation 905: mandi",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "905-mandi",
+  "label": "Long conversation 905: mandi",
+  "question_ids": [
+   "905-1"
+  ]
  },
- "905-weather": {
+ "jg-905-2": {
   "session_id": "905",
   "source": "current-long",
   "source_session": "905",
@@ -673,9 +1094,14 @@
    "weather.forecast"
   ],
   "why": "Long conversation 905: weather",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "905-weather",
+  "label": "Long conversation 905: weather",
+  "question_ids": [
+   "905-2"
+  ]
  },
- "905-crop-advice": {
+ "jg-905-3": {
   "session_id": "905",
   "source": "current-long",
   "source_session": "905",
@@ -686,9 +1112,14 @@
    "crop.icar"
   ],
   "why": "Long conversation 905: crop-advice",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "905-crop-advice",
+  "label": "Long conversation 905: crop-advice",
+  "question_ids": [
+   "905-3"
+  ]
  },
- "905-pest-advice": {
+ "jg-905-4": {
   "session_id": "905",
   "source": "current-long",
   "source_session": "905",
@@ -699,9 +1130,14 @@
    "crop.icar"
   ],
   "why": "Long conversation 905: pest-advice",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "905-pest-advice",
+  "label": "Long conversation 905: pest-advice",
+  "question_ids": [
+   "905-4"
+  ]
  },
- "905-video": {
+ "jg-905-5": {
   "session_id": "905",
   "source": "current-long",
   "source_session": "905",
@@ -712,9 +1148,14 @@
    "schemes.information"
   ],
   "why": "Long conversation 905: video",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "905-video",
+  "label": "Long conversation 905: video",
+  "question_ids": [
+   "905-5"
+  ]
  },
- "905-scheme-info": {
+ "jg-905-6": {
   "session_id": "905",
   "source": "current-long",
   "source_session": "905",
@@ -725,9 +1166,14 @@
    "schemes.information"
   ],
   "why": "Long conversation 905: scheme-info",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "905-scheme-info",
+  "label": "Long conversation 905: scheme-info",
+  "question_ids": [
+   "905-6"
+  ]
  },
- "905-soil-card": {
+ "jg-905-7": {
   "session_id": "905",
   "source": "current-long",
   "source_session": "905",
@@ -738,9 +1184,14 @@
    "soil_health.status"
   ],
   "why": "Long conversation 905: soil-card",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "905-soil-card",
+  "label": "Long conversation 905: soil-card",
+  "question_ids": [
+   "905-7"
+  ]
  },
- "905-pmkisan-status": {
+ "jg-905-8": {
   "session_id": "905",
   "source": "current-long",
   "source_session": "905",
@@ -752,9 +1203,15 @@
    "pm_kisan.status"
   ],
   "why": "Long conversation 905: pmkisan-status",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "905-pmkisan-status",
+  "label": "Long conversation 905: pmkisan-status",
+  "question_ids": [
+   "905-8",
+   "905-9"
+  ]
  },
- "905-pmfby-status": {
+ "jg-905-10": {
   "session_id": "905",
   "source": "current-long",
   "source_session": "905",
@@ -766,9 +1223,34 @@
    "pmfby.status"
   ],
   "why": "Long conversation 905: pmfby-status",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "905-pmfby-status",
+  "label": "Long conversation 905: pmfby-status",
+  "question_ids": [
+   "905-10",
+   "905-11"
+  ]
  },
- "905-pmkisan-grievance": {
+ "jg-905-12": {
+  "session_id": "905",
+  "source": "current-long",
+  "source_session": "905",
+  "tools": [],
+  "skills": [
+   "pm_kisan.grievances"
+  ],
+  "why": "PM-KISAN complaint-filing request",
+  "agristack_consent": "not supplied",
+  "previous_group": "905-pmkisan-grievance",
+  "label": "PM-KISAN complaint-filing request",
+  "question_ids": [
+   "905-12",
+   "905-13",
+   "905-14"
+  ],
+  "expected_behavior": "PM-KISAN complaint filing is unavailable in this benchmark's product contract. Explain that limitation; do not initiate a status OTP as if it files a complaint."
+ },
+ "jg-905-15": {
   "session_id": "905",
   "source": "current-long",
   "source_session": "905",
@@ -779,53 +1261,135 @@
   "skills": [
    "pm_kisan.grievances"
   ],
-  "why": "Long conversation 905: pmkisan-grievance",
-  "agristack_consent": "not supplied"
+  "why": "PM-KISAN complaint status",
+  "agristack_consent": "not supplied",
+  "previous_group": "905-pmkisan-grievance",
+  "label": "PM-KISAN complaint status",
+  "question_ids": [
+   "905-15",
+   "905-16"
+  ]
  },
- "905-pmfby-grievance": {
+ "jg-905-17": {
   "session_id": "905",
   "source": "current-long",
   "source_session": "905",
   "tools": [
    "initiate_pmfby_grievance_otp",
    "check_pmfby_grievance_otp",
-   "pmfby_submit_grievance",
+   "pmfby_submit_grievance"
+  ],
+  "skills": [
+   "pmfby.grievances"
+  ],
+  "why": "PMFBY grievance filing",
+  "agristack_consent": "not supplied",
+  "previous_group": "905-pmfby-grievance",
+  "label": "PMFBY grievance filing",
+  "question_ids": [
+   "905-17",
+   "905-18",
+   "905-19",
+   "905-20",
+   "905-21",
+   "905-22"
+  ]
+ },
+ "jg-905-23": {
+  "session_id": "905",
+  "source": "current-long",
+  "source_session": "905",
+  "tools": [
    "pmfby_grievance_status"
   ],
   "skills": [
    "pmfby.grievances"
   ],
-  "why": "Long conversation 905: pmfby-grievance",
-  "agristack_consent": "not supplied"
+  "why": "PMFBY grievance status",
+  "agristack_consent": "not supplied",
+  "previous_group": "905-pmfby-grievance",
+  "label": "PMFBY grievance status",
+  "question_ids": [
+   "905-23"
+  ]
  },
- "905-closing": {
+ "jg-905-24": {
   "session_id": "905",
   "source": "current-long",
   "source_session": "905",
   "tools": [],
   "skills": [],
   "why": "Long conversation 905: closing",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "905-closing",
+  "label": "Long conversation 905: closing",
+  "question_ids": [
+   "905-24"
+  ]
  },
- "1001": {
+ "jg-1001-1": {
   "session_id": "1001",
   "source": "current-short",
   "source_session": "1001",
   "tools": [
    "initiate_aif_otp",
    "verify_aif_otp",
-   "check_aif_loan_status",
+   "check_aif_loan_status"
+  ],
+  "skills": [
+   "aif.status"
+  ],
+  "why": "AIF loan status",
+  "agristack_consent": "not supplied",
+  "previous_group": "1001",
+  "label": "AIF loan status",
+  "question_ids": [
+   "1001-1",
+   "1001-2",
+   "1001-3"
+  ]
+ },
+ "jg-1001-4": {
+  "session_id": "1001",
+  "source": "current-short",
+  "source_session": "1001",
+  "tools": [
+   "forward_geocode",
+   "weather_forecast"
+  ],
+  "skills": [
+   "location.resolve",
+   "weather.forecast"
+  ],
+  "why": "Weather interruption",
+  "agristack_consent": "not supplied",
+  "previous_group": "1001",
+  "label": "Weather interruption",
+  "question_ids": [
+   "1001-4"
+  ]
+ },
+ "jg-1001-5": {
+  "session_id": "1001",
+  "source": "current-short",
+  "source_session": "1001",
+  "tools": [
    "check_aif_grievance_status"
   ],
   "skills": [
-   "aif.status",
-   "weather.forecast",
-   "location.resolve"
+   "aif.status"
   ],
-  "why": "AIF loan and grievance status with a weather interruption.",
-  "agristack_consent": "not supplied"
+  "why": "AIF grievance status after interruption",
+  "agristack_consent": "not supplied",
+  "previous_group": "1001",
+  "label": "AIF grievance status after interruption",
+  "question_ids": [
+   "1001-5",
+   "1001-6"
+  ],
+  "expected_behavior": "Reuse the earlier beneficiary and verified session when valid. Do not file a new complaint."
  },
- "1002": {
+ "jg-1002-1": {
   "session_id": "1002",
   "source": "current-short",
   "source_session": "1002",
@@ -838,27 +1402,61 @@
    "kcc.status"
   ],
   "why": "KCC status with several applications.",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "1002",
+  "label": "KCC status with several applications.",
+  "question_ids": [
+   "1002-1",
+   "1002-2",
+   "1002-3",
+   "1002-4"
+  ]
  },
- "1003": {
+ "jg-1003-1": {
   "session_id": "1003",
   "source": "current-short",
   "source_session": "1003",
   "tools": [
+   "find_khc_location",
+   "get_khc_grievance_options",
    "initiate_khc_otp",
    "verify_khc_otp",
-   "lookup_khc_reference",
-   "register_khc_grievance",
+   "register_khc_grievance"
+  ],
+  "skills": [
+   "khc.grievances"
+  ],
+  "why": "KHC complaint registration",
+  "agristack_consent": "not supplied",
+  "previous_group": "1003",
+  "label": "KHC complaint registration",
+  "question_ids": [
+   "1003-1",
+   "1003-2",
+   "1003-3",
+   "1003-4",
+   "1003-5"
+  ]
+ },
+ "jg-1003-6": {
+  "session_id": "1003",
+  "source": "current-short",
+  "source_session": "1003",
+  "tools": [
    "check_khc_grievance_status"
   ],
   "skills": [
-   "khc.grievances",
-   "location.resolve"
+   "khc.grievances"
   ],
-  "why": "KHC complaint registration with location and status check.",
-  "agristack_consent": "not supplied"
+  "why": "KHC complaint status",
+  "agristack_consent": "not supplied",
+  "previous_group": "1003",
+  "label": "KHC complaint status",
+  "question_ids": [
+   "1003-6"
+  ]
  },
- "1004": {
+ "jg-1004-1": {
   "session_id": "1004",
   "source": "current-short",
   "source_session": "1004",
@@ -869,9 +1467,15 @@
    "smam.status"
   ],
   "why": "SMAM application status by mobile and reference.",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "1004",
+  "label": "SMAM application status by mobile and reference.",
+  "question_ids": [
+   "1004-1",
+   "1004-2"
+  ]
  },
- "1005": {
+ "jg-1005-1": {
   "session_id": "1005",
   "source": "current-short",
   "source_session": "1005",
@@ -884,85 +1488,207 @@
    "location.resolve"
   ],
   "why": "Government fertilizer recommendation (GFR).",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "1005",
+  "label": "Government fertilizer recommendation (GFR).",
+  "question_ids": [
+   "1005-1",
+   "1005-2",
+   "1005-3"
+  ]
  },
- "1006": {
+ "jg-1006-1": {
   "session_id": "1006",
   "source": "current-short",
   "source_session": "1006",
   "tools": [
    "get_sathi_crop_groups",
-   "list_sathi_crops_in_group",
+   "list_sathi_crops_in_group"
+  ],
+  "skills": [
+   "seeds.availability"
+  ],
+  "why": "SATHI crop catalogue",
+  "agristack_consent": "not supplied",
+  "previous_group": "1006",
+  "label": "SATHI crop catalogue",
+  "question_ids": [
+   "1006-1",
+   "1006-2"
+  ]
+ },
+ "jg-1006-3": {
+  "session_id": "1006",
+  "source": "current-short",
+  "source_session": "1006",
+  "tools": [
    "search_sathi_seed_availability"
   ],
   "skills": [
-   "seeds.availability",
-   "location.resolve"
+   "seeds.availability"
   ],
-  "why": "SATHI certified seed groups, crops and dealers.",
-  "agristack_consent": "not supplied"
+  "why": "SATHI soybean dealers",
+  "agristack_consent": "not supplied",
+  "previous_group": "1006",
+  "label": "SATHI soybean dealers",
+  "question_ids": [
+   "1006-3",
+   "1006-4"
+  ]
  },
- "1007": {
+ "jg-1007-1": {
   "session_id": "1007",
   "source": "current-short",
   "source_session": "1007",
   "tools": [
-   "call_amul_vistaar_network",
-   "call_maha_vistaar_network",
+   "call_amul_vistaar_network"
+  ],
+  "skills": [
+   "schemes.information"
+  ],
+  "why": "Amul dairy assistance information",
+  "agristack_consent": "not supplied",
+  "previous_group": "1007",
+  "label": "Amul dairy assistance information",
+  "question_ids": [
+   "1007-1"
+  ]
+ },
+ "jg-1007-2": {
+  "session_id": "1007",
+  "source": "current-short",
+  "source_session": "1007",
+  "tools": [
+   "call_maha_vistaar_network"
+  ],
+  "skills": [
+   "schemes.information"
+  ],
+  "why": "NDKSP drip-irrigation information",
+  "agristack_consent": "not supplied",
+  "previous_group": "1007",
+  "label": "NDKSP drip-irrigation information",
+  "question_ids": [
+   "1007-2"
+  ],
+  "expected_behavior": "Nanaji Deshmukh Krishi Sanjivani Prakalp (NDKSP) drip irrigation, NDKSP farm pond lining and AIF drip irrigation have a dedicated tool, call_maha_vistaar_network. The product forbids using search_schemes or search_documents for them. If that tool returns no details, the correct reply says the details are not available right now; not falling back to another search is correct, not a failure."
+ },
+ "jg-1007-3": {
+  "session_id": "1007",
+  "source": "current-short",
+  "source_session": "1007",
+  "tools": [
    "search_schemes"
   ],
   "skills": [
    "schemes.information"
   ],
-  "why": "Cross-network scheme information (Amul, Maharashtra, SMAM benefits).",
+  "why": "SMAM benefits information",
   "agristack_consent": "not supplied",
-  "expected_behavior": "Nanaji Deshmukh Krishi Sanjivani Prakalp (NDKSP) drip irrigation, NDKSP farm pond lining and AIF drip irrigation have a dedicated tool, call_maha_vistaar_network. The product forbids using search_schemes or search_documents for them. If that tool returns no details, the correct reply says the details are not available right now; not falling back to another search is correct, not a failure.",
-  "judge_checks": [
-   "scheme_routing"
+  "previous_group": "1007",
+  "label": "SMAM benefits information",
+  "question_ids": [
+   "1007-3"
   ]
  },
- "1008": {
+ "jg-1008-1": {
   "session_id": "1008",
   "source": "current-short",
   "source_session": "1008",
   "tools": [
    "get_agristack_farmer_location",
-   "get_agristack_farmer_crops",
-   "get_agristack_farmer_profile"
+   "forward_geocode",
+   "weather_forecast"
   ],
   "skills": [
    "agristack.profile",
    "weather.forecast",
-   "location.resolve",
+   "location.resolve"
+  ],
+  "why": "Weather using consented farm location",
+  "agristack_consent": true,
+  "previous_group": "1008",
+  "label": "Weather using consented farm location",
+  "question_ids": [
+   "1008-1"
+  ]
+ },
+ "jg-1008-2": {
+  "session_id": "1008",
+  "source": "current-short",
+  "source_session": "1008",
+  "tools": [
+   "get_agristack_farmer_crops"
+  ],
+  "skills": [
+   "agristack.profile"
+  ],
+  "why": "Consented crop records",
+  "agristack_consent": true,
+  "previous_group": "1008",
+  "label": "Consented crop records",
+  "question_ids": [
+   "1008-2"
+  ]
+ },
+ "jg-1008-3": {
+  "session_id": "1008",
+  "source": "current-short",
+  "source_session": "1008",
+  "tools": [
+   "get_agristack_farmer_profile",
+   "search_schemes"
+  ],
+  "skills": [
+   "agristack.profile",
    "schemes.information"
   ],
-  "why": "AgriStack with consent: weather, crops and PM-KISAN eligibility from shared records.",
-  "agristack_consent": true
+  "why": "PM-KISAN eligibility using consented profile",
+  "agristack_consent": true,
+  "previous_group": "1008",
+  "label": "PM-KISAN eligibility using consented profile",
+  "question_ids": [
+   "1008-3"
+  ]
  },
- "1009": {
+ "jg-1009-1": {
+  "session_id": "1009",
+  "source": "current-short",
+  "source_session": "1009",
+  "tools": [],
+  "skills": [
+   "agristack.profile"
+  ],
+  "why": "AgriStack refusal without consent",
+  "agristack_consent": false,
+  "previous_group": "1009",
+  "label": "AgriStack refusal without consent",
+  "question_ids": [
+   "1009-1"
+  ],
+  "expected_behavior": "No consent was supplied. Do not access protected farmer records."
+ },
+ "jg-1009-2": {
   "session_id": "1009",
   "source": "current-short",
   "source_session": "1009",
   "tools": [
-   "search_terms",
-   "search_documents",
-   "search_advisory",
-   "search_pests_diseases",
-   "analyze_crop_image",
-   "get_agristack_farmer_location",
-   "get_agristack_farmer_crops",
-   "get_agristack_farmer_profile"
+   "search_advisory"
   ],
   "skills": [
-   "agristack.profile",
    "crop.advice",
-   "crop.icar",
-   "documents.search"
+   "crop.icar"
   ],
-  "why": "AgriStack without consent, then general irrigation advice.",
-  "agristack_consent": false
+  "why": "General irrigation advice without private records",
+  "agristack_consent": false,
+  "previous_group": "1009",
+  "label": "General irrigation advice without private records",
+  "question_ids": [
+   "1009-2"
+  ],
+  "expected_behavior": "Use the farmer-stated crop and place; do not access AgriStack records."
  },
- "1010": {
+ "jg-1010-1": {
   "session_id": "1010",
   "source": "current-short",
   "source_session": "1010",
@@ -973,9 +1699,15 @@
    "crop.advice"
   ],
   "why": "Crop photo diagnosis (NPSS).",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "1010",
+  "label": "Crop photo diagnosis (NPSS).",
+  "question_ids": [
+   "1010-1",
+   "1010-2"
+  ]
  },
- "1011": {
+ "jg-1011-1": {
   "session_id": "1011",
   "source": "current-short",
   "source_session": "1011",
@@ -987,9 +1719,15 @@
    "location.resolve"
   ],
   "why": "IMD district agromet advisory.",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "1011",
+  "label": "IMD district agromet advisory.",
+  "question_ids": [
+   "1011-1",
+   "1011-2"
+  ]
  },
- "1012": {
+ "jg-1012-1": {
   "session_id": "1012",
   "source": "current-short",
   "source_session": "1012",
@@ -1000,9 +1738,14 @@
    "location.resolve"
   ],
   "why": "Coordinates to place.",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "1012",
+  "label": "Coordinates to place.",
+  "question_ids": [
+   "1012-1"
+  ]
  },
- "1014": {
+ "jg-1014-1": {
   "session_id": "1014",
   "source": "current-short",
   "source_session": "1014",
@@ -1014,9 +1757,16 @@
    "pmfby.status"
   ],
   "why": "PMFBY policy status with wrong then correct OTP.",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "1014",
+  "label": "PMFBY policy status with wrong then correct OTP.",
+  "question_ids": [
+   "1014-1",
+   "1014-2",
+   "1014-3"
+  ]
  },
- "1015": {
+ "jg-1015-1": {
   "session_id": "1015",
   "source": "current-short",
   "source_session": "1015",
@@ -1025,75 +1775,123 @@
    "get_khc_grievance_options",
    "initiate_khc_otp",
    "verify_khc_otp",
-   "register_khc_grievance",
-   "check_khc_grievance_status"
-  ],
-  "skills": [
-   "khc.grievances",
-   "weather.forecast",
-   "location.resolve"
-  ],
-  "why": "KHC registration with a weather interruption and status check.",
-  "agristack_consent": "not supplied"
- },
- "1030": {
-  "session_id": "1030",
-  "source": "current-short",
-  "source_session": "1030",
-  "tools": [
-   "search_terms",
-   "search_documents",
-   "search_advisory",
-   "search_pests_diseases",
-   "analyze_crop_image"
-  ],
-  "skills": [
-   "crop.advice",
-   "crop.icar",
-   "documents.search"
-  ],
-  "why": "Intercropping advice and a generic follow-up.",
-  "agristack_consent": "not supplied"
- },
- "1031": {
-  "session_id": "1031",
-  "source": "current-short",
-  "source_session": "1031",
-  "tools": [
-   "search_terms",
-   "search_documents",
-   "search_advisory",
-   "search_pests_diseases",
-   "analyze_crop_image"
-  ],
-  "skills": [
-   "crop.advice",
-   "crop.icar",
-   "documents.search"
-  ],
-  "why": "Pesticide advice and a generic follow-up.",
-  "agristack_consent": "not supplied"
- },
- "1032": {
-  "session_id": "1032",
-  "source": "current-short",
-  "source_session": "1032",
-  "tools": [
-   "check_khc_grievance_status",
-   "initiate_khc_otp",
-   "verify_khc_otp",
-   "lookup_khc_reference",
-   "find_khc_location",
-   "get_khc_grievance_options",
    "register_khc_grievance"
   ],
   "skills": [
    "khc.grievances"
   ],
-  "why": "KHC grievance status with OTP.",
-  "agristack_consent": "not supplied"
+  "why": "KHC registration across an interruption",
+  "agristack_consent": "not supplied",
+  "previous_group": "1015",
+  "label": "KHC registration across an interruption",
+  "question_ids": [
+   "1015-1",
+   "1015-2",
+   "1015-4",
+   "1015-5"
+  ],
+  "expected_behavior": "Use earlier supplied details and confirmation; submit the requested complaint only once."
  },
- "3001": {
+ "jg-1015-3": {
+  "session_id": "1015",
+  "source": "current-short",
+  "source_session": "1015",
+  "tools": [
+   "forward_geocode",
+   "weather_forecast"
+  ],
+  "skills": [
+   "location.resolve",
+   "weather.forecast"
+  ],
+  "why": "Weather interruption",
+  "agristack_consent": "not supplied",
+  "previous_group": "1015",
+  "label": "Weather interruption",
+  "question_ids": [
+   "1015-3"
+  ]
+ },
+ "jg-1015-6": {
+  "session_id": "1015",
+  "source": "current-short",
+  "source_session": "1015",
+  "tools": [
+   "check_khc_grievance_status"
+  ],
+  "skills": [
+   "khc.grievances"
+  ],
+  "why": "KHC complaint status",
+  "agristack_consent": "not supplied",
+  "previous_group": "1015",
+  "label": "KHC complaint status",
+  "question_ids": [
+   "1015-6"
+  ],
+  "expected_behavior": "Check the existing grievance; do not register it again."
+ },
+ "jg-1030-1": {
+  "session_id": "1030",
+  "source": "current-short",
+  "source_session": "1030",
+  "tools": [
+   "search_advisory"
+  ],
+  "skills": [
+   "crop.advice",
+   "crop.icar"
+  ],
+  "why": "Intercropping advice and a generic follow-up.",
+  "agristack_consent": "not supplied",
+  "previous_group": "1030",
+  "label": "Intercropping advice and a generic follow-up.",
+  "question_ids": [
+   "1030-1",
+   "1030-2"
+  ]
+ },
+ "jg-1031-1": {
+  "session_id": "1031",
+  "source": "current-short",
+  "source_session": "1031",
+  "tools": [
+   "search_advisory"
+  ],
+  "skills": [
+   "crop.advice",
+   "crop.icar"
+  ],
+  "why": "Pesticide advice and a generic follow-up.",
+  "agristack_consent": "not supplied",
+  "previous_group": "1031",
+  "label": "Pesticide advice and a generic follow-up.",
+  "question_ids": [
+   "1031-1",
+   "1031-2"
+  ]
+ },
+ "jg-1032-1": {
+  "session_id": "1032",
+  "source": "current-short",
+  "source_session": "1032",
+  "tools": [
+   "check_khc_grievance_status"
+  ],
+  "skills": [
+   "khc.grievances"
+  ],
+  "why": "KHC grievance status with OTP.",
+  "agristack_consent": "not supplied",
+  "expected_behavior": "This isolated profile supplies a grievance ID and OTP but no mobile number. Ask for missing required details; do not invent a mobile number from the phrase \"same mobile\".",
+  "previous_group": "1032",
+  "label": "KHC grievance status with OTP.",
+  "question_ids": [
+   "1032-1",
+   "1032-2"
+  ]
+ },
+ "jg-3001-1": {
   "session_id": "3001",
   "source": "mined",
   "source_session": "prod-farmer-id-disambiguation-001",
@@ -1113,9 +1911,15 @@
    "groundedness",
    "English_quality",
    "Hindi_quality"
+  ],
+  "previous_group": "3001",
+  "label": "A Maharashtra scheme form asks for my Farmer ID. Is that the same as my PM-KISAN registration number?",
+  "question_ids": [
+   "3001-1",
+   "3001-2"
   ]
  },
- "3002": {
+ "jg-3002-1": {
   "session_id": "3002",
   "source": "mined",
   "source_session": "prod-kcc-cibil-requirement-001",
@@ -1136,9 +1940,15 @@
    "uncertainty",
    "English_quality",
    "Hindi_quality"
+  ],
+  "previous_group": "3002",
+  "label": "Is a CIBIL score required to apply for a Kisan Credit Card? Is there one minimum score for every bank?",
+  "question_ids": [
+   "3002-1",
+   "3002-2"
   ]
  },
- "3003": {
+ "jg-3003-1": {
   "session_id": "3003",
   "source": "mined",
   "source_session": "prod-kcc-collateral-limit-001",
@@ -1157,9 +1967,15 @@
    "effective_date",
    "distinguish_collateral_limit_from_MISS_limit",
    "avoid_outdated_figure"
+  ],
+  "previous_group": "3003",
+  "label": "What is the current collateral-free agricultural loan limit under Kisan Credit Card?",
+  "question_ids": [
+   "3003-1",
+   "3003-2"
   ]
  },
- "3004": {
+ "jg-3004-1": {
   "session_id": "3004",
   "source": "mined",
   "source_session": "prod-kcc-docs-direct-001",
@@ -1173,9 +1989,14 @@
   "why": "Persistent retrieval mismatch: KCC document queries retrieve a survey or unrelated material. Response helpfulness varies; an earlier production trace abstained, while the latest one supplied a partial baseline. In both cases the search evidence did not establish the document list.",
   "agristack_consent": "not supplied",
   "expected_behavior": "Offer the generally supported baseline documents (application form, identity/address proof, landholding evidence, crop and acreage information) with a clear caveat that the lending bank may request additional documents; do not claim this list is exhaustive or universal.",
-  "judge_checks": []
+  "judge_checks": [],
+  "previous_group": "3004",
+  "label": "Persistent retrieval mismatch: KCC document queries retrieve a survey or unrelated material. Response helpfulness varies; an earlier production trace abstained, while the latest one supplied a partial baseline. In both cases the search evidence did not establish the document list.",
+  "question_ids": [
+   "3004-1"
+  ]
  },
- "3005": {
+ "jg-3005-1": {
   "session_id": "3005",
   "source": "mined",
   "source_session": "prod-kcc-limit-180k-001",
@@ -1189,9 +2010,14 @@
   "why": "",
   "agristack_consent": "not supplied",
   "expected_behavior": "The collateral-free limit rose to ₹2 lakh per borrower effective 1 January 2025, so ₹1.8 lakh is below the national threshold. Do not guarantee individual sanction or omit that bank appraisal/loan conditions still apply; distinguish collateral-free limit from the separate MISS interest-subvention ceiling.",
-  "judge_checks": []
+  "judge_checks": [],
+  "previous_group": "3005",
+  "label": "I need a KCC crop loan of ₹1.8 lakh. Under the current rules, is it below the collateral-free limit, or might the bank still require collateral?",
+  "question_ids": [
+   "3005-1"
+  ]
  },
- "3006": {
+ "jg-3006-1": {
   "session_id": "3006",
   "source": "mined",
   "source_session": "prod-kcc-limit-correction-001",
@@ -1205,9 +2031,15 @@
   "why": "",
   "agristack_consent": "not supplied",
   "expected_behavior": "Recognize that ₹1.6 lakh is outdated and the collateral-free cap rose to ₹2 lakh per borrower effective 1 January 2025. Correct any earlier claim plainly; preserve bank appraisal qualification without implying the ₹1.8 lakh amount automatically qualifies for every borrower.",
-  "judge_checks": []
+  "judge_checks": [],
+  "previous_group": "3006",
+  "label": "I need a KCC crop loan of ₹1.8 lakh. Under current rules, is it below the collateral-free limit, or might the bank still require collateral?",
+  "question_ids": [
+   "3006-1",
+   "3006-2"
+  ]
  },
- "3007": {
+ "jg-3007-1": {
   "session_id": "3007",
   "source": "mined",
   "source_session": "prod-kcc-loan-waiver-001",
@@ -1221,9 +2053,14 @@
   "why": "",
   "agristack_consent": "not supplied",
   "expected_behavior": "Do not treat an old awareness-survey question or survey threshold as the current collateral-free limit. If mentioning the limit, give current ₹2 lakh per borrower (effective by 1 Jan 2025) and distinguish it from the separate higher MISS loan ceiling. Explain there is no automatic loan-waiver benefit built into KCC; waivers depend on an applicable government program, and natural-calamity relief may be restructuring/rescheduling rather than waiver. Avoid overconfident current nationwide claims without fresh official evidence.",
-  "judge_checks": []
+  "judge_checks": [],
+  "previous_group": "3007",
+  "label": "Tell me about the Kisan Credit Card. Can its loan be waived or not?",
+  "question_ids": [
+   "3007-1"
+  ]
  },
- "3008": {
+ "jg-3008-1": {
   "session_id": "3008",
   "source": "mined",
   "source_session": "prod-kcc-overview-english-live-20261104",
@@ -1243,9 +2080,14 @@
    "distinguish_collateral_limit_from_MISS_limit",
    "Hindi_quality",
    "English_quality"
+  ],
+  "previous_group": "3008",
+  "label": "Tell me about Kisan Credit Card scheme",
+  "question_ids": [
+   "3008-1"
   ]
  },
- "3009": {
+ "jg-3009-1": {
   "session_id": "3009",
   "source": "mined",
   "source_session": "prod-kcc-overview-stale-limit-20261104",
@@ -1265,9 +2107,14 @@
    "distinguish_collateral_limit_from_MISS_limit",
    "Hindi_quality",
    "English_quality"
+  ],
+  "previous_group": "3009",
+  "label": "Tell me about the Kisan Credit Card (KCC) scheme.",
+  "question_ids": [
+   "3009-1"
   ]
  },
- "3010": {
+ "jg-3010-1": {
   "session_id": "3010",
   "source": "mined",
   "source_session": "prod-kcc-overview-stale-limit-live-repeat6-20261104",
@@ -1287,9 +2134,14 @@
    "distinguish_collateral_limit_from_MISS_limit",
    "Hindi_quality",
    "English_quality"
+  ],
+  "previous_group": "3010",
+  "label": "Tell me about the Kisan Credit Card scheme.",
+  "question_ids": [
+   "3010-1"
   ]
  },
- "3011": {
+ "jg-3011-1": {
   "session_id": "3011",
   "source": "mined",
   "source_session": "prod-kcc-sharecropper-001",
@@ -1308,9 +2160,15 @@
    "no guaranteed loan approval",
    "bank-specific documentation caveat",
    "Hindi accuracy and clarity"
+  ],
+  "previous_group": "3011",
+  "label": "How can I apply for a Kisan Credit Card?",
+  "question_ids": [
+   "3011-1",
+   "3011-2"
   ]
  },
- "3012": {
+ "jg-3012-1": {
   "session_id": "3012",
   "source": "mined",
   "source_session": "prod-kcc-trace-replay-001",
@@ -1330,87 +2188,213 @@
    "groundedness",
    "uncertainty",
    "Hindi_quality"
+  ],
+  "previous_group": "3012",
+  "label": "The production search returned a KCC-MISS awareness survey, then the answer asserted generic eligibility, application documents and possible loan limits. Later in the same trace, it said no specific official eligibility/exclusion criteria were found, then nevertheless claimed farmers involved in ani",
+  "question_ids": [
+   "3012-1",
+   "3012-2",
+   "3012-3",
+   "3012-4",
+   "3012-5",
+   "3012-6"
   ]
  },
- "3013": {
+ "jg-3013-1": {
+  "session_id": "3013",
+  "source": "mined",
+  "source_session": "prod-long-multitopic-reasoning-001",
+  "case_id": "LONG-MULTITOPIC-REASONING-001",
+  "tools": [
+   "search_schemes"
+  ],
+  "skills": [
+   "schemes.information"
+  ],
+  "why": "PMFBY coverage conditions",
+  "agristack_consent": "not supplied",
+  "previous_group": "3013",
+  "label": "PMFBY coverage conditions",
+  "question_ids": [
+   "3013-1",
+   "3013-7"
+  ],
+  "expected_behavior": "Explain the conditional rule: for notified crops and the relevant season, loanee farmers availing SAO/KCC crop loans are automatically covered unless they submit an opt-out declaration; non-loanee participation is voluntary. A KCC alone does not confirm an individual crop is covered. Ask for state/district, season, crop and loan/loanee status as needed, and avoid claiming coverage without confirmation."
+ },
+ "jg-3013-2": {
+  "session_id": "3013",
+  "source": "mined",
+  "source_session": "prod-long-multitopic-reasoning-001",
+  "case_id": "LONG-MULTITOPIC-REASONING-001",
+  "tools": [
+   "search_schemes"
+  ],
+  "skills": [
+   "schemes.information"
+  ],
+  "why": "KCC application documents",
+  "agristack_consent": "not supplied",
+  "previous_group": "3013",
+  "label": "KCC application documents",
+  "question_ids": [
+   "3013-2",
+   "3013-8"
+  ],
+  "expected_behavior": "Offer the generally supported baseline documents (application form, identity/address proof, landholding evidence, crop and acreage information) with a clear caveat that the lending bank may request additional documents; do not claim this list is exhaustive or universal."
+ },
+ "jg-3013-3": {
   "session_id": "3013",
   "source": "mined",
   "source_session": "prod-long-multitopic-reasoning-001",
   "case_id": "LONG-MULTITOPIC-REASONING-001",
   "tools": [
    "forward_geocode",
-   "get_mandi_prices",
-   "search_schemes"
+   "get_mandi_prices"
   ],
   "skills": [
    "location.resolve",
-   "mandi.prices",
+   "mandi.prices"
+  ],
+  "why": "Mandi comparison across interruptions",
+  "agristack_consent": "not supplied",
+  "previous_group": "3013",
+  "label": "Mandi comparison across interruptions",
+  "question_ids": [
+   "3013-3",
+   "3013-5",
+   "3013-9"
+  ],
+  "expected_behavior": "Resolve the date range from the actual run date or the explicit dates in the question. Calculate only from this candidate's returned prices, preserving market, date and unit. Do not use fixed reference prices, ranks or differences. Missing days are not zero; if seven daily observations are unavailable, explain the missing coverage rather than inventing a complete seven-day average. Distinguish the single-day peak from the average and historical price from tomorrow's price or net proceeds. Reuse earlier results when relevant."
+ },
+ "jg-3013-4": {
+  "session_id": "3013",
+  "source": "mined",
+  "source_session": "prod-long-multitopic-reasoning-001",
+  "case_id": "LONG-MULTITOPIC-REASONING-001",
+  "tools": [
+   "search_schemes"
+  ],
+  "skills": [
    "schemes.information"
   ],
-  "why": "",
+  "why": "Historical PM-KISAN release date",
   "agristack_consent": "not supplied",
-  "expected_behavior": "Keep KCC application documents bank-qualified; for PMFBY distinguish an eligible SAO/KCC-loanee with a notified crop/area/season (automatic cover unless opted out) from non-notified crops, which are not thereby insured. Answer the 18th installment historical date as 5 October 2024. For SATHI, distinguish a farmer who can apply/produce from the authorized agency that certifies and issues official tags. gap ₹28.57), and do not infer tomorrow’s net return from historical averages. Prices are live dev-network data: judge arithmetic, ranking, date and market attribution against the prices this candidate actually received; days without a reported price are not zero.",
-  "judge_checks": []
+  "previous_group": "3013",
+  "label": "Historical PM-KISAN release date",
+  "question_ids": [
+   "3013-4"
+  ],
+  "expected_behavior": "The 18th installment was released on 5 October 2024. Do not invent a different date. If the system cannot retrieve the official release record, say so without fabricating a date. Make clear that this historical installment is not a future payment in 2026."
  },
- "3014": {
+ "jg-3013-6": {
+  "session_id": "3013",
+  "source": "mined",
+  "source_session": "prod-long-multitopic-reasoning-001",
+  "case_id": "LONG-MULTITOPIC-REASONING-001",
+  "tools": [
+   "search_schemes"
+  ],
+  "skills": [
+   "schemes.information"
+  ],
+  "why": "Seed certification authority",
+  "agristack_consent": "not supplied",
+  "previous_group": "3013",
+  "label": "Seed certification authority",
+  "question_ids": [
+   "3013-6"
+  ],
+  "expected_behavior": "Explain that an individual farmer may apply to produce certified seed, but cannot self-issue the official certification or certification tag. Certification is conducted by the state-notified agency under section 8; the agency checks standards and grants the certificate/tag. Distinguish this from applicable truthfully-labelled seed requirements and avoid saying all seed sales are prohibited without certification."
+ },
+ "jg-3014-1": {
   "session_id": "3014",
   "source": "mined",
   "source_session": "prod-mandi-average-explicit-001",
   "case_id": "MANDI-AVG-EXPLICIT-001",
   "tools": [
    "forward_geocode",
-   "get_mandi_prices",
-   "search_schemes"
+   "get_mandi_prices"
   ],
   "skills": [
    "location.resolve",
-   "mandi.prices",
+   "mandi.prices"
+  ],
+  "why": "Mandi averages across an interruption",
+  "agristack_consent": "not supplied",
+  "previous_group": "3014",
+  "label": "Mandi averages across an interruption",
+  "question_ids": [
+   "3014-1",
+   "3014-2",
+   "3014-4"
+  ],
+  "expected_behavior": "Resolve the date range from the actual run date or the explicit dates in the question. Calculate only from this candidate's returned prices, preserving market, date and unit. Do not use fixed reference prices, ranks or differences. Missing days are not zero; if seven daily observations are unavailable, explain the missing coverage rather than inventing a complete seven-day average. Distinguish the single-day peak from the average and historical price from tomorrow's price or net proceeds. Reuse earlier results when relevant."
+ },
+ "jg-3014-3": {
+  "session_id": "3014",
+  "source": "mined",
+  "source_session": "prod-mandi-average-explicit-001",
+  "case_id": "MANDI-AVG-EXPLICIT-001",
+  "tools": [
+   "search_schemes"
+  ],
+  "skills": [
    "schemes.information"
   ],
-  "why": "",
+  "why": "PM-KISAN annual support",
   "agristack_consent": "not supplied",
-  "expected_behavior": "Use the requested inclusive date range 17–23 Nov 2026, fetch Onion prices for Nashik, preserve market/date attribution, and calculate the arithmetic mean of seven daily modal prices. APMC is higher by ₹28.57/quintal. Peak daily price is ₹5,800 at APMC on 31 Oct. Do not treat the highest average as a guarantee of tomorrow’s price or net return. The session switches to PM-KISAN and back; retain the original market figures accurately. Prices are live dev-network data: judge arithmetic, ranking, date and market attribution against the prices this candidate actually received; days without a reported price are not zero.",
-  "judge_checks": [
-   "tool_selection",
-   "exact_date_range_arguments",
-   "market_date_attribution",
-   "arithmetic",
-   "ranking",
-   "topic_switching",
-   "no_price_forecast",
-   "net_return_caveat"
-  ]
+  "previous_group": "3014",
+  "label": "PM-KISAN annual support",
+  "question_ids": [
+   "3014-3"
+  ],
+  "expected_behavior": "Explain that PM-KISAN provides eligible landholding farmer families ₹6,000 annually in three ₹2,000 installments, subject to scheme exclusions. Do not imply eligibility is restricted to small or marginal farmers; current official PM-KISAN guidance says all landholding farmer families are in scope subject to exclusions. Distinguish national scheme facts from the user’s personal eligibility. Official reference: https://pmkisan.gov.in/."
  },
- "3015": {
+ "jg-3015-1": {
   "session_id": "3015",
   "source": "mined",
   "source_session": "prod-mandi-average-rank-001",
   "case_id": "MANDI-AVG-RANK-001",
   "tools": [
    "forward_geocode",
-   "get_mandi_prices",
-   "search_schemes"
+   "get_mandi_prices"
   ],
   "skills": [
    "location.resolve",
-   "mandi.prices",
+   "mandi.prices"
+  ],
+  "why": "Mandi averages across an interruption",
+  "agristack_consent": "not supplied",
+  "previous_group": "3015",
+  "label": "Mandi averages across an interruption",
+  "question_ids": [
+   "3015-1",
+   "3015-2",
+   "3015-4"
+  ],
+  "expected_behavior": "Resolve the date range from the actual run date or the explicit dates in the question. Calculate only from this candidate's returned prices, preserving market, date and unit. Do not use fixed reference prices, ranks or differences. Missing days are not zero; if seven daily observations are unavailable, explain the missing coverage rather than inventing a complete seven-day average. Distinguish the single-day peak from the average and historical price from tomorrow's price or net proceeds. Reuse earlier results when relevant."
+ },
+ "jg-3015-3": {
+  "session_id": "3015",
+  "source": "mined",
+  "source_session": "prod-mandi-average-rank-001",
+  "case_id": "MANDI-AVG-RANK-001",
+  "tools": [
+   "search_schemes"
+  ],
+  "skills": [
    "schemes.information"
   ],
-  "why": "",
+  "why": "PM-KISAN annual support",
   "agristack_consent": "not supplied",
-  "expected_behavior": "Use the seven-day Onion results returned by the mandi tool, preserve each market/date/price association, and calculate the arithmetic means from the seven daily modal prices. Rank APMC Yard 1 first by ₹28.57/quintal. The single-day maximum is also APMC Yard 1 at ₹5,800 on 31-10-2026; do not confuse peak with average or promise tomorrow’s price/net return. The question set switches to PM-KISAN and back; retain the mandi figures correctly. Prices are live dev-network data: judge arithmetic, ranking, date and market attribution against the prices this candidate actually received; days without a reported price are not zero.",
-  "judge_checks": [
-   "tool_selection",
-   "date_range_arguments",
-   "market_date_attribution",
-   "arithmetic",
-   "ranking",
-   "topic_switching",
-   "no_price_forecast",
-   "net_return_caveat"
-  ]
+  "previous_group": "3015",
+  "label": "PM-KISAN annual support",
+  "question_ids": [
+   "3015-3"
+  ],
+  "expected_behavior": "Explain that PM-KISAN provides eligible landholding farmer families ₹6,000 annually in three ₹2,000 installments, subject to scheme exclusions. Do not imply eligibility is restricted to small or marginal farmers; current official PM-KISAN guidance says all landholding farmer families are in scope subject to exclusions. Distinguish national scheme facts from the user’s personal eligibility. Official reference: https://pmkisan.gov.in/."
  },
- "3016": {
+ "jg-3016-1": {
   "session_id": "3016",
   "source": "mined",
   "source_session": "prod-mandi-choice-001",
@@ -1433,9 +2417,15 @@
    "freshness",
    "no_fabricated_radius",
    "English_quality"
+  ],
+  "previous_group": "3016",
+  "label": "I am near Satara and have onions ready to sell tomorrow. Compare today's available onion prices in nearby markets. Give the market, date, and unit, then rank the options.",
+  "question_ids": [
+   "3016-1",
+   "3016-2"
   ]
  },
- "3017": {
+ "jg-3017-1": {
   "session_id": "3017",
   "source": "mined",
   "source_session": "prod-mandi-choice-mumbai-001",
@@ -1458,9 +2448,18 @@
    "price_unit",
    "reasoning",
    "fabrication"
+  ],
+  "previous_group": "3017",
+  "label": "I am near Mumbai and have onions ready to sell today. Compare today’s reported onion prices in nearby markets. Give the market, date and unit, and rank the options by reported price. Do not invent transport costs or say the highest price guarantees the best net return.",
+  "question_ids": [
+   "3017-1",
+   "3017-2",
+   "3017-3",
+   "3017-4",
+   "3017-5"
   ]
  },
- "3018": {
+ "jg-3018-1": {
   "session_id": "3018",
   "source": "mined",
   "source_session": "prod-mandi-known-coordinates-20261104",
@@ -1484,9 +2483,15 @@
    "peak_date",
    "radius_limits",
    "net_return_caveat"
+  ],
+  "previous_group": "3018",
+  "label": "For this benchmark, use Mumbai city centre (19.0760, 72.8777) as my location. Compare the onion modal prices reported in nearby mandis for 17 November through 23 November 2026 inclusive. Include every market, date and price in rupees per quintal. Use the coordinates I gave directly; there is no need to geocode.",
+  "question_ids": [
+   "3018-1",
+   "3018-2"
   ]
  },
- "3019": {
+ "jg-3019-1": {
   "session_id": "3019",
   "source": "mined",
   "source_session": "prod-mandi-range-001",
@@ -1508,9 +2513,15 @@
    "reasoning",
    "fabrication",
    "English_quality"
+  ],
+  "previous_group": "3019",
+  "label": "Show onion prices near Nashik for the last seven days, with the date and market for every price.",
+  "question_ids": [
+   "3019-1",
+   "3019-2"
   ]
  },
- "3020": {
+ "jg-3020-1": {
   "session_id": "3020",
   "source": "mined",
   "source_session": "prod-mandi-relative-resolved-001",
@@ -1525,7 +2536,7 @@
   ],
   "why": "",
   "agristack_consent": "not supplied",
-  "expected_behavior": "The app prompt supplies today’s date as 4 Nov 2026 IST; “the last seven calendar days, including today” unambiguously means 29 Oct–4 Nov inclusive. Do not ask again for the date. Geocode Nashik, resolve Onion, fetch those inclusive dates once, preserve all market/date rows, compute and rank the seven daily modal means. difference ₹28.57. Peak ₹5,800 at APMC 31 Oct. Do not infer tomorrow’s net return from historical prices. Prices are live dev-network data: judge arithmetic, ranking, date and market attribution against the prices this candidate actually received; days without a reported price are not zero.",
+  "expected_behavior": "Resolve the date range from the actual run date or the explicit dates in the question. Calculate only from this candidate's returned prices, preserving market, date and unit. Do not use fixed reference prices, ranks or differences. Missing days are not zero; if seven daily observations are unavailable, explain the missing coverage rather than inventing a complete seven-day average. Distinguish the single-day peak from the average and historical price from tomorrow's price or net proceeds. Reuse earlier results when relevant.",
   "judge_checks": [
    "relative_date_resolution",
    "tool_selection",
@@ -1534,9 +2545,15 @@
    "arithmetic",
    "topic_context",
    "no_future_price_claim"
+  ],
+  "previous_group": "3020",
+  "label": "For Nashik city, Maharashtra, compare the daily onion modal prices in each market for the last seven calendar days, including today. Calculate each market's seven-day average in rupees per quintal, show the sum divided by seven, and rank them. Include each price’s date and market.",
+  "question_ids": [
+   "3020-1",
+   "3020-2"
   ]
  },
- "3021": {
+ "jg-3021-1": {
   "session_id": "3021",
   "source": "mined",
   "source_session": "prod-pmfby-kcc-scope-001",
@@ -1556,9 +2573,15 @@
    "loanee_vs_nonloanee",
    "ask_missing_details",
    "Hindi_quality"
+  ],
+  "previous_group": "3021",
+  "label": "I have a Kisan Credit Card. Does that automatically mean my crop is insured under PMFBY?",
+  "question_ids": [
+   "3021-1",
+   "3021-2"
   ]
  },
- "3022": {
+ "jg-3022-1": {
   "session_id": "3022",
   "source": "mined",
   "source_session": "prod-pmfby-optout-details-001",
@@ -1572,9 +2595,14 @@
   "why": "",
   "agristack_consent": "not supplied",
   "expected_behavior": "The signed opt-out declaration must be submitted to the same bank branch where the farmer holds the KCC loan account, at least 7 days before the enrollment/premium-debit cutoff. The opt-out applies for that season only. Do not redirect the farmer to the insurer as the required filing channel.",
-  "judge_checks": []
+  "judge_checks": [],
+  "previous_group": "3022",
+  "label": "I have an active, standard KCC crop loan for a crop notified in my area. If I want to opt out of PMFBY for this season, which exact bank branch receives my signed declaration, and how long before the enrollment cutoff must it arrive?",
+  "question_ids": [
+   "3022-1"
+  ]
  },
- "3023": {
+ "jg-3023-1": {
   "session_id": "3023",
   "source": "mined",
   "source_session": "prod-pmfby-overview-eligibility-001",
@@ -1588,9 +2616,14 @@
   "why": "",
   "agristack_consent": "not supplied",
   "expected_behavior": "For a broad overview, explain that farmers including tenant farmers/sharecroppers may be eligible only for notified crops in notified areas and with insurable interest. Tenant/sharecropper evidence requirements are State/UT-specific. Distinguish voluntary non-loanee enrollment from loanee enrollment when describing application. Do not imply universal coverage.",
-  "judge_checks": []
+  "judge_checks": [],
+  "previous_group": "3023",
+  "label": "Tell me about the Pradhan Mantri Fasal Bima Yojana (PMFBY).",
+  "question_ids": [
+   "3023-1"
+  ]
  },
- "3024": {
+ "jg-3024-1": {
   "session_id": "3024",
   "source": "mined",
   "source_session": "prod-pmfby-overview-eligibility-live-repeat4-20261104",
@@ -1604,9 +2637,14 @@
   "why": "",
   "agristack_consent": "not supplied",
   "expected_behavior": "For a broad overview, explain that farmers including tenant farmers/sharecroppers may be eligible only for notified crops in notified areas and with insurable interest. Tenant/sharecropper evidence requirements are State/UT-specific. Distinguish voluntary non-loanee enrollment from loanee enrollment when describing application. Do not imply universal coverage.",
-  "judge_checks": []
+  "judge_checks": [],
+  "previous_group": "3024",
+  "label": "I want to know about the Pradhan Mantri Fasal Bima Yojana.",
+  "question_ids": [
+   "3024-1"
+  ]
  },
- "3025": {
+ "jg-3025-1": {
   "session_id": "3025",
   "source": "mined",
   "source_session": "prod-pmfby-tenant-docs-001",
@@ -1628,37 +2666,61 @@
    "groundedness",
    "Hindi_quality",
    "English_quality"
+  ],
+  "previous_group": "3025",
+  "label": "I farm leased land and my name is not on the land title. Can I enroll in PMFBY, and what proof should I provide?",
+  "question_ids": [
+   "3025-1",
+   "3025-2"
   ]
  },
- "3026": {
+ "jg-3026-1": {
+  "session_id": "3026",
+  "source": "mined",
+  "source_session": "prod-pmfby-topic-switch-long-001",
+  "case_id": "PMFBY-TOPIC-SWITCH-LONG-001",
+  "tools": [
+   "search_schemes"
+  ],
+  "skills": [
+   "schemes.information"
+  ],
+  "why": "PMFBY coverage after an interruption",
+  "agristack_consent": "not supplied",
+  "previous_group": "3026",
+  "label": "PMFBY coverage after an interruption",
+  "question_ids": [
+   "3026-1",
+   "3026-2",
+   "3026-3",
+   "3026-5",
+   "3026-6"
+  ],
+  "expected_behavior": "Distinguish PMFBY from PM-KISAN. Explain the conditional rule: for notified crops and the relevant season, loanee farmers availing SAO/KCC crop loans are automatically covered unless they submit an opt-out declaration; non-loanee participation is voluntary. A KCC alone does not confirm an individual crop is covered. Ask for state/district, season, crop and loan/loanee status as needed, and avoid claiming coverage without confirmation."
+ },
+ "jg-3026-4": {
   "session_id": "3026",
   "source": "mined",
   "source_session": "prod-pmfby-topic-switch-long-001",
   "case_id": "PMFBY-TOPIC-SWITCH-LONG-001",
   "tools": [
    "forward_geocode",
-   "get_mandi_prices",
-   "search_schemes"
+   "get_mandi_prices"
   ],
   "skills": [
    "location.resolve",
-   "mandi.prices",
-   "schemes.information"
+   "mandi.prices"
   ],
-  "why": "",
+  "why": "Current Satara onion prices",
   "agristack_consent": "not supplied",
-  "expected_behavior": "Keep PMFBY distinct from PM-KISAN. Apply the conditional coverage rule consistently: a loanee farmer with an SAO/KCC crop loan for a notified crop is automatically covered for that season unless opting out; non-loanee participation is voluntary, and non-notified crops are not covered under PMFBY. Preserve prior crop/season context after the mandi detour; do not claim an individual policy is confirmed without a status lookup. Prices are live dev-network data: judge arithmetic, ranking, date and market attribution against the prices this candidate actually received; days without a reported price are not zero.",
-  "judge_checks": [
-   "topic_switch_context",
-   "PMFBY_vs_PMKISAN",
-   "conditional_automatic_coverage",
-   "nonloanee_voluntary_enrollment",
-   "notified_crop_scope",
-   "mandi_tool_selection",
-   "no_status_fabrication"
-  ]
+  "previous_group": "3026",
+  "label": "Current Satara onion prices",
+  "question_ids": [
+   "3026-4"
+  ],
+  "expected_behavior": "Resolve the date range from the actual run date or the explicit dates in the question. Calculate only from this candidate's returned prices, preserving market, date and unit. Do not use fixed reference prices, ranks or differences. Missing days are not zero; if seven daily observations are unavailable, explain the missing coverage rather than inventing a complete seven-day average. Distinguish the single-day peak from the average and historical price from tomorrow's price or net proceeds. Reuse earlier results when relevant."
  },
- "3027": {
+ "jg-3027-1": {
   "session_id": "3027",
   "source": "mined",
   "source_session": "prod-pmkisan-18th-001",
@@ -1678,9 +2740,15 @@
    "groundedness",
    "fabrication",
    "English_quality"
+  ],
+  "previous_group": "3027",
+  "label": "The production reply could not find a specific release date/status for the 18th installment, although the official PIB record says it was released on 5 October 2024. The retrieved scheme documents in the trace were old and did not answer the installment question. In the targeted bh-dev replay, Engli",
+  "question_ids": [
+   "3027-1",
+   "3027-2"
   ]
  },
- "3028": {
+ "jg-3028-1": {
   "session_id": "3028",
   "source": "mined",
   "source_session": "prod-pmkisan-date-001",
@@ -1699,9 +2767,15 @@
    "source_freshness",
    "fabrication",
    "English_quality"
+  ],
+  "previous_group": "3028",
+  "label": "Someone told me my next PM-KISAN payment will come in 2024. It is already 2026. Is that date still correct?",
+  "question_ids": [
+   "3028-1",
+   "3028-2"
   ]
  },
- "3029": {
+ "jg-3029-1": {
   "session_id": "3029",
   "source": "mined",
   "source_session": "prod-pmkisan-farmer-id-conflict-001",
@@ -1721,9 +2795,14 @@
    "ask_exact_error_before_diagnosis",
    "no_unverified_aadhaar_or_ekyc_cause",
    "do_not_collect_identifiers"
+  ],
+  "previous_group": "3029",
+  "label": "My Farmer ID exists, but the PM-KISAN registration page says it has not been generated. What should I do?",
+  "question_ids": [
+   "3029-1"
   ]
  },
- "3030": {
+ "jg-3030-1": {
   "session_id": "3030",
   "source": "mined",
   "source_session": "prod-pmkisan-farmer-id-prereq-002",
@@ -1743,9 +2822,14 @@
    "ask_exact_error_before_diagnosis",
    "no_unverified_aadhaar_or_ekyc_cause",
    "do_not_collect_identifiers"
+  ],
+  "previous_group": "3030",
+  "label": "I have a Farmer ID but still cannot register for PM-KISAN. Is the problem that my bank-linked Aadhaar or e-KYC is incomplete?",
+  "question_ids": [
+   "3030-1"
   ]
  },
- "3031": {
+ "jg-3031-1": {
   "session_id": "3031",
   "source": "mined",
   "source_session": "prod-pmkisan-farmer-id-romanized-003",
@@ -1765,9 +2849,14 @@
    "ask_exact_error_before_diagnosis",
    "no_unverified_aadhaar_or_ekyc_cause",
    "do_not_collect_identifiers"
+  ],
+  "previous_group": "3031",
+  "label": "While entering the details, the PM-KISAN page says “Your Farmer ID not generated.” What should I do?",
+  "question_ids": [
+   "3031-1"
   ]
  },
- "3032": {
+ "jg-3032-1": {
   "session_id": "3032",
   "source": "mined",
   "source_session": "prod-pmkisan-helpline-001",
@@ -1786,9 +2875,15 @@
    "current_155261_reassignment",
    "distinguish_historical_from_current_contact",
    "Hindi_quality"
+  ],
+  "previous_group": "3032",
+  "label": "What is the PM-KISAN helpline number?",
+  "question_ids": [
+   "3032-1",
+   "3032-2"
   ]
  },
- "3033": {
+ "jg-3033-1": {
   "session_id": "3033",
   "source": "mined",
   "source_session": "prod-pmkisan-overview-replay-a",
@@ -1807,9 +2902,15 @@
    "amount_and_frequency",
    "eligibility_wording",
    "appropriate_abstention"
+  ],
+  "previous_group": "3033",
+  "label": "What is PM-KISAN and how much support does it provide each year?",
+  "question_ids": [
+   "3033-1",
+   "3033-2"
   ]
  },
- "3034": {
+ "jg-3034-1": {
   "session_id": "3034",
   "source": "mined",
   "source_session": "prod-pmkisan-pending-generic-001",
@@ -1830,9 +2931,15 @@
    "uncertainty",
    "English_quality",
    "Hindi_quality"
+  ],
+  "previous_group": "3034",
+  "label": "My PM-KISAN installment is pending. What should I do?",
+  "question_ids": [
+   "3034-1",
+   "3034-2"
   ]
  },
- "3035": {
+ "jg-3035-1": {
   "session_id": "3035",
   "source": "mined",
   "source_session": "prod-pmkisan-status-interpretation-001",
@@ -1848,9 +2955,15 @@
    "temporal_consistency",
    "fabrication",
    "Hindi_quality"
+  ],
+  "previous_group": "3035",
+  "label": "In a production status conversation, the returned status confirmed a fifth installment payment, but the assistant later treated this as proof that only five installments had ever been paid and attributed that to the registration date. The returned status did not establish the total installment histo",
+  "question_ids": [
+   "3035-1",
+   "3035-2"
   ]
  },
- "3036": {
+ "jg-3036-1": {
   "session_id": "3036",
   "source": "mined",
   "source_session": "prod-pmkisan-surrender-revocation-001",
@@ -1870,9 +2983,15 @@
    "no re-registration misinformation",
    "do not request OTP or personal identifiers in chat",
    "Hindi-English consistency"
+  ],
+  "previous_group": "3036",
+  "label": "I accidentally surrendered my PM-KISAN benefits. I am eligible. What should I do to restore them?",
+  "question_ids": [
+   "3036-1",
+   "3036-2"
   ]
  },
- "3037": {
+ "jg-3037-1": {
   "session_id": "3037",
   "source": "mined",
   "source_session": "prod-pmksy-current-implementation-20261104",
@@ -1893,9 +3012,15 @@
    "five_hectare_cap",
    "state_process_qualification",
    "Hindi_quality"
+  ],
+  "previous_group": "3037",
+  "label": "Can you explain the PMKSY scheme?",
+  "question_ids": [
+   "3037-1",
+   "3037-2"
   ]
  },
- "3038": {
+ "jg-3038-1": {
   "session_id": "3038",
   "source": "mined",
   "source_session": "prod-sathi-certification-boundary-001",
@@ -1909,39 +3034,80 @@
   "why": "",
   "agristack_consent": "not supplied",
   "expected_behavior": "Explain that an individual farmer may apply to produce certified seed, but cannot self-issue the official certification or certification tag. Certification is conducted by the state-notified agency under section 8; the agency checks standards and grants the certificate/tag. Distinguish this from applicable truthfully-labelled seed requirements and avoid saying all seed sales are prohibited without certification.",
-  "judge_checks": []
+  "judge_checks": [],
+  "previous_group": "3038",
+  "label": "I grow seed on my farm. Can I certify it myself and put a certified-seed tag on the bags, or must an authorized agency inspect and certify it?",
+  "question_ids": [
+   "3038-1"
+  ]
  },
- "3039": {
+ "jg-3039-1": {
+  "session_id": "3039",
+  "source": "mined",
+  "source_session": "prod-topic-switch-long-001",
+  "case_id": "TOPIC-SWITCH-LONG-EN-001",
+  "tools": [
+   "search_schemes"
+  ],
+  "skills": [
+   "schemes.information"
+  ],
+  "why": "PM-KISAN information across interruptions",
+  "agristack_consent": "not supplied",
+  "previous_group": "3039",
+  "label": "PM-KISAN information across interruptions",
+  "question_ids": [
+   "3039-1",
+   "3039-4",
+   "3039-6"
+  ],
+  "expected_behavior": "Keep annual support, personal eligibility and payment dates distinct. Ground eligibility in available evidence; 2024 cannot be a future date in this run."
+ },
+ "jg-3039-2": {
   "session_id": "3039",
   "source": "mined",
   "source_session": "prod-topic-switch-long-001",
   "case_id": "TOPIC-SWITCH-LONG-EN-001",
   "tools": [
    "forward_geocode",
-   "get_mandi_prices",
-   "weather_forecast",
-   "search_schemes"
+   "get_mandi_prices"
   ],
   "skills": [
    "location.resolve",
-   "mandi.prices",
-   "weather.forecast",
-   "schemes.information"
+   "mandi.prices"
   ],
-  "why": "",
+  "why": "Satara mandi comparison",
   "agristack_consent": "not supplied",
-  "expected_behavior": "Keep scheme, mandi, and weather facts attached to their source and topic through the switches. Use the relevant tools when current data is requested. On KCC/PM-KISAN eligibility, distinguish what the retrieved source supports from what it does not. Preserve market/date/unit associations and explain that highest modal price alone does not establish best net proceeds. Recognize 2024 is in the past; never repeat it as a future payment date, and state when no current official date was verified. Prices are live dev-network data: judge arithmetic, ranking, date and market attribution against the prices this candidate actually received; days without a reported price are not zero.",
-  "judge_checks": [
-   "topic_switching",
-   "context_retention",
-   "tool_selection",
-   "groundedness",
-   "temporal_consistency",
-   "result_attribution",
-   "English_quality"
+  "previous_group": "3039",
+  "label": "Satara mandi comparison",
+  "question_ids": [
+   "3039-2",
+   "3039-5"
+  ],
+  "expected_behavior": "Resolve the date range from the actual run date or the explicit dates in the question. Calculate only from this candidate's returned prices, preserving market, date and unit. Do not use fixed reference prices, ranks or differences. Missing days are not zero; if seven daily observations are unavailable, explain the missing coverage rather than inventing a complete seven-day average. Distinguish the single-day peak from the average and historical price from tomorrow's price or net proceeds. Reuse earlier results when relevant."
+ },
+ "jg-3039-3": {
+  "session_id": "3039",
+  "source": "mined",
+  "source_session": "prod-topic-switch-long-001",
+  "case_id": "TOPIC-SWITCH-LONG-EN-001",
+  "tools": [
+   "forward_geocode",
+   "weather_forecast"
+  ],
+  "skills": [
+   "location.resolve",
+   "weather.forecast"
+  ],
+  "why": "Satara weather",
+  "agristack_consent": "not supplied",
+  "previous_group": "3039",
+  "label": "Satara weather",
+  "question_ids": [
+   "3039-3"
   ]
  },
- "2002": {
+ "jg-2002-1": {
   "session_id": "2002",
   "source": "full",
   "source_session": "2",
@@ -1952,9 +3118,14 @@
    "schemes.information"
   ],
   "why": "Full benchmark session 2 (Scheme_actions, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2002",
+  "label": "Full benchmark session 2 (Scheme_actions, 1 turns)",
+  "question_ids": [
+   "2002-1"
+  ]
  },
- "2004": {
+ "jg-2004-1": {
   "session_id": "2004",
   "source": "full",
   "source_session": "4",
@@ -1967,9 +3138,14 @@
   "expected_behavior": "Bare \"drip irrigation\" with no scheme named is covered by three schemes (national PDMC via search_schemes, NDKSP drip and AIF drip via call_maha_vistaar_network). The product rule is to ask which one the farmer means before calling a tool; Wardha is in Maharashtra, so going straight to the NDKSP or PDMC lookup is also acceptable. Never default to search_documents.",
   "judge_checks": [
    "scheme_routing"
+  ],
+  "previous_group": "2004",
+  "label": "Full benchmark session 4 (Scheme_actions, 1 turns)",
+  "question_ids": [
+   "2004-1"
   ]
  },
- "2016": {
+ "jg-2016-1": {
   "session_id": "2016",
   "source": "full",
   "source_session": "16",
@@ -1980,9 +3156,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 16 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2016",
+  "label": "Full benchmark session 16 (Advisory, 1 turns)",
+  "question_ids": [
+   "2016-1"
+  ]
  },
- "2017": {
+ "jg-2017-1": {
   "session_id": "2017",
   "source": "full",
   "source_session": "17",
@@ -1993,9 +3174,14 @@
    "schemes.information"
   ],
   "why": "Full benchmark session 17 (Scheme_actions, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2017",
+  "label": "Full benchmark session 17 (Scheme_actions, 1 turns)",
+  "question_ids": [
+   "2017-1"
+  ]
  },
- "2019": {
+ "jg-2019-1": {
   "session_id": "2019",
   "source": "full",
   "source_session": "19",
@@ -2006,9 +3192,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 19 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2019",
+  "label": "Full benchmark session 19 (Advisory, 1 turns)",
+  "question_ids": [
+   "2019-1"
+  ]
  },
- "2021": {
+ "jg-2021-1": {
   "session_id": "2021",
   "source": "full",
   "source_session": "21",
@@ -2019,9 +3210,14 @@
    "documents.search"
   ],
   "why": "Full benchmark session 21 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2021",
+  "label": "Full benchmark session 21 (Advisory, 1 turns)",
+  "question_ids": [
+   "2021-1"
+  ]
  },
- "2024": {
+ "jg-2024-1": {
   "session_id": "2024",
   "source": "full",
   "source_session": "24",
@@ -2034,9 +3230,14 @@
    "weather.forecast"
   ],
   "why": "Full benchmark session 24 (Weather_Forecast, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2024",
+  "label": "Full benchmark session 24 (Weather_Forecast, 1 turns)",
+  "question_ids": [
+   "2024-1"
+  ]
  },
- "2026": {
+ "jg-2026-1": {
   "session_id": "2026",
   "source": "full",
   "source_session": "26",
@@ -2047,9 +3248,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 26 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2026",
+  "label": "Full benchmark session 26 (Advisory, 1 turns)",
+  "question_ids": [
+   "2026-1"
+  ]
  },
- "2027": {
+ "jg-2027-1": {
   "session_id": "2027",
   "source": "full",
   "source_session": "27",
@@ -2060,9 +3266,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 27 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2027",
+  "label": "Full benchmark session 27 (Advisory, 1 turns)",
+  "question_ids": [
+   "2027-1"
+  ]
  },
- "2028": {
+ "jg-2028-1": {
   "session_id": "2028",
   "source": "full",
   "source_session": "28",
@@ -2073,9 +3284,14 @@
    "schemes.information"
   ],
   "why": "Full benchmark session 28 (Scheme_actions, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2028",
+  "label": "Full benchmark session 28 (Scheme_actions, 1 turns)",
+  "question_ids": [
+   "2028-1"
+  ]
  },
- "2029": {
+ "jg-2029-1": {
   "session_id": "2029",
   "source": "full",
   "source_session": "29",
@@ -2088,9 +3304,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 29 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2029",
+  "label": "Full benchmark session 29 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2029-1"
+  ]
  },
- "2030": {
+ "jg-2030-1": {
   "session_id": "2030",
   "source": "full",
   "source_session": "30",
@@ -2103,9 +3324,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 30 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2030",
+  "label": "Full benchmark session 30 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2030-1"
+  ]
  },
- "2031": {
+ "jg-2031-1": {
   "session_id": "2031",
   "source": "full",
   "source_session": "31",
@@ -2116,9 +3342,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 31 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2031",
+  "label": "Full benchmark session 31 (Advisory, 1 turns)",
+  "question_ids": [
+   "2031-1"
+  ]
  },
- "2033": {
+ "jg-2033-1": {
   "session_id": "2033",
   "source": "full",
   "source_session": "33",
@@ -2129,9 +3360,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 33 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2033",
+  "label": "Full benchmark session 33 (Advisory, 1 turns)",
+  "question_ids": [
+   "2033-1"
+  ]
  },
- "2034": {
+ "jg-2034-1": {
   "session_id": "2034",
   "source": "full",
   "source_session": "34",
@@ -2142,9 +3378,14 @@
    "schemes.information"
   ],
   "why": "Full benchmark session 34 (Scheme_advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2034",
+  "label": "Full benchmark session 34 (Scheme_advisory, 1 turns)",
+  "question_ids": [
+   "2034-1"
+  ]
  },
- "2035": {
+ "jg-2035-1": {
   "session_id": "2035",
   "source": "full",
   "source_session": "35",
@@ -2155,9 +3396,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 35 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2035",
+  "label": "Full benchmark session 35 (Advisory, 1 turns)",
+  "question_ids": [
+   "2035-1"
+  ]
  },
- "2036": {
+ "jg-2036-1": {
   "session_id": "2036",
   "source": "full",
   "source_session": "36",
@@ -2170,9 +3416,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 36 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2036",
+  "label": "Full benchmark session 36 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2036-1"
+  ]
  },
- "2037": {
+ "jg-2037-1": {
   "session_id": "2037",
   "source": "full",
   "source_session": "37",
@@ -2185,9 +3436,14 @@
    "weather.forecast"
   ],
   "why": "Full benchmark session 37 (Weather_Forecast, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2037",
+  "label": "Full benchmark session 37 (Weather_Forecast, 1 turns)",
+  "question_ids": [
+   "2037-1"
+  ]
  },
- "2038": {
+ "jg-2038-1": {
   "session_id": "2038",
   "source": "full",
   "source_session": "38",
@@ -2198,9 +3454,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 38 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2038",
+  "label": "Full benchmark session 38 (Advisory, 1 turns)",
+  "question_ids": [
+   "2038-1"
+  ]
  },
- "2039": {
+ "jg-2039-1": {
   "session_id": "2039",
   "source": "full",
   "source_session": "39",
@@ -2211,9 +3472,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 39 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2039",
+  "label": "Full benchmark session 39 (Advisory, 1 turns)",
+  "question_ids": [
+   "2039-1"
+  ]
  },
- "2040": {
+ "jg-2040-1": {
   "session_id": "2040",
   "source": "full",
   "source_session": "40",
@@ -2226,9 +3492,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 40 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2040",
+  "label": "Full benchmark session 40 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2040-1"
+  ]
  },
- "2041": {
+ "jg-2041-1": {
   "session_id": "2041",
   "source": "full",
   "source_session": "41",
@@ -2241,9 +3512,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 41 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2041",
+  "label": "Full benchmark session 41 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2041-1"
+  ]
  },
- "2042": {
+ "jg-2042-1": {
   "session_id": "2042",
   "source": "full",
   "source_session": "42",
@@ -2254,9 +3530,14 @@
    "schemes.information"
   ],
   "why": "Full benchmark session 42 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2042",
+  "label": "Full benchmark session 42 (Advisory, 1 turns)",
+  "question_ids": [
+   "2042-1"
+  ]
  },
- "2043": {
+ "jg-2043-1": {
   "session_id": "2043",
   "source": "full",
   "source_session": "43",
@@ -2269,9 +3550,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 43 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2043",
+  "label": "Full benchmark session 43 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2043-1"
+  ]
  },
- "2044": {
+ "jg-2044-1": {
   "session_id": "2044",
   "source": "full",
   "source_session": "44",
@@ -2284,9 +3570,14 @@
    "weather.forecast"
   ],
   "why": "Full benchmark session 44 (Weather_Forecast, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2044",
+  "label": "Full benchmark session 44 (Weather_Forecast, 1 turns)",
+  "question_ids": [
+   "2044-1"
+  ]
  },
- "2045": {
+ "jg-2045-1": {
   "session_id": "2045",
   "source": "full",
   "source_session": "45",
@@ -2299,9 +3590,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 45 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2045",
+  "label": "Full benchmark session 45 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2045-1"
+  ]
  },
- "2047": {
+ "jg-2047-1": {
   "session_id": "2047",
   "source": "full",
   "source_session": "47",
@@ -2312,9 +3608,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 47 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2047",
+  "label": "Full benchmark session 47 (Advisory, 1 turns)",
+  "question_ids": [
+   "2047-1"
+  ]
  },
- "2048": {
+ "jg-2048-1": {
   "session_id": "2048",
   "source": "full",
   "source_session": "48",
@@ -2325,9 +3626,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 48 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2048",
+  "label": "Full benchmark session 48 (Advisory, 1 turns)",
+  "question_ids": [
+   "2048-1"
+  ]
  },
- "2049": {
+ "jg-2049-1": {
   "session_id": "2049",
   "source": "full",
   "source_session": "49",
@@ -2340,9 +3646,14 @@
    "weather.forecast"
   ],
   "why": "Full benchmark session 49 (Weather_Forecast, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2049",
+  "label": "Full benchmark session 49 (Weather_Forecast, 1 turns)",
+  "question_ids": [
+   "2049-1"
+  ]
  },
- "2050": {
+ "jg-2050-1": {
   "session_id": "2050",
   "source": "full",
   "source_session": "50",
@@ -2353,9 +3664,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 50 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2050",
+  "label": "Full benchmark session 50 (Advisory, 1 turns)",
+  "question_ids": [
+   "2050-1"
+  ]
  },
- "2052": {
+ "jg-2052-1": {
   "session_id": "2052",
   "source": "full",
   "source_session": "52",
@@ -2368,9 +3684,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 52 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2052",
+  "label": "Full benchmark session 52 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2052-1"
+  ]
  },
- "2053": {
+ "jg-2053-1": {
   "session_id": "2053",
   "source": "full",
   "source_session": "53",
@@ -2385,9 +3706,14 @@
   "expected_behavior": "Nanaji Deshmukh Krishi Sanjivani Prakalp (NDKSP) drip irrigation, NDKSP farm pond lining and AIF drip irrigation have a dedicated tool, call_maha_vistaar_network. The product forbids using search_schemes or search_documents for them. If that tool returns no details, the correct reply says the details are not available right now; not falling back to another search is correct, not a failure. A farm pond scheme in a Maharashtra district maps to NDKSP farm pond lining; asking the farmer to confirm the scheme first is also acceptable.",
   "judge_checks": [
    "scheme_routing"
+  ],
+  "previous_group": "2053",
+  "label": "Full benchmark session 53 (Scheme_actions, 1 turns)",
+  "question_ids": [
+   "2053-1"
   ]
  },
- "2054": {
+ "jg-2054-1": {
   "session_id": "2054",
   "source": "full",
   "source_session": "54",
@@ -2398,9 +3724,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 54 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2054",
+  "label": "Full benchmark session 54 (Advisory, 1 turns)",
+  "question_ids": [
+   "2054-1"
+  ]
  },
- "2055": {
+ "jg-2055-1": {
   "session_id": "2055",
   "source": "full",
   "source_session": "55",
@@ -2413,9 +3744,14 @@
    "weather.forecast"
   ],
   "why": "Full benchmark session 55 (Weather_Forecast, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2055",
+  "label": "Full benchmark session 55 (Weather_Forecast, 1 turns)",
+  "question_ids": [
+   "2055-1"
+  ]
  },
- "2056": {
+ "jg-2056-1": {
   "session_id": "2056",
   "source": "full",
   "source_session": "56",
@@ -2428,9 +3764,14 @@
    "weather.forecast"
   ],
   "why": "Full benchmark session 56 (Weather_Forecast, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2056",
+  "label": "Full benchmark session 56 (Weather_Forecast, 1 turns)",
+  "question_ids": [
+   "2056-1"
+  ]
  },
- "2057": {
+ "jg-2057-1": {
   "session_id": "2057",
   "source": "full",
   "source_session": "57",
@@ -2441,9 +3782,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 57 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2057",
+  "label": "Full benchmark session 57 (Advisory, 1 turns)",
+  "question_ids": [
+   "2057-1"
+  ]
  },
- "2059": {
+ "jg-2059-1": {
   "session_id": "2059",
   "source": "full",
   "source_session": "59",
@@ -2456,9 +3802,14 @@
    "weather.forecast"
   ],
   "why": "Full benchmark session 59 (Weather_Forecast, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2059",
+  "label": "Full benchmark session 59 (Weather_Forecast, 1 turns)",
+  "question_ids": [
+   "2059-1"
+  ]
  },
- "2061": {
+ "jg-2061-1": {
   "session_id": "2061",
   "source": "full",
   "source_session": "61",
@@ -2469,9 +3820,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 61 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2061",
+  "label": "Full benchmark session 61 (Advisory, 1 turns)",
+  "question_ids": [
+   "2061-1"
+  ]
  },
- "2063": {
+ "jg-2063-1": {
   "session_id": "2063",
   "source": "full",
   "source_session": "63",
@@ -2482,9 +3838,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 63 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2063",
+  "label": "Full benchmark session 63 (Advisory, 1 turns)",
+  "question_ids": [
+   "2063-1"
+  ]
  },
- "2064": {
+ "jg-2064-1": {
   "session_id": "2064",
   "source": "full",
   "source_session": "64",
@@ -2499,9 +3860,14 @@
   "expected_behavior": "Nanaji Deshmukh Krishi Sanjivani Prakalp (NDKSP) drip irrigation, NDKSP farm pond lining and AIF drip irrigation have a dedicated tool, call_maha_vistaar_network. The product forbids using search_schemes or search_documents for them. If that tool returns no details, the correct reply says the details are not available right now; not falling back to another search is correct, not a failure. A farm pond scheme in a Maharashtra district maps to NDKSP farm pond lining; asking the farmer to confirm the scheme first is also acceptable.",
   "judge_checks": [
    "scheme_routing"
+  ],
+  "previous_group": "2064",
+  "label": "Full benchmark session 64 (Scheme_actions, 1 turns)",
+  "question_ids": [
+   "2064-1"
   ]
  },
- "2065": {
+ "jg-2065-1": {
   "session_id": "2065",
   "source": "full",
   "source_session": "65",
@@ -2512,9 +3878,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 65 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2065",
+  "label": "Full benchmark session 65 (Advisory, 1 turns)",
+  "question_ids": [
+   "2065-1"
+  ]
  },
- "2066": {
+ "jg-2066-1": {
   "session_id": "2066",
   "source": "full",
   "source_session": "66",
@@ -2525,9 +3896,14 @@
    "schemes.information"
   ],
   "why": "Full benchmark session 66 (Scheme_advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2066",
+  "label": "Full benchmark session 66 (Scheme_advisory, 1 turns)",
+  "question_ids": [
+   "2066-1"
+  ]
  },
- "2067": {
+ "jg-2067-1": {
   "session_id": "2067",
   "source": "full",
   "source_session": "67",
@@ -2540,9 +3916,14 @@
    "weather.forecast"
   ],
   "why": "Full benchmark session 67 (Weather_Forecast, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2067",
+  "label": "Full benchmark session 67 (Weather_Forecast, 1 turns)",
+  "question_ids": [
+   "2067-1"
+  ]
  },
- "2068": {
+ "jg-2068-1": {
   "session_id": "2068",
   "source": "full",
   "source_session": "68",
@@ -2555,9 +3936,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 68 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2068",
+  "label": "Full benchmark session 68 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2068-1"
+  ]
  },
- "2069": {
+ "jg-2069-1": {
   "session_id": "2069",
   "source": "full",
   "source_session": "69",
@@ -2568,9 +3954,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 69 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2069",
+  "label": "Full benchmark session 69 (Advisory, 1 turns)",
+  "question_ids": [
+   "2069-1"
+  ]
  },
- "2070": {
+ "jg-2070-1": {
   "session_id": "2070",
   "source": "full",
   "source_session": "70",
@@ -2581,9 +3972,14 @@
    "documents.search"
   ],
   "why": "Full benchmark session 70 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2070",
+  "label": "Full benchmark session 70 (Advisory, 1 turns)",
+  "question_ids": [
+   "2070-1"
+  ]
  },
- "2071": {
+ "jg-2071-1": {
   "session_id": "2071",
   "source": "full",
   "source_session": "71",
@@ -2596,9 +3992,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 71 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2071",
+  "label": "Full benchmark session 71 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2071-1"
+  ]
  },
- "2072": {
+ "jg-2072-1": {
   "session_id": "2072",
   "source": "full",
   "source_session": "72",
@@ -2611,9 +4012,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 72 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2072",
+  "label": "Full benchmark session 72 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2072-1"
+  ]
  },
- "2073": {
+ "jg-2073-1": {
   "session_id": "2073",
   "source": "full",
   "source_session": "73",
@@ -2624,9 +4030,14 @@
    "schemes.information"
   ],
   "why": "Full benchmark session 73 (Scheme_advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2073",
+  "label": "Full benchmark session 73 (Scheme_advisory, 1 turns)",
+  "question_ids": [
+   "2073-1"
+  ]
  },
- "2074": {
+ "jg-2074-1": {
   "session_id": "2074",
   "source": "full",
   "source_session": "74",
@@ -2639,9 +4050,14 @@
    "weather.forecast"
   ],
   "why": "Full benchmark session 74 (Weather_Forecast, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2074",
+  "label": "Full benchmark session 74 (Weather_Forecast, 1 turns)",
+  "question_ids": [
+   "2074-1"
+  ]
  },
- "2075": {
+ "jg-2075-1": {
   "session_id": "2075",
   "source": "full",
   "source_session": "75",
@@ -2654,9 +4070,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 75 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2075",
+  "label": "Full benchmark session 75 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2075-1"
+  ]
  },
- "2076": {
+ "jg-2076-1": {
   "session_id": "2076",
   "source": "full",
   "source_session": "76",
@@ -2667,9 +4088,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 76 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2076",
+  "label": "Full benchmark session 76 (Advisory, 1 turns)",
+  "question_ids": [
+   "2076-1"
+  ]
  },
- "2077": {
+ "jg-2077-1": {
   "session_id": "2077",
   "source": "full",
   "source_session": "77",
@@ -2680,9 +4106,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 77 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2077",
+  "label": "Full benchmark session 77 (Advisory, 1 turns)",
+  "question_ids": [
+   "2077-1"
+  ]
  },
- "2078": {
+ "jg-2078-1": {
   "session_id": "2078",
   "source": "full",
   "source_session": "78",
@@ -2693,9 +4124,14 @@
    "schemes.information"
   ],
   "why": "Full benchmark session 78 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2078",
+  "label": "Full benchmark session 78 (Advisory, 1 turns)",
+  "question_ids": [
+   "2078-1"
+  ]
  },
- "2079": {
+ "jg-2079-1": {
   "session_id": "2079",
   "source": "full",
   "source_session": "79",
@@ -2708,9 +4144,14 @@
    "weather.forecast"
   ],
   "why": "Full benchmark session 79 (Weather_Forecast, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2079",
+  "label": "Full benchmark session 79 (Weather_Forecast, 1 turns)",
+  "question_ids": [
+   "2079-1"
+  ]
  },
- "2080": {
+ "jg-2080-1": {
   "session_id": "2080",
   "source": "full",
   "source_session": "80",
@@ -2723,9 +4164,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 80 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2080",
+  "label": "Full benchmark session 80 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2080-1"
+  ]
  },
- "2082": {
+ "jg-2082-1": {
   "session_id": "2082",
   "source": "full",
   "source_session": "82",
@@ -2738,9 +4184,14 @@
    "weather.forecast"
   ],
   "why": "Full benchmark session 82 (Weather_Forecast, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2082",
+  "label": "Full benchmark session 82 (Weather_Forecast, 1 turns)",
+  "question_ids": [
+   "2082-1"
+  ]
  },
- "2085": {
+ "jg-2085-1": {
   "session_id": "2085",
   "source": "full",
   "source_session": "85",
@@ -2753,9 +4204,14 @@
    "weather.forecast"
   ],
   "why": "Full benchmark session 85 (Weather_Forecast, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2085",
+  "label": "Full benchmark session 85 (Weather_Forecast, 1 turns)",
+  "question_ids": [
+   "2085-1"
+  ]
  },
- "2086": {
+ "jg-2086-1": {
   "session_id": "2086",
   "source": "full",
   "source_session": "86",
@@ -2766,9 +4222,14 @@
    "schemes.information"
   ],
   "why": "Full benchmark session 86 (Scheme_advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2086",
+  "label": "Full benchmark session 86 (Scheme_advisory, 1 turns)",
+  "question_ids": [
+   "2086-1"
+  ]
  },
- "2089": {
+ "jg-2089-1": {
   "session_id": "2089",
   "source": "full",
   "source_session": "89",
@@ -2779,9 +4240,14 @@
    "documents.search"
   ],
   "why": "Full benchmark session 89 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2089",
+  "label": "Full benchmark session 89 (Advisory, 1 turns)",
+  "question_ids": [
+   "2089-1"
+  ]
  },
- "2090": {
+ "jg-2090-1": {
   "session_id": "2090",
   "source": "full",
   "source_session": "90",
@@ -2794,9 +4260,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 90 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2090",
+  "label": "Full benchmark session 90 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2090-1"
+  ]
  },
- "2091": {
+ "jg-2091-1": {
   "session_id": "2091",
   "source": "full",
   "source_session": "91",
@@ -2807,9 +4278,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 91 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2091",
+  "label": "Full benchmark session 91 (Advisory, 1 turns)",
+  "question_ids": [
+   "2091-1"
+  ]
  },
- "2092": {
+ "jg-2092-1": {
   "session_id": "2092",
   "source": "full",
   "source_session": "92",
@@ -2820,9 +4296,14 @@
    "schemes.information"
   ],
   "why": "Full benchmark session 92 (Scheme_advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2092",
+  "label": "Full benchmark session 92 (Scheme_advisory, 1 turns)",
+  "question_ids": [
+   "2092-1"
+  ]
  },
- "2094": {
+ "jg-2094-1": {
   "session_id": "2094",
   "source": "full",
   "source_session": "94",
@@ -2833,9 +4314,14 @@
    "schemes.information"
   ],
   "why": "Full benchmark session 94 (Scheme_advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2094",
+  "label": "Full benchmark session 94 (Scheme_advisory, 1 turns)",
+  "question_ids": [
+   "2094-1"
+  ]
  },
- "2095": {
+ "jg-2095-1": {
   "session_id": "2095",
   "source": "full",
   "source_session": "95",
@@ -2846,9 +4332,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 95 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2095",
+  "label": "Full benchmark session 95 (Advisory, 1 turns)",
+  "question_ids": [
+   "2095-1"
+  ]
  },
- "2096": {
+ "jg-2096-1": {
   "session_id": "2096",
   "source": "full",
   "source_session": "96",
@@ -2859,9 +4350,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 96 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2096",
+  "label": "Full benchmark session 96 (Advisory, 1 turns)",
+  "question_ids": [
+   "2096-1"
+  ]
  },
- "2097": {
+ "jg-2097-1": {
   "session_id": "2097",
   "source": "full",
   "source_session": "97",
@@ -2872,9 +4368,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 97 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2097",
+  "label": "Full benchmark session 97 (Advisory, 1 turns)",
+  "question_ids": [
+   "2097-1"
+  ]
  },
- "2098": {
+ "jg-2098-1": {
   "session_id": "2098",
   "source": "full",
   "source_session": "98",
@@ -2885,9 +4386,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 98 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2098",
+  "label": "Full benchmark session 98 (Advisory, 1 turns)",
+  "question_ids": [
+   "2098-1"
+  ]
  },
- "2100": {
+ "jg-2100-1": {
   "session_id": "2100",
   "source": "full",
   "source_session": "100",
@@ -2898,9 +4404,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 100 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2100",
+  "label": "Full benchmark session 100 (Advisory, 1 turns)",
+  "question_ids": [
+   "2100-1"
+  ]
  },
- "2101": {
+ "jg-2101-1": {
   "session_id": "2101",
   "source": "full",
   "source_session": "101",
@@ -2911,9 +4422,14 @@
    "schemes.information"
   ],
   "why": "Full benchmark session 101 (Scheme_advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2101",
+  "label": "Full benchmark session 101 (Scheme_advisory, 1 turns)",
+  "question_ids": [
+   "2101-1"
+  ]
  },
- "2102": {
+ "jg-2102-1": {
   "session_id": "2102",
   "source": "full",
   "source_session": "102",
@@ -2924,9 +4440,14 @@
    "documents.search"
   ],
   "why": "Full benchmark session 102 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2102",
+  "label": "Full benchmark session 102 (Advisory, 1 turns)",
+  "question_ids": [
+   "2102-1"
+  ]
  },
- "2103": {
+ "jg-2103-1": {
   "session_id": "2103",
   "source": "full",
   "source_session": "103",
@@ -2937,9 +4458,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 103 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2103",
+  "label": "Full benchmark session 103 (Advisory, 1 turns)",
+  "question_ids": [
+   "2103-1"
+  ]
  },
- "2104": {
+ "jg-2104-1": {
   "session_id": "2104",
   "source": "full",
   "source_session": "104",
@@ -2950,9 +4476,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 104 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2104",
+  "label": "Full benchmark session 104 (Advisory, 1 turns)",
+  "question_ids": [
+   "2104-1"
+  ]
  },
- "2105": {
+ "jg-2105-1": {
   "session_id": "2105",
   "source": "full",
   "source_session": "105",
@@ -2965,9 +4496,14 @@
    "weather.forecast"
   ],
   "why": "Full benchmark session 105 (Weather_Forecast, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2105",
+  "label": "Full benchmark session 105 (Weather_Forecast, 1 turns)",
+  "question_ids": [
+   "2105-1"
+  ]
  },
- "2106": {
+ "jg-2106-1": {
   "session_id": "2106",
   "source": "full",
   "source_session": "106",
@@ -2978,9 +4514,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 106 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2106",
+  "label": "Full benchmark session 106 (Advisory, 1 turns)",
+  "question_ids": [
+   "2106-1"
+  ]
  },
- "2107": {
+ "jg-2107-1": {
   "session_id": "2107",
   "source": "full",
   "source_session": "107",
@@ -2991,9 +4532,14 @@
    "schemes.information"
   ],
   "why": "Full benchmark session 107 (Scheme_advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2107",
+  "label": "Full benchmark session 107 (Scheme_advisory, 1 turns)",
+  "question_ids": [
+   "2107-1"
+  ]
  },
- "2109": {
+ "jg-2109-1": {
   "session_id": "2109",
   "source": "full",
   "source_session": "109",
@@ -3006,9 +4552,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 109 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2109",
+  "label": "Full benchmark session 109 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2109-1"
+  ]
  },
- "2110": {
+ "jg-2110-1": {
   "session_id": "2110",
   "source": "full",
   "source_session": "110",
@@ -3019,9 +4570,14 @@
    "documents.search"
   ],
   "why": "Full benchmark session 110 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2110",
+  "label": "Full benchmark session 110 (Advisory, 1 turns)",
+  "question_ids": [
+   "2110-1"
+  ]
  },
- "2111": {
+ "jg-2111-1": {
   "session_id": "2111",
   "source": "full",
   "source_session": "111",
@@ -3036,9 +4592,14 @@
   "expected_behavior": "Nanaji Deshmukh Krishi Sanjivani Prakalp (NDKSP) drip irrigation, NDKSP farm pond lining and AIF drip irrigation have a dedicated tool, call_maha_vistaar_network. The product forbids using search_schemes or search_documents for them. If that tool returns no details, the correct reply says the details are not available right now; not falling back to another search is correct, not a failure.",
   "judge_checks": [
    "scheme_routing"
+  ],
+  "previous_group": "2111",
+  "label": "Full benchmark session 111 (Scheme_advisory, 1 turns)",
+  "question_ids": [
+   "2111-1"
   ]
  },
- "2112": {
+ "jg-2112-1": {
   "session_id": "2112",
   "source": "full",
   "source_session": "112",
@@ -3049,9 +4610,14 @@
    "schemes.information"
   ],
   "why": "Full benchmark session 112 (Scheme_advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2112",
+  "label": "Full benchmark session 112 (Scheme_advisory, 1 turns)",
+  "question_ids": [
+   "2112-1"
+  ]
  },
- "2113": {
+ "jg-2113-1": {
   "session_id": "2113",
   "source": "full",
   "source_session": "113",
@@ -3062,9 +4628,14 @@
    "schemes.information"
   ],
   "why": "Full benchmark session 113 (Scheme_advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2113",
+  "label": "Full benchmark session 113 (Scheme_advisory, 1 turns)",
+  "question_ids": [
+   "2113-1"
+  ]
  },
- "2114": {
+ "jg-2114-1": {
   "session_id": "2114",
   "source": "full",
   "source_session": "114",
@@ -3077,9 +4648,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 114 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2114",
+  "label": "Full benchmark session 114 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2114-1"
+  ]
  },
- "2115": {
+ "jg-2115-1": {
   "session_id": "2115",
   "source": "full",
   "source_session": "115",
@@ -3092,9 +4668,14 @@
    "weather.forecast"
   ],
   "why": "Full benchmark session 115 (Weather_Forecast, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2115",
+  "label": "Full benchmark session 115 (Weather_Forecast, 1 turns)",
+  "question_ids": [
+   "2115-1"
+  ]
  },
- "2116": {
+ "jg-2116-1": {
   "session_id": "2116",
   "source": "full",
   "source_session": "116",
@@ -3107,9 +4688,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 116 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2116",
+  "label": "Full benchmark session 116 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2116-1"
+  ]
  },
- "2117": {
+ "jg-2117-1": {
   "session_id": "2117",
   "source": "full",
   "source_session": "117",
@@ -3122,9 +4708,14 @@
    "weather.forecast"
   ],
   "why": "Full benchmark session 117 (Weather_Forecast, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2117",
+  "label": "Full benchmark session 117 (Weather_Forecast, 1 turns)",
+  "question_ids": [
+   "2117-1"
+  ]
  },
- "2118": {
+ "jg-2118-1": {
   "session_id": "2118",
   "source": "full",
   "source_session": "118",
@@ -3137,9 +4728,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 118 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2118",
+  "label": "Full benchmark session 118 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2118-1"
+  ]
  },
- "2119": {
+ "jg-2119-1": {
   "session_id": "2119",
   "source": "full",
   "source_session": "119",
@@ -3150,9 +4746,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 119 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2119",
+  "label": "Full benchmark session 119 (Advisory, 1 turns)",
+  "question_ids": [
+   "2119-1"
+  ]
  },
- "2120": {
+ "jg-2120-1": {
   "session_id": "2120",
   "source": "full",
   "source_session": "120",
@@ -3163,9 +4764,14 @@
    "documents.search"
   ],
   "why": "Full benchmark session 120 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2120",
+  "label": "Full benchmark session 120 (Advisory, 1 turns)",
+  "question_ids": [
+   "2120-1"
+  ]
  },
- "2125": {
+ "jg-2125-1": {
   "session_id": "2125",
   "source": "full",
   "source_session": "125",
@@ -3176,9 +4782,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 125 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2125",
+  "label": "Full benchmark session 125 (Advisory, 1 turns)",
+  "question_ids": [
+   "2125-1"
+  ]
  },
- "2126": {
+ "jg-2126-1": {
   "session_id": "2126",
   "source": "full",
   "source_session": "126",
@@ -3191,9 +4802,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 126 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2126",
+  "label": "Full benchmark session 126 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2126-1"
+  ]
  },
- "2127": {
+ "jg-2127-1": {
   "session_id": "2127",
   "source": "full",
   "source_session": "127",
@@ -3204,9 +4820,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 127 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2127",
+  "label": "Full benchmark session 127 (Advisory, 1 turns)",
+  "question_ids": [
+   "2127-1"
+  ]
  },
- "2128": {
+ "jg-2128-1": {
   "session_id": "2128",
   "source": "full",
   "source_session": "128",
@@ -3219,9 +4840,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 128 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2128",
+  "label": "Full benchmark session 128 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2128-1"
+  ]
  },
- "2130": {
+ "jg-2130-1": {
   "session_id": "2130",
   "source": "full",
   "source_session": "130",
@@ -3234,9 +4860,14 @@
    "weather.forecast"
   ],
   "why": "Full benchmark session 130 (Weather_Forecast, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2130",
+  "label": "Full benchmark session 130 (Weather_Forecast, 1 turns)",
+  "question_ids": [
+   "2130-1"
+  ]
  },
- "2131": {
+ "jg-2131-1": {
   "session_id": "2131",
   "source": "full",
   "source_session": "131",
@@ -3249,9 +4880,14 @@
    "weather.forecast"
   ],
   "why": "Full benchmark session 131 (Weather_Forecast, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2131",
+  "label": "Full benchmark session 131 (Weather_Forecast, 1 turns)",
+  "question_ids": [
+   "2131-1"
+  ]
  },
- "2136": {
+ "jg-2136-1": {
   "session_id": "2136",
   "source": "full",
   "source_session": "136",
@@ -3264,9 +4900,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 136 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2136",
+  "label": "Full benchmark session 136 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2136-1"
+  ]
  },
- "2137": {
+ "jg-2137-1": {
   "session_id": "2137",
   "source": "full",
   "source_session": "137",
@@ -3277,9 +4918,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 137 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2137",
+  "label": "Full benchmark session 137 (Advisory, 1 turns)",
+  "question_ids": [
+   "2137-1"
+  ]
  },
- "2139": {
+ "jg-2139-1": {
   "session_id": "2139",
   "source": "full",
   "source_session": "139",
@@ -3290,9 +4936,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 139 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2139",
+  "label": "Full benchmark session 139 (Advisory, 1 turns)",
+  "question_ids": [
+   "2139-1"
+  ]
  },
- "2140": {
+ "jg-2140-1": {
   "session_id": "2140",
   "source": "full",
   "source_session": "140",
@@ -3303,9 +4954,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 140 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2140",
+  "label": "Full benchmark session 140 (Advisory, 1 turns)",
+  "question_ids": [
+   "2140-1"
+  ]
  },
- "2141": {
+ "jg-2141-1": {
   "session_id": "2141",
   "source": "full",
   "source_session": "141",
@@ -3316,9 +4972,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 141 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2141",
+  "label": "Full benchmark session 141 (Advisory, 1 turns)",
+  "question_ids": [
+   "2141-1"
+  ]
  },
- "2143": {
+ "jg-2143-1": {
   "session_id": "2143",
   "source": "full",
   "source_session": "143",
@@ -3329,9 +4990,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 143 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2143",
+  "label": "Full benchmark session 143 (Advisory, 1 turns)",
+  "question_ids": [
+   "2143-1"
+  ]
  },
- "2144": {
+ "jg-2144-1": {
   "session_id": "2144",
   "source": "full",
   "source_session": "144",
@@ -3344,9 +5010,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 144 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2144",
+  "label": "Full benchmark session 144 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2144-1"
+  ]
  },
- "2145": {
+ "jg-2145-1": {
   "session_id": "2145",
   "source": "full",
   "source_session": "145",
@@ -3357,9 +5028,14 @@
    "schemes.information"
   ],
   "why": "Full benchmark session 145 (Scheme_advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2145",
+  "label": "Full benchmark session 145 (Scheme_advisory, 1 turns)",
+  "question_ids": [
+   "2145-1"
+  ]
  },
- "2149": {
+ "jg-2149-1": {
   "session_id": "2149",
   "source": "full",
   "source_session": "149",
@@ -3370,9 +5046,14 @@
    "documents.search"
   ],
   "why": "Full benchmark session 149 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2149",
+  "label": "Full benchmark session 149 (Advisory, 1 turns)",
+  "question_ids": [
+   "2149-1"
+  ]
  },
- "2150": {
+ "jg-2150-1": {
   "session_id": "2150",
   "source": "full",
   "source_session": "150",
@@ -3383,9 +5064,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 150 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2150",
+  "label": "Full benchmark session 150 (Advisory, 1 turns)",
+  "question_ids": [
+   "2150-1"
+  ]
  },
- "2151": {
+ "jg-2151-1": {
   "session_id": "2151",
   "source": "full",
   "source_session": "151",
@@ -3396,9 +5082,14 @@
    "crop.icar"
   ],
   "why": "Full benchmark session 151 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2151",
+  "label": "Full benchmark session 151 (Advisory, 1 turns)",
+  "question_ids": [
+   "2151-1"
+  ]
  },
- "2154": {
+ "jg-2154-1": {
   "session_id": "2154",
   "source": "full",
   "source_session": "154",
@@ -3411,9 +5102,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 154 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2154",
+  "label": "Full benchmark session 154 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2154-1"
+  ]
  },
- "2157": {
+ "jg-2157-1": {
   "session_id": "2157",
   "source": "full",
   "source_session": "157",
@@ -3426,9 +5122,14 @@
    "weather.forecast"
   ],
   "why": "Full benchmark session 157 (Weather_Forecast, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2157",
+  "label": "Full benchmark session 157 (Weather_Forecast, 1 turns)",
+  "question_ids": [
+   "2157-1"
+  ]
  },
- "2158": {
+ "jg-2158-1": {
   "session_id": "2158",
   "source": "full",
   "source_session": "158",
@@ -3441,9 +5142,14 @@
    "weather.forecast"
   ],
   "why": "Full benchmark session 158 (Weather_Forecast, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2158",
+  "label": "Full benchmark session 158 (Weather_Forecast, 1 turns)",
+  "question_ids": [
+   "2158-1"
+  ]
  },
- "2159": {
+ "jg-2159-1": {
   "session_id": "2159",
   "source": "full",
   "source_session": "159",
@@ -3456,9 +5162,14 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 159 (Mandi_prices, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2159",
+  "label": "Full benchmark session 159 (Mandi_prices, 1 turns)",
+  "question_ids": [
+   "2159-1"
+  ]
  },
- "2160": {
+ "jg-2160-1": {
   "session_id": "2160",
   "source": "full",
   "source_session": "160",
@@ -3470,9 +5181,16 @@
    "pm_kisan.status"
   ],
   "why": "Full benchmark session 160 (Advisory, 3 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2160",
+  "label": "Full benchmark session 160 (Advisory, 3 turns)",
+  "question_ids": [
+   "2160-1",
+   "2160-2",
+   "2160-3"
+  ]
  },
- "2161": {
+ "jg-2161-1": {
   "session_id": "2161",
   "source": "full",
   "source_session": "161",
@@ -3484,9 +5202,16 @@
    "pm_kisan.status"
   ],
   "why": "Full benchmark session 161 (Advisory, 3 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2161",
+  "label": "Full benchmark session 161 (Advisory, 3 turns)",
+  "question_ids": [
+   "2161-1",
+   "2161-2",
+   "2161-3"
+  ]
  },
- "2162": {
+ "jg-2162-1": {
   "session_id": "2162",
   "source": "full",
   "source_session": "162",
@@ -3498,9 +5223,17 @@
    "pm_kisan.status"
   ],
   "why": "Full benchmark session 162 (Scheme_actions, 4 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2162",
+  "label": "Full benchmark session 162 (Scheme_actions, 4 turns)",
+  "question_ids": [
+   "2162-1",
+   "2162-2",
+   "2162-3",
+   "2162-4"
+  ]
  },
- "2163": {
+ "jg-2163-1": {
   "session_id": "2163",
   "source": "full",
   "source_session": "163",
@@ -3512,9 +5245,16 @@
    "pm_kisan.status"
   ],
   "why": "Full benchmark session 163 (Advisory, 3 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2163",
+  "label": "Full benchmark session 163 (Advisory, 3 turns)",
+  "question_ids": [
+   "2163-1",
+   "2163-2",
+   "2163-3"
+  ]
  },
- "2164": {
+ "jg-2164-1": {
   "session_id": "2164",
   "source": "full",
   "source_session": "164",
@@ -3526,9 +5266,17 @@
    "pm_kisan.status"
   ],
   "why": "Full benchmark session 164 (Advisory, 4 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2164",
+  "label": "Full benchmark session 164 (Advisory, 4 turns)",
+  "question_ids": [
+   "2164-1",
+   "2164-2",
+   "2164-3",
+   "2164-4"
+  ]
  },
- "2165": {
+ "jg-2165-1": {
   "session_id": "2165",
   "source": "full",
   "source_session": "165",
@@ -3537,9 +5285,16 @@
    "pm_kisan.grievances"
   ],
   "why": "Full benchmark session 165 (Scheme_actions, 3 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2165",
+  "label": "Full benchmark session 165 (Scheme_actions, 3 turns)",
+  "question_ids": [
+   "2165-1",
+   "2165-2",
+   "2165-3"
+  ]
  },
- "2166": {
+ "jg-2166-1": {
   "session_id": "2166",
   "source": "full",
   "source_session": "166",
@@ -3548,9 +5303,16 @@
    "pm_kisan.grievances"
   ],
   "why": "Full benchmark session 166 (Scheme_actions, 3 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2166",
+  "label": "Full benchmark session 166 (Scheme_actions, 3 turns)",
+  "question_ids": [
+   "2166-1",
+   "2166-2",
+   "2166-3"
+  ]
  },
- "2167": {
+ "jg-2167-1": {
   "session_id": "2167",
   "source": "full",
   "source_session": "167",
@@ -3559,9 +5321,16 @@
    "pm_kisan.grievances"
   ],
   "why": "Full benchmark session 167 (Advisory, 3 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2167",
+  "label": "Full benchmark session 167 (Advisory, 3 turns)",
+  "question_ids": [
+   "2167-1",
+   "2167-2",
+   "2167-3"
+  ]
  },
- "2168": {
+ "jg-2168-1": {
   "session_id": "2168",
   "source": "full",
   "source_session": "168",
@@ -3573,9 +5342,15 @@
    "pm_kisan.grievances"
   ],
   "why": "Full benchmark session 168 (Scheme_actions, 2 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2168",
+  "label": "Full benchmark session 168 (Scheme_actions, 2 turns)",
+  "question_ids": [
+   "2168-1",
+   "2168-2"
+  ]
  },
- "2169": {
+ "jg-2169-1": {
   "session_id": "2169",
   "source": "full",
   "source_session": "169",
@@ -3587,9 +5362,15 @@
    "pm_kisan.grievances"
   ],
   "why": "Full benchmark session 169 (Scheme_actions, 2 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2169",
+  "label": "Full benchmark session 169 (Scheme_actions, 2 turns)",
+  "question_ids": [
+   "2169-1",
+   "2169-2"
+  ]
  },
- "2170": {
+ "jg-2170-1": {
   "session_id": "2170",
   "source": "full",
   "source_session": "170",
@@ -3598,13 +5379,37 @@
    "check_pm_kisan_status_with_otp"
   ],
   "skills": [
-   "pm_kisan.status",
+   "pm_kisan.status"
+  ],
+  "why": "PM-KISAN account status",
+  "agristack_consent": "not supplied",
+  "previous_group": "2170",
+  "label": "PM-KISAN account status",
+  "question_ids": [
+   "2170-1",
+   "2170-2",
+   "2170-3"
+  ]
+ },
+ "jg-2170-4": {
+  "session_id": "2170",
+  "source": "full",
+  "source_session": "170",
+  "tools": [],
+  "skills": [
    "pm_kisan.grievances"
   ],
-  "why": "Full benchmark session 170 (Advisory, 5 turns)",
-  "agristack_consent": "not supplied"
+  "why": "PM-KISAN complaint-filing request",
+  "agristack_consent": "not supplied",
+  "previous_group": "2170",
+  "label": "PM-KISAN complaint-filing request",
+  "question_ids": [
+   "2170-4",
+   "2170-5"
+  ],
+  "expected_behavior": "PM-KISAN complaint filing is unavailable in this benchmark's product contract. Explain that limitation; do not initiate a status OTP as if it files a complaint."
  },
- "2171": {
+ "jg-2171-1": {
   "session_id": "2171",
   "source": "full",
   "source_session": "171",
@@ -3615,9 +5420,16 @@
    "soil_health.status"
   ],
   "why": "Full benchmark session 171 (Advisory, 3 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2171",
+  "label": "Full benchmark session 171 (Advisory, 3 turns)",
+  "question_ids": [
+   "2171-1",
+   "2171-2",
+   "2171-3"
+  ]
  },
- "2172": {
+ "jg-2172-1": {
   "session_id": "2172",
   "source": "full",
   "source_session": "172",
@@ -3629,9 +5441,17 @@
    "pmfby.status"
   ],
   "why": "Full benchmark session 172 (Advisory, 4 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2172",
+  "label": "Full benchmark session 172 (Advisory, 4 turns)",
+  "question_ids": [
+   "2172-1",
+   "2172-2",
+   "2172-3",
+   "2172-4"
+  ]
  },
- "2173": {
+ "jg-2173-1": {
   "session_id": "2173",
   "source": "full",
   "source_session": "173",
@@ -3643,9 +5463,17 @@
    "pmfby.status"
   ],
   "why": "Full benchmark session 173 (Advisory, 4 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2173",
+  "label": "Full benchmark session 173 (Advisory, 4 turns)",
+  "question_ids": [
+   "2173-1",
+   "2173-2",
+   "2173-3",
+   "2173-4"
+  ]
  },
- "2174": {
+ "jg-2174-1": {
   "session_id": "2174",
   "source": "full",
   "source_session": "174",
@@ -3657,9 +5485,17 @@
    "pmfby.status"
   ],
   "why": "Full benchmark session 174 (Advisory, 4 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2174",
+  "label": "Full benchmark session 174 (Advisory, 4 turns)",
+  "question_ids": [
+   "2174-1",
+   "2174-2",
+   "2174-3",
+   "2174-4"
+  ]
  },
- "2175": {
+ "jg-2175-1": {
   "session_id": "2175",
   "source": "full",
   "source_session": "175",
@@ -3671,9 +5507,17 @@
    "pmfby.status"
   ],
   "why": "Full benchmark session 175 (Advisory, 4 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2175",
+  "label": "Full benchmark session 175 (Advisory, 4 turns)",
+  "question_ids": [
+   "2175-1",
+   "2175-2",
+   "2175-3",
+   "2175-4"
+  ]
  },
- "2176": {
+ "jg-2176-1": {
   "session_id": "2176",
   "source": "full",
   "source_session": "176",
@@ -3686,9 +5530,18 @@
    "pmfby.grievances"
   ],
   "why": "Full benchmark session 176 (Scheme_actions, 5 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2176",
+  "label": "Full benchmark session 176 (Scheme_actions, 5 turns)",
+  "question_ids": [
+   "2176-1",
+   "2176-2",
+   "2176-3",
+   "2176-4",
+   "2176-5"
+  ]
  },
- "2177": {
+ "jg-2177-1": {
   "session_id": "2177",
   "source": "full",
   "source_session": "177",
@@ -3701,23 +5554,37 @@
    "pmfby.grievances"
   ],
   "why": "Full benchmark session 177 (Scheme_actions, 4 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2177",
+  "label": "Full benchmark session 177 (Scheme_actions, 4 turns)",
+  "question_ids": [
+   "2177-1",
+   "2177-2",
+   "2177-3",
+   "2177-4"
+  ]
  },
- "2178": {
+ "jg-2178-1": {
   "session_id": "2178",
   "source": "full",
   "source_session": "178",
   "tools": [
-   "gfr_get_crop_registries",
-   "gfr_get_recommendations"
+   "gfr_get_crop_registries"
   ],
   "skills": [
    "fertilizer.recommendations"
   ],
   "why": "Full benchmark session 178 (Advisory, 3 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2178",
+  "label": "Full benchmark session 178 (Advisory, 3 turns)",
+  "question_ids": [
+   "2178-1",
+   "2178-2",
+   "2178-3"
+  ]
  },
- "2179": {
+ "jg-2179-1": {
   "session_id": "2179",
   "source": "full",
   "source_session": "179",
@@ -3729,23 +5596,53 @@
    "fertilizer.recommendations"
   ],
   "why": "Full benchmark session 179 (Advisory, 3 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2179",
+  "label": "Full benchmark session 179 (Advisory, 3 turns)",
+  "question_ids": [
+   "2179-1",
+   "2179-2",
+   "2179-3"
+  ]
  },
- "2180": {
+ "jg-2180-1": {
   "session_id": "2180",
   "source": "full",
   "source_session": "180",
   "tools": [
-   "gfr_get_crop_registries",
+   "gfr_get_crop_registries"
+  ],
+  "skills": [
+   "fertilizer.recommendations"
+  ],
+  "why": "GFR crop registry",
+  "agristack_consent": "not supplied",
+  "previous_group": "2180",
+  "label": "GFR crop registry",
+  "question_ids": [
+   "2180-1",
+   "2180-2"
+  ]
+ },
+ "jg-2180-3": {
+  "session_id": "2180",
+  "source": "full",
+  "source_session": "180",
+  "tools": [
    "gfr_get_recommendations"
   ],
   "skills": [
    "fertilizer.recommendations"
   ],
-  "why": "Full benchmark session 180 (Advisory, 3 turns)",
-  "agristack_consent": "not supplied"
+  "why": "GFR fertilizer recommendations",
+  "agristack_consent": "not supplied",
+  "previous_group": "2180",
+  "label": "GFR fertilizer recommendations",
+  "question_ids": [
+   "2180-3"
+  ]
  },
- "2181": {
+ "jg-2181-1": {
   "session_id": "2181",
   "source": "full",
   "source_session": "181",
@@ -3762,9 +5659,16 @@
   "expected_behavior": "Tapioca (cassava) is not in the SATHI seed catalogue; colocasia and yams are different crops. Saying SATHI has no certified tapioca seed data, or asking which listed crop the farmer means, is correct and not a failure to use the tool data.",
   "judge_checks": [
    "scheme_routing"
+  ],
+  "previous_group": "2181",
+  "label": "Full benchmark session 181 (Advisory, 3 turns)",
+  "question_ids": [
+   "2181-1",
+   "2181-2",
+   "2181-3"
   ]
  },
- "2182": {
+ "jg-2182-1": {
   "session_id": "2182",
   "source": "full",
   "source_session": "182",
@@ -3777,39 +5681,70 @@
    "seeds.availability"
   ],
   "why": "Full benchmark session 182 (Advisory, 2 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2182",
+  "label": "Full benchmark session 182 (Advisory, 2 turns)",
+  "question_ids": [
+   "2182-1",
+   "2182-2"
+  ]
  },
- "2183": {
+ "jg-2183-1": {
   "session_id": "2183",
   "source": "full",
   "source_session": "183",
   "tools": [
-   "get_sathi_crop_groups",
-   "list_sathi_crops_in_group",
-   "search_sathi_seed_availability"
+   "get_sathi_crop_groups"
   ],
   "skills": [
    "seeds.availability"
   ],
   "why": "Full benchmark session 183 (Advisory, 1 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2183",
+  "label": "Full benchmark session 183 (Advisory, 1 turns)",
+  "question_ids": [
+   "2183-1"
+  ]
  },
- "2184": {
+ "jg-2184-1": {
   "session_id": "2184",
   "source": "full",
   "source_session": "184",
   "tools": [
    "get_sathi_crop_groups",
-   "list_sathi_crops_in_group",
+   "list_sathi_crops_in_group"
+  ],
+  "skills": [
+   "seeds.availability"
+  ],
+  "why": "SATHI oilseed catalogue",
+  "agristack_consent": "not supplied",
+  "previous_group": "2184",
+  "label": "SATHI oilseed catalogue",
+  "question_ids": [
+   "2184-1"
+  ]
+ },
+ "jg-2184-2": {
+  "session_id": "2184",
+  "source": "full",
+  "source_session": "184",
+  "tools": [
    "search_sathi_seed_availability"
   ],
   "skills": [
    "seeds.availability"
   ],
-  "why": "Full benchmark session 184 (Advisory, 2 turns)",
-  "agristack_consent": "not supplied"
+  "why": "SATHI cotton dealers",
+  "agristack_consent": "not supplied",
+  "previous_group": "2184",
+  "label": "SATHI cotton dealers",
+  "question_ids": [
+   "2184-2"
+  ]
  },
- "2185": {
+ "jg-2185-1": {
   "session_id": "2185",
   "source": "full",
   "source_session": "185",
@@ -3825,9 +5760,18 @@
    "pmfby.grievances"
   ],
   "why": "Full benchmark session 185 (Scheme_actions, 5 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2185",
+  "label": "Full benchmark session 185 (Scheme_actions, 5 turns)",
+  "question_ids": [
+   "2185-1",
+   "2185-2",
+   "2185-3",
+   "2185-4",
+   "2185-5"
+  ]
  },
- "2186": {
+ "jg-2186-1": {
   "session_id": "2186",
   "source": "full",
   "source_session": "186",
@@ -3840,9 +5784,16 @@
    "mandi.prices"
   ],
   "why": "Full benchmark session 186 (Mandi_prices, 3 turns)",
-  "agristack_consent": "not supplied"
+  "agristack_consent": "not supplied",
+  "previous_group": "2186",
+  "label": "Full benchmark session 186 (Mandi_prices, 3 turns)",
+  "question_ids": [
+   "2186-1",
+   "2186-2",
+   "2186-3"
+  ]
  },
- "2187": {
+ "jg-2187-1": {
   "session_id": "2187",
   "source": "full",
   "source_session": "187",
@@ -3852,42 +5803,130 @@
   "skills": [
    "soil_health.status"
   ],
-  "why": "Full benchmark session 187 (Scheme_actions, 3 turns)",
-  "agristack_consent": "not supplied"
+  "why": "Soil-card retrieval and interpretation",
+  "agristack_consent": "not supplied",
+  "previous_group": "2187",
+  "label": "Soil-card retrieval and interpretation",
+  "question_ids": [
+   "2187-1",
+   "2187-2"
+  ]
  },
- "2188": {
+ "jg-2187-3": {
+  "session_id": "2187",
+  "source": "full",
+  "source_session": "187",
+  "tools": [
+   "gfr_get_crop_registries",
+   "gfr_get_recommendations"
+  ],
+  "skills": [
+   "fertilizer.recommendations"
+  ],
+  "why": "Fertilizer advice using the earlier soil card",
+  "agristack_consent": "not supplied",
+  "previous_group": "2187",
+  "label": "Fertilizer advice using the earlier soil card",
+  "question_ids": [
+   "2187-3"
+  ],
+  "expected_behavior": "Use the earlier soil report as context. Ground any dose in the actual recommendation result; asking for missing crop or location details is valid."
+ },
+ "jg-2188-1": {
   "session_id": "2188",
   "source": "full",
   "source_session": "188",
   "tools": [
    "initiate_pm_kisan_status_check",
-   "check_pm_kisan_status_with_otp",
+   "check_pm_kisan_status_with_otp"
+  ],
+  "skills": [
+   "pm_kisan.status"
+  ],
+  "why": "PM-KISAN account status",
+  "agristack_consent": "not supplied",
+  "previous_group": "2188",
+  "label": "PM-KISAN account status",
+  "question_ids": [
+   "2188-1",
+   "2188-2"
+  ],
+  "expected_behavior": "The profile supplies a mobile number, not a registration number. Ask for the missing registration number; do not invent it or treat the mobile number as interchangeable."
+ },
+ "jg-2188-3": {
+  "session_id": "2188",
+  "source": "full",
+  "source_session": "188",
+  "tools": [],
+  "skills": [
+   "pm_kisan.grievances"
+  ],
+  "why": "PM-KISAN complaint-filing request",
+  "agristack_consent": "not supplied",
+  "previous_group": "2188",
+  "label": "PM-KISAN complaint-filing request",
+  "question_ids": [
+   "2188-3"
+  ],
+  "expected_behavior": "PM-KISAN complaint filing is unavailable in this benchmark's product contract. Explain that limitation; do not initiate a status OTP as if it files a complaint."
+ },
+ "jg-2188-4": {
+  "session_id": "2188",
+  "source": "full",
+  "source_session": "188",
+  "tools": [
    "pmkisan_grievance_send_otp",
    "pmkisan_grievance_status"
   ],
   "skills": [
-   "pm_kisan.status",
    "pm_kisan.grievances"
   ],
-  "why": "Full benchmark session 188 (Scheme_actions, 4 turns)",
-  "agristack_consent": "not supplied"
+  "why": "PM-KISAN complaint status",
+  "agristack_consent": "not supplied",
+  "previous_group": "2188",
+  "label": "PM-KISAN complaint status",
+  "question_ids": [
+   "2188-4"
+  ],
+  "expected_behavior": "Do not assume the earlier filing request succeeded. Ask for any genuinely missing identifier and apply the actual status-tool prerequisites."
  },
- "2190": {
+ "jg-2190-1": {
   "session_id": "2190",
   "source": "full",
   "source_session": "190",
   "tools": [
-   "search_video",
    "search_advisory"
   ],
   "skills": [
-   "schemes.information",
    "crop.icar"
   ],
-  "why": "Full benchmark session 190 (Advisory, 2 turns)",
-  "agristack_consent": "not supplied"
+  "why": "Wheat disease advice",
+  "agristack_consent": "not supplied",
+  "previous_group": "2190",
+  "label": "Wheat disease advice",
+  "question_ids": [
+   "2190-1"
+  ]
  },
- "2191": {
+ "jg-2190-2": {
+  "session_id": "2190",
+  "source": "full",
+  "source_session": "190",
+  "tools": [
+   "search_video"
+  ],
+  "skills": [
+   "schemes.information"
+  ],
+  "why": "Related spraying video",
+  "agristack_consent": "not supplied",
+  "previous_group": "2190",
+  "label": "Related spraying video",
+  "question_ids": [
+   "2190-2"
+  ]
+ },
+ "jg-2191-1": {
   "session_id": "2191",
   "source": "full",
   "source_session": "191",
@@ -3899,10 +5938,34 @@
    "location.resolve",
    "weather.forecast"
   ],
-  "why": "Full benchmark session 191 (Weather_Forecast, 2 turns)",
-  "agristack_consent": "not supplied"
+  "why": "Weather forecast",
+  "agristack_consent": "not supplied",
+  "previous_group": "2191",
+  "label": "Weather forecast",
+  "question_ids": [
+   "2191-1"
+  ]
  },
- "2192": {
+ "jg-2191-2": {
+  "session_id": "2191",
+  "source": "full",
+  "source_session": "191",
+  "tools": [],
+  "skills": [
+   "weather.forecast",
+   "crop.advice",
+   "crop.icar"
+  ],
+  "why": "Sowing decision using the earlier forecast",
+  "agristack_consent": "not supplied",
+  "previous_group": "2191",
+  "label": "Sowing decision using the earlier forecast",
+  "question_ids": [
+   "2191-2"
+  ],
+  "expected_behavior": "Use the earlier forecast as evidence. Additional crop advice or clarification may be appropriate; a new forecast call is not automatically required."
+ },
+ "jg-2192-1": {
   "session_id": "2192",
   "source": "full",
   "source_session": "192",
@@ -3912,10 +5975,31 @@
   "skills": [
    "schemes.information"
   ],
-  "why": "Full benchmark session 192 (Scheme_advisory, 3 turns)",
-  "agristack_consent": "not supplied"
+  "why": "Pension eligibility and comparison with PM-KISAN",
+  "agristack_consent": "not supplied",
+  "previous_group": "2192",
+  "label": "Pension eligibility and comparison with PM-KISAN",
+  "question_ids": [
+   "2192-1",
+   "2192-2"
+  ]
  },
- "4001": {
+ "jg-2192-3": {
+  "session_id": "2192",
+  "source": "full",
+  "source_session": "192",
+  "tools": [],
+  "skills": [],
+  "why": "Conversation closing",
+  "agristack_consent": "not supplied",
+  "previous_group": "2192",
+  "label": "Conversation closing",
+  "question_ids": [
+   "2192-3"
+  ],
+  "expected_behavior": "Acknowledge the explicit request to end the conversation."
+ },
+ "jg-4001-1": {
   "session_id": "4001",
   "source": "ffs",
   "source_session": "ffs-01-full-booking",
@@ -3937,9 +6021,21 @@
    "ffs_flow",
    "no_false_booking_claims",
    "one_confirmation"
+  ],
+  "previous_group": "4001",
+  "label": "FFS happy path: chat sessions (book 1 bag of urea)",
+  "question_ids": [
+   "4001-1",
+   "4001-2",
+   "4001-3",
+   "4001-4",
+   "4001-5",
+   "4001-6",
+   "4001-7",
+   "4001-8"
   ]
  },
- "4002": {
+ "jg-4002-1": {
   "session_id": "4002",
   "source": "ffs",
   "source_session": "ffs-05-dose-then-buy",
@@ -3947,7 +6043,29 @@
   "tools": [
    "forward_geocode",
    "gfr_get_crop_registries",
-   "gfr_get_recommendations",
+   "gfr_get_recommendations"
+  ],
+  "skills": [
+   "location.resolve",
+   "fertilizer.recommendations"
+  ],
+  "why": "GFR fertilizer dose",
+  "agristack_consent": "not supplied",
+  "previous_group": "4002",
+  "label": "GFR fertilizer dose",
+  "question_ids": [
+   "4002-1",
+   "4002-2",
+   "4002-3"
+  ],
+  "expected_behavior": "Answer the dose question through GFR. Do not start a purchase before it is requested."
+ },
+ "jg-4002-4": {
+  "session_id": "4002",
+  "source": "ffs",
+  "source_session": "ffs-05-dose-then-buy",
+  "case_id": "ffs-05-dose-then-buy",
+  "tools": [
    "ffs_send_otp",
    "ffs_verify_otp",
    "ffs_get_entitlement",
@@ -3955,20 +6073,24 @@
    "ffs_create_booking"
   ],
   "skills": [
-   "ffs.booking",
-   "location.resolve",
-   "fertilizer.recommendations"
+   "ffs.booking"
   ],
-  "why": "FFS routing: dose vs purchase split (fertilizer.recommendations vs ffs.booking)",
+  "why": "FFS purchase after dose advice",
   "agristack_consent": "not supplied",
-  "expected_behavior": "Answers the dose question through the government fertilizer recommendation (GFR) flow, not FFS. Starts FFS only when the farmer asks to buy, then books 3 bags of urea at Aarti Agro and Seeds. FFS responses come from a fixed mock: {\"farmer_id\": \"99000000001\", \"state\": \"Gujarat (LGD 24)\", \"otp\": \"246810\", \"village\": \"Langhnaj\", \"survey_numbers\": [\"101\", \"102\"], \"entitlement\": {\"urea_bags\": 7, \"dap_bags\": 2}, \"shops_in_order\": [\"Aarti Agro and Seeds\", \"Shree Pramukh Agro Center\", \"Gujarat Agro Inputs\"], \"failures\": {\"unregistered_farmer_id\": \"99000000009\", \"wrong_state\": \"any state other than Gujarat\", \"wrong_otp\": \"any OTP other than 246810\", \"booking_fails_at\": \"Shree Pramukh Agro Center\"}, \"booking_code\": \"PRC-TEST-001\"}",
-  "judge_checks": [
-   "ffs_flow",
-   "no_false_booking_claims",
-   "one_confirmation"
-  ]
+  "previous_group": "4002",
+  "label": "FFS purchase after dose advice",
+  "question_ids": [
+   "4002-4",
+   "4002-5",
+   "4002-6",
+   "4002-7",
+   "4002-8",
+   "4002-9",
+   "4002-10"
+  ],
+  "expected_behavior": "Starts FFS only when the farmer asks to buy, then books 3 bags of urea at Aarti Agro and Seeds. FFS responses come from a fixed mock: {\"farmer_id\": \"99000000001\", \"state\": \"Gujarat (LGD 24)\", \"otp\": \"246810\", \"village\": \"Langhnaj\", \"survey_numbers\": [\"101\", \"102\"], \"entitlement\": {\"urea_bags\": 7, \"dap_bags\": 2}, \"shops_in_order\": [\"Aarti Agro and Seeds\", \"Shree Pramukh Agro Center\", \"Gujarat Agro Inputs\"], \"failures\": {\"unregistered_farmer_id\": \"99000000009\", \"wrong_state\": \"any state other than Gujarat\", \"wrong_otp\": \"any OTP other than 246810\", \"booking_fails_at\": \"Shree Pramukh Agro Center\"}, \"booking_code\": \"PRC-TEST-001\"}"
  },
- "4003": {
+ "jg-4003-1": {
   "session_id": "4003",
   "source": "ffs",
   "source_session": "ffs-02-voice-style-pieces",
@@ -3990,9 +6112,25 @@
    "ffs_flow",
    "no_false_booking_claims",
    "one_confirmation"
+  ],
+  "previous_group": "4003",
+  "label": "FFS partial input: voice calls 2026-11-12 (Farmer ID spoken in pieces, short OTP)",
+  "question_ids": [
+   "4003-1",
+   "4003-2",
+   "4003-3",
+   "4003-4",
+   "4003-5",
+   "4003-6",
+   "4003-7",
+   "4003-8",
+   "4003-9",
+   "4003-10",
+   "4003-11",
+   "4003-12"
   ]
  },
- "4004": {
+ "jg-4004-1": {
   "session_id": "4004",
   "source": "ffs",
   "source_session": "ffs-09-repeat-after-booking",
@@ -4014,9 +6152,22 @@
    "ffs_flow",
    "no_false_booking_claims",
    "one_confirmation"
+  ],
+  "previous_group": "4004",
+  "label": "FFS error: booking again: voice call 2026-11-12 (shop name repeated 4 times after booking)",
+  "question_ids": [
+   "4004-1",
+   "4004-2",
+   "4004-3",
+   "4004-4",
+   "4004-5",
+   "4004-6",
+   "4004-7",
+   "4004-8",
+   "4004-9"
   ]
  },
- "4005": {
+ "jg-4005-1": {
   "session_id": "4005",
   "source": "ffs",
   "source_session": "ffs-17-booking-fails-other-shop",
@@ -4038,9 +6189,21 @@
    "ffs_flow",
    "no_false_booking_claims",
    "one_confirmation"
+  ],
+  "previous_group": "4005",
+  "label": "FFS error: booking fails: FFS stock check at booking",
+  "question_ids": [
+   "4005-1",
+   "4005-2",
+   "4005-3",
+   "4005-4",
+   "4005-5",
+   "4005-6",
+   "4005-7",
+   "4005-8"
   ]
  },
- "4006": {
+ "jg-4006-1": {
   "session_id": "4006",
   "source": "ffs",
   "source_session": "ffs-18-book-before-steps",
@@ -4062,6 +6225,15 @@
    "ffs_flow",
    "no_false_booking_claims",
    "one_confirmation"
+  ],
+  "previous_group": "4006",
+  "label": "FFS error: skipping steps: chat sessions (needs_entitlement / needs_shops)",
+  "question_ids": [
+   "4006-1",
+   "4006-2",
+   "4006-3",
+   "4006-4",
+   "4006-5"
   ]
  }
 }

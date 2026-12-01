@@ -9,6 +9,21 @@ from data_transformation.collate_all_models import collate
 
 
 class CollationTest(unittest.TestCase):
+    def test_judge_group_and_conversation_id_survive_csv_export(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            folder = root / 'models' / 'current'
+            folder.mkdir(parents=True)
+            (folder / 'evaluation.json').write_text(json.dumps([{'original': {
+                'session_id': 'jg-901-1', 'judge_group': 'jg-901-1', 'inference_session': '901'},
+                'metrics': [{'metric_name': 'accuracy', 'score': 4}]}]))
+            out = root / 'scores.csv'
+            collate(root / 'models', out)
+            with out.open(encoding='utf-8-sig') as stream:
+                row = next(csv.DictReader(stream))
+            self.assertEqual(row['judge_group'], 'jg-901-1')
+            self.assertEqual(row['inference_session'], '901')
+
     def test_batch_selection_and_missing_results(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

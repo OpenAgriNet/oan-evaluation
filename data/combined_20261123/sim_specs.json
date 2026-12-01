@@ -1194,17 +1194,16 @@
  "2192": {
   "user_messages": [
    "2192-1",
-   "2192-2"
+   "2192-2",
+   "2192-3"
   ],
-  "facts": {
-   "end_call": "yes"
-  },
+  "facts": {},
   "audit": {
    "test_inputs_folded": [],
-   "folded_answers": [
-    "2192-3"
+   "folded_answers": [],
+   "manual_fixes": [
+    "Send 2192-3 explicitly for the closing judge group."
    ],
-   "manual_fixes": [],
    "dropped_facts": []
   }
  },

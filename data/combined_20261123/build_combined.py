@@ -1,8 +1,8 @@
 """Combined, de-duplicated chat benchmark (2026-11-23): current long-session eval + full benchmark + mined failures.
 
 Inference runs the current eval's long conversations as they are (several original sessions chained into one
-24-turn chat); every other session runs on its own. Judging is per original session: the fixture's judge_group
-column names it, and groups.json gives its coverage tools, skills and (mined cases) reviewed expected behavior.
+24-turn chat); every other session runs on its own. judge_plan.py applies reviewed use-case boundaries.
+The fixture's judge_group identifies the scored turns; groups.json gives their tools, skills and expectations.
 
 Selection (selection.json, from select.py): the current eval first, then mined failures with deliberate replays
 collapsed, then full-benchmark sessions that are not already >= 50% present and do not exceed 2 sessions per
@@ -15,6 +15,8 @@ import json
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
+
+from judge_plan import review_groups
 
 HERE = Path(__file__).resolve().parent
 TRANSLATIONS = json.loads((HERE / 'translations.json').read_text()) if (HERE / 'translations.json').exists() else {}
@@ -259,6 +261,7 @@ def main():
         tools = groups[sid]['tools'] if tools is None else tools  # None: keep the unit's own expected tools
         groups[sid].update(tools=tools, skills=skills_for(tools) or ['schemes.information'], expected_behavior=note,
                            judge_checks=groups[sid].get('judge_checks', []) + ['scheme_routing'])
+    groups = review_groups(rows, groups, skills_for)
     # Checks.
     assert len({r['question_id'] for r in rows}) == len(rows)
     assert set(groups) == {r['judge_group'] for r in rows}

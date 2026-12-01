@@ -8,13 +8,13 @@
   "ffs": 52
  },
  "inference_sessions": 208,
- "judge_units": 263,
+ "judge_units": 303,
  "judge_units_by_source": {
-  "current-long": 60,
-  "current-short": 17,
-  "mined": 39,
-  "full": 141,
-  "ffs": 6
+  "current-long": 70,
+  "current-short": 28,
+  "mined": 48,
+  "full": 150,
+  "ffs": 7
  },
  "missing": {
   "english": 0,
@@ -103,16 +103,26 @@
   }
  ],
  "untooled_units": [
-  "901-closing",
-  "902-closing",
-  "903-closing",
-  "904-closing",
-  "905-closing",
-  "3035",
-  "2004",
-  "2165",
-  "2166",
-  "2167"
+  "jg-901-12",
+  "jg-901-24",
+  "jg-902-12",
+  "jg-902-24",
+  "jg-903-12",
+  "jg-903-24",
+  "jg-904-12",
+  "jg-904-24",
+  "jg-905-12",
+  "jg-905-24",
+  "jg-1009-1",
+  "jg-3035-1",
+  "jg-2004-1",
+  "jg-2165-1",
+  "jg-2166-1",
+  "jg-2167-1",
+  "jg-2170-4",
+  "jg-2188-3",
+  "jg-2191-2",
+  "jg-2192-3"
  ],
  "dropped": [
   [

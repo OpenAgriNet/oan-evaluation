@@ -168,9 +168,17 @@ def main():
                     assert snapshot.read_bytes() == fixture.read_bytes(), 'Do not overwrite a different fixture'
                 else:
                     shutil.copyfile(fixture, snapshot)
+                groups = data / 'groups.json'
+                if groups.exists():
+                    group_snapshot = directory / 'groups.json'
+                    if group_snapshot.exists():
+                        assert group_snapshot.read_bytes() == groups.read_bytes(), 'Judge groups changed; use a new label'
+                    else:
+                        shutil.copyfile(groups, group_snapshot)
                 sources = [args.fixture_assets_dir/p for p in ['mock_config.json', 'common_registry.json', 'catalog.json']]
                 sources += [data/'models.yaml', Path(__file__), ROOT/'inference/run_simulated_scenario.py']
                 sources += [specs] if specs.exists() else []
+                sources += [groups] if groups.exists() else []
                 sources += list((ROOT/'mock_server/beckn_search_proxy').glob('*.py'))
                 sources += list((ROOT/'mock_server/capability_aux').glob('*.py'))
                 (directory/'source_hashes.json').write_text(json.dumps({

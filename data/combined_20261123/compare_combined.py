@@ -20,6 +20,10 @@ SOURCES = ['current-long', 'current-short', 'mined', 'full', 'ffs']
 def main():
     prefix, languages = sys.argv[1], sys.argv[2:]
     groups = json.loads((HERE / 'groups.json').read_text())
+    # Historical scores retain the old group IDs and boundaries; only their source bucket is reused here.
+    for group in list(groups.values()):
+        if group.get('previous_group'):
+            groups.setdefault(group['previous_group'], group)
     out = {}
     for language in languages:
         scores = {}

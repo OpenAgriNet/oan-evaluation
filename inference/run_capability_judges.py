@@ -57,10 +57,17 @@ def main():
         name = f'{args.prefix}_{repo}_{variant}_{language}'
         folder = ROOT/'data/models'/name
         if not (folder/'data.json').exists():
+            transform_env = dict(os.environ)
+            group_snapshot = summary.parent / 'groups.json'
+            if group_snapshot.exists():
+                configured = os.environ.get('JUDGE_GROUPS')
+                if configured and Path(configured).read_bytes() != group_snapshot.read_bytes():
+                    raise ValueError('JUDGE_GROUPS differs from this run\'s snapshot; use the matching groups file')
+                transform_env['JUDGE_GROUPS'] = str(group_snapshot)
             subprocess.run([sys.executable,'data_transformation/transform_capability_sessions.py',
                 '--run-dir',str(summary.parent),'--english-reference-dir',
                 os.environ.get('BENCHMARK_ENGLISH_REFERENCE', str(run_dir/repo/'before/english')),
-                '--fixture',str(summary.parent/'fixture.csv'),'--model-name',name],cwd=ROOT,check=True)
+                '--fixture',str(summary.parent/'fixture.csv'),'--model-name',name],cwd=ROOT,env=transform_env,check=True)
         rows = json.loads((folder/'data.json').read_text())
         expected_metrics = 10 if repo=='voice' else 9
         result = folder/'evaluation.json'

@@ -1,8 +1,34 @@
 # oan-evaluation
 
-The current BharatVistaar benchmark package is documented in
-[docs/bv-dev-v0.md](docs/bv-dev-v0.md): 527 questions, 263 judge units, 13 languages,
-simulated farmers, per-unit judging, and local mocks including standalone FFS.
+## Start here: the combined 527-question benchmark
+
+**[Inference and judging guide](data/combined_20261123/README.md)** — commands,
+configuration, output files and the distinction between a conversation and a judge group.
+
+The combined fixture has **527 question rows, 208 conversations, 13 languages and
+303 use-case judge groups**. It combines general questions, short workflows, long
+topic-switching conversations, production failures and FFS purchases.
+
+| File | Purpose |
+|---|---|
+| [text.csv](data/combined_20261123/text.csv) | Questions; `session_id` keeps bot history together, `judge_group` chooses the scoring unit |
+| [groups.json](data/combined_20261123/groups.json) | Group membership, labels, expected tools and reviewed behavior |
+| [sim_specs.json](data/combined_20261123/sim_specs.json) | Planned farmer requests and facts for generated replies |
+| [Judge-group audit](data/combined_20261123/JUDGE_GROUP_AUDIT.md) | Findings across all sessions and remaining limitations |
+
+For this suite use `run_capability_comparison.py` → `transform_capability_sessions.py`
+→ `run_capability_judges.py`. The five long conversations retain shared history,
+but mandi, weather, status and grievance requests receive separate scores.
+
+The November 24 results used **263** groups. Those results are historical and have
+not been rescored. For installation, mocks and paired runs, see the
+[branch setup guide](docs/bv-dev-v0.md).
+
+## Legacy whole-conversation workflow
+
+The instructions below describe older datasets whose entire `session_id` is the
+scoring unit. **`transform_per_lang_csv.py` and `scripts/run_batch_eval.sh` ignore
+`judge_group`; do not use them for use-case scores from the combined benchmark.**
 
 Judge-scored evaluation for OAN chat models. This README covers the scenario-based
 workflow: generate real multi-turn conversations against a live bot, score them, and
@@ -39,15 +65,15 @@ running bot and writes answers + latency to a CSV.
 ```bash
 cd inference && cp .env.example .env   # TOKEN + BASE_URL for the bot under test
 SCENARIO_INPUT_CSV=per_lang_csvs/english.csv \
-SCENARIO_OUTPUT_CSV=output/sequential_scenario/english_<model_name>.csv \
+SCENARIO_OUTPUT_CSV=output/sequential_scenario/english_my_model.csv \
 python3 run_sequential_scenario.py
 ```
 
 (`output/` is gitignored — every inference script writes there by default, see
 `inference/README.md`.)
 
-To test multiple models, run this once per model with a different `BASE_URL` (or
-`SCENARIO_GEMMA_BASE_URL`/checkpoint) and a distinct `SCENARIO_OUTPUT_CSV` per run —
+To test multiple bots, run this once per bot with a different `BASE_URL`
+and a distinct `SCENARIO_OUTPUT_CSV` per run —
 each becomes its own row in the comparison at step 5. Nothing here is destructive;
 re-running for a new model never touches another model's CSV.
 
@@ -59,8 +85,8 @@ turns one model's scenario CSV into the `data.json` shape the evaluator expects
 
 ```bash
 python -m data_transformation.transform_per_lang_csv \
-    --csv inference/output/sequential_scenario/english_<model_name>.csv \
-    --model-name <model_name> \
+    --csv inference/output/sequential_scenario/english_my_model.csv \
+    --model-name my_model \
     --out-dir data/models
 ```
 
@@ -70,9 +96,9 @@ python -m data_transformation.transform_per_lang_csv \
 `data/models/<model_name>/data.json` and writes `evaluation.json` next to it.
 
 ```bash
-SCENARIO_JUDGE_VLLM_BASE_URL=http://<host>:<port>/v1 \
-SCENARIO_JUDGE_VLLM_MODEL=<model-served-there> \
-python orchestrate_eval.py --config config.pipeline_config_scenario --model-name <model_name>
+SCENARIO_JUDGE_VLLM_BASE_URL="http://<test-host>:<test-port>/v1" \
+SCENARIO_JUDGE_VLLM_MODEL="<model-served-there>" \
+python orchestrate_eval.py --config config.pipeline_config_scenario --model-name my_model
 ```
 
 No default endpoint is baked in on purpose — this box's vLLM containers include shared
@@ -107,7 +133,7 @@ all of them in one go, use
 3–5 by hand for each one:
 
 ```bash
-bash scripts/run_batch_eval.sh <csv_dir>
+bash scripts/run_batch_eval.sh path/to/csv_dir
 ```
 
 This runs steps 3, 4, and 5 for every CSV in `<csv_dir>`, then step 5's collation once

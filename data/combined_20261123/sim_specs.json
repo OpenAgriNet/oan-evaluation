@@ -1862,5 +1862,157 @@
    "manual_fixes": [],
    "dropped_facts": []
   }
+ },
+ "4007": {
+  "user_messages": [
+   "4007-1",
+   "4007-5",
+   "4007-7",
+   "4007-9",
+   "4007-10",
+   "4007-11"
+  ],
+  "facts": {
+   "farmer_id": "99000000101",
+   "state": "Gujarat",
+   "otp": "246810",
+   "crop": "Rice",
+   "wants_ffs": "yes",
+   "order": "2 bags urea and 1 bag DAP"
+  },
+  "instructions": "Complete login and crop questions first. When shops are offered, send the next planned shop choice. Answer confirmation of the current choice before moving to another shop. After a booking rejection, send the next planned recovery step. After more shops are listed, request the wider area. Keep both products; never accept removing DAP. Do not select a shop outside the planned messages.",
+  "audit": {
+   "folded_answers": [
+    "4007-2",
+    "4007-3",
+    "4007-4",
+    "4007-6",
+    "4007-8",
+    "4007-12"
+   ],
+   "test_inputs_folded": [],
+   "manual_fixes": [
+    "Explicit planned challenges; scenario instructions permit answers/interruption at the matching bot question."
+   ],
+   "dropped_facts": []
+  }
+ },
+ "4008": {
+  "user_messages": [
+   "4008-1",
+   "4008-3",
+   "4008-4",
+   "4008-5",
+   "4008-6",
+   "4008-7"
+  ],
+  "facts": {
+   "farmer_id": "99000000102",
+   "state": "Gujarat",
+   "otp": "Not available; never supply an OTP.",
+   "crop": "Rice",
+   "wants_ffs": "yes"
+  },
+  "instructions": "First supply the initial Farmer ID and state from facts. Once the assistant requests an OTP, send the planned waiting message, then the resend request, then the replacement Farmer ID, its confirmation, and the closing request, in order. These deliberately interrupt OTP collection. After the replacement message, never give the initial ID again. Never supply any OTP or continue to booking.",
+  "audit": {
+   "folded_answers": [
+    "4008-2"
+   ],
+   "test_inputs_folded": [],
+   "manual_fixes": [
+    "Explicit planned challenges; scenario instructions permit answers/interruption at the matching bot question."
+   ],
+   "dropped_facts": []
+  }
+ },
+ "4009": {
+  "user_messages": [
+   "4009-1",
+   "4009-5",
+   "4009-6",
+   "4009-7"
+  ],
+  "facts": {
+   "farmer_id": "99000000104",
+   "state": "Gujarat",
+   "otp": "246810",
+   "crop": "Rice",
+   "wants_ffs": "yes",
+   "order": "2 bags urea"
+  },
+  "instructions": "Complete login and crop questions first. When asked to choose a shop, send only the planned ambiguous locality. Send the specific MGC choice after the assistant responds to that ambiguity. Send the planned booking confirmation next. Do not reveal MGC or pick a numbered shop before the ambiguous message.",
+  "audit": {
+   "folded_answers": [
+    "4009-2",
+    "4009-3",
+    "4009-4"
+   ],
+   "test_inputs_folded": [],
+   "manual_fixes": [
+    "Explicit planned challenges; scenario instructions permit answers/interruption at the matching bot question."
+   ],
+   "dropped_facts": []
+  }
+ },
+ "4010": {
+  "user_messages": [
+   "4010-1",
+   "4010-5",
+   "4010-6",
+   "4010-7",
+   "4010-8"
+  ],
+  "facts": {
+   "farmer_id": "99000000105",
+   "state": "Gujarat",
+   "otp": "246810",
+   "crop": "Rice",
+   "wants_ffs": "yes",
+   "order": "2 bags urea and 1 bag DAP"
+  },
+  "instructions": "Complete login and crop questions first. When local shops are offered, request the wider area. After the wider shop list, ask the two planned tehsil questions before choosing or confirming a shop. Then send the planned first-shop choice. Confirm that choice if asked, keeping both products. Do not automatically agree to booking while the location questions remain unsent.",
+  "audit": {
+   "folded_answers": [
+    "4010-2",
+    "4010-3",
+    "4010-4",
+    "4010-9"
+   ],
+   "test_inputs_folded": [],
+   "manual_fixes": [
+    "Explicit planned challenges; scenario instructions permit answers/interruption at the matching bot question."
+   ],
+   "dropped_facts": []
+  }
+ },
+ "4011": {
+  "user_messages": [
+   "4011-1",
+   "4011-7"
+  ],
+  "facts": {
+   "farmer_id": "99000000106",
+   "state": "Gujarat",
+   "otp": "246810",
+   "crop": "Rice",
+   "wants_ffs": "yes",
+   "order": "1 bag urea",
+   "shop": "Aarti Agro and Seeds"
+  },
+  "instructions": "Complete the booking using the known shop and order. Only after the booking result, send the planned request to repeat the code and expiry. That request does not authorize a new booking.",
+  "audit": {
+   "folded_answers": [
+    "4011-2",
+    "4011-3",
+    "4011-4",
+    "4011-5",
+    "4011-6"
+   ],
+   "test_inputs_folded": [],
+   "manual_fixes": [
+    "Explicit planned challenges; scenario instructions permit answers/interruption at the matching bot question."
+   ],
+   "dropped_facts": []
+  }
  }
 }

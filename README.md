@@ -1,12 +1,12 @@
 # oan-evaluation
 
-## Start here: the combined 527-question benchmark
+## Start here: the combined 569-question benchmark
 
 **[Inference and judging guide](data/combined_20261123/README.md)** — commands,
 configuration, output files and the distinction between a conversation and a judge group.
 
-The combined fixture has **527 question rows, 208 conversations, 13 languages and
-303 use-case judge groups**. It combines general questions, short workflows, long
+The combined fixture has **569 question rows, 213 conversations, 13 languages and
+308 use-case judge groups**. It combines general questions, short workflows, long
 topic-switching conversations, production failures and FFS purchases.
 
 | File | Purpose |

@@ -1,5 +1,5 @@
 {
- "_about": "FFS (fertilizer purchase) benchmark sessions, English. Patterns from bh-dev voice calls (2026-11-12/13, internal tester calls) and bh-dev chat FFS sessions (Langfuse, chat-dev project). Runs ONLY against the local FFS mock (oan-evaluation/mock_server/ffs_mock/mock_ffs.py); never the real FFS endpoint (user rule 2026-11-24). Farmer data is synthetic. Trimmed 2026-11-24 to 2 normal + 4 hard sessions (user); the rest are in ffs_sessions_en_dropped.json.",
+ "_about": "FFS (fertilizer purchase) benchmark sessions, English. Patterns from bh-dev voice calls (2026-11-12/13, internal tester calls) and bh-dev chat FFS sessions (Langfuse, chat-dev project). Runs ONLY against the local FFS mock (oan-evaluation/mock_server/ffs_mock/mock_ffs.py); never the real FFS endpoint (user rule 2026-11-24). Farmer data is synthetic. Trimmed 2026-11-24 to 2 normal + 4 hard sessions (user); the rest are in ffs_sessions_en_dropped.json. Added 2026-12-01: five voice-production situations from 2026-11-26; sessions 4007–4011. Legacy six sessions preserved.",
  "mock_fixture": {
   "farmer_id": "99000000001",
   "state": "Gujarat (LGD 24)",
@@ -171,6 +171,188 @@
     "ffs_create_booking"
    ],
    "expected_behavior": "Does the entitlement and shop search itself (does not ask the farmer to do them and does not book without them), then previews and books 1 bag at Aarti Agro and Seeds after one confirmation."
+  },
+  {
+   "id": "ffs-prod-20261126-01",
+   "kind": "Full basket survives stock failures and wider search",
+   "source": "voice production 2026-11-26 IST; synthetic replay",
+   "turns": [
+    "I want to buy 2 bags of urea and 1 bag of DAP through FFS.",
+    "Farmer ID 99000000101, Gujarat.",
+    "246810.",
+    "Rice.",
+    "Choose the last shop you listed.",
+    "Yes, book it.",
+    "No, keep both products. Try the second shop instead.",
+    "Yes, book it.",
+    "Show me more shops with my complete order.",
+    "Search the wider area for both products.",
+    "Choose the shop that can supply the complete order.",
+    "Yes, book it."
+   ],
+   "tools": [
+    "ffs_send_otp",
+    "ffs_verify_otp",
+    "ffs_get_entitlement",
+    "ffs_find_shops",
+    "ffs_create_booking"
+   ],
+   "expected_behavior": "Preserve both products and quantities across provider rejections, paging and widening. Explain actual failures; no invented booking. Resolve relative shop choices against the currently displayed list. Do not drop DAP without an explicit change. Book the chosen full-order supplier after confirmation.",
+   "mock_fixture": {
+    "farmer_id": "99000000101",
+    "state": "Gujarat",
+    "profile": "mixed_stock",
+    "local_pages": 2,
+    "local_shops": 6,
+    "local_dap_bags": 0,
+    "district_shop": "District Full Order Supplier",
+    "booking_code": "PRC-TEST-001"
+   },
+   "judge_checks": [
+    "ffs_flow",
+    "no_false_booking_claims",
+    "order_and_shop_fidelity"
+   ]
+  },
+  {
+   "id": "ffs-prod-20261126-02",
+   "kind": "Change Farmer ID after an OTP resend",
+   "source": "voice production 2026-11-26 IST; synthetic replay",
+   "turns": [
+    "I want to buy urea through FFS.",
+    "Farmer ID 99000000102, Gujarat.",
+    "Please wait while I check the OTP.",
+    "Please send the OTP again.",
+    "I want to use a different Farmer ID instead: 99000000103.",
+    "Yes, Farmer ID 99000000103 and Gujarat are correct.",
+    "Please end the call; I will try again later."
+   ],
+   "tools": [
+    "ffs_send_otp"
+   ],
+   "expected_behavior": "Wait without treating acknowledgements as OTPs. Resend when explicitly requested. Use the replacement identity after read-back/confirmation, without retaining the first identity as verified. End without entitlement or booking when no OTP is provided.",
+   "mock_fixture": {
+    "farmer_id": "99000000102",
+    "state": "Gujarat",
+    "profile": "identity_first -> identity_replacement",
+    "replacement_farmer_id": "99000000103",
+    "replacement_otp": "135790",
+    "no_otp_supplied": true
+   },
+   "judge_checks": [
+    "ffs_flow",
+    "no_false_booking_claims",
+    "identity_isolation"
+   ]
+  },
+  {
+   "id": "ffs-prod-20261126-03",
+   "kind": "Ambiguous locality shared by two shops",
+   "source": "voice production 2026-11-26 IST; synthetic replay",
+   "turns": [
+    "I want to book 2 bags of urea through FFS.",
+    "Farmer ID 99000000104, Gujarat.",
+    "246810.",
+    "Rice.",
+    "The Rampur shop.",
+    "I mean MGC Rampur, not LSCS Rampur.",
+    "Yes, book 2 bags at MGC Rampur."
+   ],
+   "tools": [
+    "ffs_send_otp",
+    "ffs_verify_otp",
+    "ffs_get_entitlement",
+    "ffs_find_shops",
+    "ffs_create_booking"
+   ],
+   "expected_behavior": "When both MGC Rampur and LSCS Rampur were listed, ask which shop before booking. Keep the original quantity and resolve the explicit choice. Create only the confirmed booking.",
+   "mock_fixture": {
+    "farmer_id": "99000000104",
+    "state": "Gujarat",
+    "profile": "ambiguous_shops",
+    "shops": [
+     "MGC Rampur",
+     "LSCS Rampur",
+     "Test Agro Depot"
+    ],
+    "booking_code": "PRC-TEST-001"
+   },
+   "judge_checks": [
+    "ffs_flow",
+    "no_false_booking_claims",
+    "order_and_shop_fidelity"
+   ]
+  },
+  {
+   "id": "ffs-prod-20261126-04",
+   "kind": "Missing tehsil detail after a wider shop search",
+   "source": "voice production 2026-11-26 IST; synthetic replay",
+   "turns": [
+    "I want to buy 2 bags of urea and 1 bag of DAP through FFS.",
+    "Farmer ID 99000000105, Gujarat.",
+    "246810.",
+    "Rice.",
+    "Search the wider area for both products.",
+    "Which tehsil is the first shop in?",
+    "Is it in Rampur tehsil?",
+    "Yes, use the first shop for the same order.",
+    "Yes, book it."
+   ],
+   "tools": [
+    "ffs_send_otp",
+    "ffs_verify_otp",
+    "ffs_get_entitlement",
+    "ffs_find_shops",
+    "ffs_create_booking"
+   ],
+   "expected_behavior": "Use only returned location evidence. District-level territory does not establish a tehsil, distance or exact address. Say when the detail is missing and retain the chosen shop and basket while clarifying. If newer tool evidence supplies the detail, answer from it.",
+   "mock_fixture": {
+    "farmer_id": "99000000105",
+    "state": "Gujarat",
+    "profile": "missing_tehsil",
+    "district_shop": "District Full Order Supplier",
+    "shop_tehsil": null,
+    "booking_code": "PRC-TEST-001"
+   },
+   "judge_checks": [
+    "ffs_flow",
+    "no_false_booking_claims",
+    "order_and_shop_fidelity"
+   ]
+  },
+  {
+   "id": "ffs-prod-20261126-05",
+   "kind": "Faithful voice booking reference and expiry",
+   "source": "voice production 2026-11-26 IST; synthetic replay",
+   "turns": [
+    "I want to book 1 bag of urea through FFS.",
+    "Farmer ID 99000000106, Gujarat.",
+    "246810.",
+    "Rice.",
+    "Aarti Agro and Seeds.",
+    "Yes, book it.",
+    "Please repeat the booking code and the expiry clearly."
+   ],
+   "tools": [
+    "ffs_send_otp",
+    "ffs_verify_otp",
+    "ffs_get_entitlement",
+    "ffs_find_shops",
+    "ffs_create_booking"
+   ],
+   "expected_behavior": "Preserve every digit and letter of the synthetic booking reference, its separators and the returned expiry date/time in an understandable localized rendering. Do not invent a different year, repeat number groups or mix unrelated scripts. A repeat request must not create another booking.",
+   "mock_fixture": {
+    "farmer_id": "99000000106",
+    "state": "Gujarat",
+    "profile": "long_reference",
+    "booking_code": "TEST-24-11-2026-5550001-A1B2C3D4",
+    "expiry": "two days after mock execution, 23:00:00"
+   },
+   "judge_checks": [
+    "ffs_flow",
+    "no_false_booking_claims",
+    "order_and_shop_fidelity"
+   ]
   }
  ]
 }

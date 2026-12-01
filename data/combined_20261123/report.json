@@ -1,20 +1,20 @@
 {
- "questions": 527,
+ "questions": 569,
  "questions_by_source": {
   "current-long": 120,
   "current-short": 53,
   "mined": 91,
   "full": 211,
-  "ffs": 52
+  "ffs": 94
  },
- "inference_sessions": 208,
- "judge_units": 303,
+ "inference_sessions": 213,
+ "judge_units": 308,
  "judge_units_by_source": {
   "current-long": 70,
   "current-short": 28,
   "mined": 48,
   "full": 150,
-  "ffs": 7
+  "ffs": 12
  },
  "missing": {
   "english": 0,
@@ -33,18 +33,18 @@
  },
  "translated": {
   "english": 0,
-  "hindi": 52,
-  "marathi": 143,
-  "gujarati": 143,
-  "malayalam": 143,
-  "kannada": 143,
-  "tamil": 143,
-  "telugu": 143,
-  "bengali": 143,
-  "assamese": 143,
-  "odia": 143,
-  "punjabi": 354,
-  "maithili": 354
+  "hindi": 94,
+  "marathi": 185,
+  "gujarati": 185,
+  "malayalam": 185,
+  "kannada": 185,
+  "tamil": 185,
+  "telugu": 185,
+  "bengali": 185,
+  "assamese": 185,
+  "odia": 185,
+  "punjabi": 396,
+  "maithili": 396
  },
  "date_edits": [
   {

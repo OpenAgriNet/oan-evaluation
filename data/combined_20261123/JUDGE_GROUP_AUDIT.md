@@ -1,5 +1,9 @@
 # Judge-group audit — 30 November 2026
 
+**December 1 update:** five FFS scenarios add 42 rows and five groups. The current
+fixture has 569 rows, 213 sessions and 308 groups. The audit below describes the
+original 527-row revision; new cases are in [the FFS guide](FFS_VOICE_PROD_20261126.md).
+
 Reviewed all **527 English fixture rows, 208 inference sessions and 263 original
 judge groups**, including the 84 farmer profiles and group tool/skill metadata.
 The revised fixture has **303 use-case groups**. All question text, translations,
@@ -97,3 +101,6 @@ in [judge_plan.py](judge_plan.py); no new keyword-based grouping is performed.
 - This audit reviewed grouping and metadata against the supplied questions. It did
   not revalidate every policy fact against current official sources, manually
   assess all translations, or replay voice audio/caller timing.
+
+Thursday's FFS cases were added on December 1; see
+[FFS_VOICE_PROD_20261126.md](FFS_VOICE_PROD_20261126.md).

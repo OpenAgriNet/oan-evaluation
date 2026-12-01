@@ -17,9 +17,9 @@ class JudgePlanTests(unittest.TestCase):
         cls.specs = json.loads((HERE / 'sim_specs.json').read_text())
 
     def test_complete_partition_and_stable_neutral_ids(self):
-        self.assertEqual(len(self.rows), 527)
-        self.assertEqual(len({r['session_id'] for r in self.rows}), 208)
-        self.assertEqual(len(self.groups), 303)
+        self.assertEqual(len(self.rows), 569)
+        self.assertEqual(len({r['session_id'] for r in self.rows}), 213)
+        self.assertEqual(len(self.groups), 308)
         self.assertEqual(set(self.groups), {r['judge_group'] for r in self.rows})
         for gid, group in self.groups.items():
             rows = [r for r in self.rows if r['judge_group'] == gid]
@@ -47,6 +47,24 @@ class JudgePlanTests(unittest.TestCase):
             for stale in ('28.57', '5,800', '31 Oct', '4 Nov 2026'):
                 self.assertNotIn(stale, note)
 
+    def test_new_ffs_cases_have_translations_and_ordered_challenges(self):
+        import re
+        new = [r for r in self.rows if r['session_id'] in {str(n) for n in range(4007, 4012)}]
+        self.assertEqual(len(new), 42)
+        for row in new:
+            for key, value in row.items():
+                if key.startswith('question_') and key != 'question_id':
+                    self.assertTrue(value.strip(), (row['question_id'], key))
+                    self.assertEqual([int(n) for n in re.findall(r'\d+', value)],
+                                     [int(n) for n in re.findall(r'\d+', row['question_english'])])
+        for sid in map(str, range(4007, 4012)):
+            profile = self.specs[sid]
+            self.assertTrue(profile['instructions'])
+            self.assertEqual(profile['user_messages'], sorted(profile['user_messages'], key=lambda q: int(q.rsplit('-', 1)[1])))
+            self.assertEqual(set(self.groups['jg-' + sid + '-1']['question_ids']),
+                             set(profile['user_messages']) | set(profile['audit']['folded_answers']))
+        self.assertEqual(self.groups['jg-4008-1']['tools'], ['ffs_send_otp'])
+        self.assertNotRegex(self.specs['4008']['facts']['otp'], r'\d{6}')
 
 
 if __name__ == '__main__':

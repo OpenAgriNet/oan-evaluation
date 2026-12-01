@@ -255,8 +255,8 @@ def main():
                                 tools=s['tools'], skills=list(dict.fromkeys(['ffs.booking'] + skills_for(s['tools']))),
                                 why=f"FFS {s['kind']}: {s['source']}", agristack_consent='not supplied',
                                 expected_behavior=s['expected_behavior'] + ' FFS responses come from a fixed mock: '
-                                + json.dumps(ffs_spec['mock_fixture']),
-                                judge_checks=['ffs_flow', 'no_false_booking_claims', 'one_confirmation'])
+                                + json.dumps(s.get('mock_fixture', ffs_spec['mock_fixture'])),
+                                judge_checks=s.get('judge_checks', ['ffs_flow', 'no_false_booking_claims', 'one_confirmation']))
     for sid, (tools, note) in UNIT_NOTES.items():
         tools = groups[sid]['tools'] if tools is None else tools  # None: keep the unit's own expected tools
         groups[sid].update(tools=tools, skills=skills_for(tools) or ['schemes.information'], expected_behavior=note,

@@ -439,11 +439,16 @@ def render_facts(facts, progress):
     return "\n".join(lines) or "(none)"
 
 
-async def decide_farmer_turn(language, facts, progress, next_message, history):
+async def decide_farmer_turn(language, facts, progress, next_message, history, instructions=''):
     from datetime import datetime, timedelta, timezone
     today = datetime.now(timezone(timedelta(hours=5, minutes=30))).strftime('%A, %d %B %Y')
     system = FARMER_SYSTEM.format(language=language, today=today, facts=render_facts(facts, progress),
                                   next_message=next_message or "(none: you have sent all your messages)")
+    if instructions:
+        system += ('\n\nSCENARIO PLAN: ' + instructions +
+                   '\nFor these deliberate test steps, action "next" may send the next planned message '
+                   'even when it answers or interrupts the assistant\'s question. Follow the plan\'s timing; '
+                   'do not generate a competing answer or reveal a later planned choice early.')
     response = await litellm.acompletion(
         model=GEMMA_MODEL, api_base=GEMMA_BASE_URL, api_key="dummy", temperature=0, max_tokens=250,
         messages=[{"role": "system", "content": system}] + history[-8:])
@@ -499,7 +504,9 @@ async def run_goal_session(session_id, sorted_rows, *, bot_agent, language, sem)
             current = pending.pop(0)
             await ask(text(current), by_id[current], current, "planned")
             while len(turns) < budget:
-                d = await decide_farmer_turn(language, facts, progress, text(pending[0]) if pending else "", history)
+                decision_args = (language, facts, progress, text(pending[0]) if pending else "", history)
+                d = await decide_farmer_turn(*decision_args, **({"instructions": spec["instructions"]}
+                                                               if spec.get("instructions") else {}))
                 if d["action"] == "answer" and replies < MAX_WRITTEN_REPLIES_PER_MESSAGE:
                     replies += 1
                     for key in d["used"]:

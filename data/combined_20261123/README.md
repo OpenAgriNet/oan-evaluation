@@ -1,7 +1,8 @@
-# Combined 527-question benchmark
+# Combined 569-question benchmark
 
-**527 question rows, 208 conversations, 13 languages, 303 use-case judge groups.**
-The November 30 revision separates use-case scores, keeping all questions unchanged. Historical
+**569 question rows, 213 conversations, 13 languages, 308 use-case judge groups.**
+The original 527 questions remain intact. The November 30 revision separated
+use-case scores; December 1 adds 42 rows in five FFS conversations. Historical
 `runs6` / `cb6` results used 263 groups and have not been rescored.
 
 For installation, mock startup and the paired-run controller, see the
@@ -15,15 +16,16 @@ For installation, mock startup and the paired-run controller, see the
 | `current-short` | 53 | 17 | Focused capabilities, consent and interruptions |
 | `mined` | 91 | 39 | Cases derived from production failures |
 | `full` | 211 | 141 | Original benchmark sessions after removing overlap |
-| `ffs` | 52 | 6 | Normal and difficult FFS purchase flows |
+| `ffs` | 94 | 11 | Normal and difficult FFS purchase flows |
 
-There are 124 single-row and 84 multi-row conversations. There is no difficulty column.
+There are 124 single-row and 89 multi-row conversations. There is no difficulty column.
 
 - [text.csv](text.csv): column A `session_id`; E `judge_group`; F `source`; I `question_english`.
 - [groups.json](groups.json): each group's question IDs, readable label, tools, skills and expected behavior.
-- [sim_specs.json](sim_specs.json): simulated-farmer profiles for the 84 multi-row conversations.
+- [sim_specs.json](sim_specs.json): simulated-farmer profiles for the 89 multi-row conversations.
 - [report.json](report.json): counts and provenance.
 - [Audit findings](JUDGE_GROUP_AUDIT.md) and [every group's review](judge_group_review.csv).
+- [New voice-derived FFS scenarios](FFS_VOICE_PROD_20261126.md): sessions `4007`–`4011`, mock profiles and expected behavior.
 
 ## Conversation IDs and judge IDs
 
@@ -68,7 +70,7 @@ Use `--goal-driven`: `user_messages` are sent verbatim, in order; `facts` supply
 answers when the bot asks for details. A generated reply such as `901-8.r1` stays
 with the request `901-8`, hence group `jg-901-8`.
 
-The 527 fixture rows are not a required API-call count. Prepared answer rows become
+The 569 fixture rows are not a required API-call count. Prepared answer rows become
 facts and generated clarification turns are added. Single-row conversations send
 one question without simulated follow-ups. `--fixed-questions` is a separate,
 literal-replay experiment. Inspect actual turns and errors, not just row count.
@@ -222,7 +224,7 @@ suite:** they collapse whole conversations and ignore `judge_group`.
 ```
 
 Join `judge_group` to `groups.json`; use `inference_session` to find the conversation.
-Do not pool old 263-group and new 303-group averages as if their scoring units were
+Do not pool old 263-group and new 308-group averages as if their scoring units were
 identical. `previous_group` records the old mapping; an old combined score cannot
 be copied to each new child group.
 
@@ -254,8 +256,13 @@ they are not needed to run the existing fixture.
 ```bash
 "$EVAL_PY" data/combined_20261123/build_combined.py
 "$EVAL_PY" data/combined_20261123/test_judge_plan.py
-"$EVAL_PY" -m unittest data_transformation.test_capability_sessions data_transformation.test_collate_all_models
+"$EVAL_PY" -m unittest data_transformation.test_capability_sessions data_transformation.test_collate_all_models inference.test_ffs_scenarios mock_server.ffs_mock.test_mock_ffs
 ```
+
+New FFS profiles have an optional `instructions` field: it tells the farmer when
+to send a planned shop choice or OTP interruption, even while the bot awaits a
+reply. Existing profiles retain their original behavior. Inspect actual turns to
+confirm the challenge happened; this does not reproduce partial-speech timing.
 
 New requests need a stable `question_id`, group membership and a farmer profile
 that actually sends them. Keep archived run snapshots and judgments unchanged.

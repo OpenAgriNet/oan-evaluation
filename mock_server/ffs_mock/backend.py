@@ -7,12 +7,22 @@ from copy import deepcopy
 import json
 import re
 import time
-from Crypto.Cipher import AES
-from Crypto.Util.Padding import unpad
+from cryptography.hazmat.primitives import padding
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 import httpx
 
 KEY, IV = "K" * 32, "I" * 16  # fixture-only AES values
 USER_PATH = "/ufa-user-service/ufa-user/v1/api"
+
+def decode_body(request):
+    raw = request.content
+    if request.url.path.startswith(USER_PATH):
+        decryptor = Cipher(algorithms.AES(KEY.encode()), modes.CBC(IV.encode())).decryptor()
+        padded = decryptor.update(base64.b64decode(raw)) + decryptor.finalize()
+        unpadder = padding.PKCS7(128).unpadder()
+        raw = unpadder.update(padded) + unpadder.finalize()
+    return json.loads(raw) if raw else None
+
 
 def validate_booking_payload(body):
     # Contract from the supplied Bruno v2 collection, not a permissive success stub.
@@ -69,9 +79,7 @@ class Backend:
 
     async def respond(self, request):
         path = request.url.path
-        body = json.loads(request.content) if request.content and not path.startswith(USER_PATH) else None
-        if path.startswith(USER_PATH):
-            body = json.loads(unpad(AES.new(KEY.encode(), AES.MODE_CBC, IV.encode()).decrypt(base64.b64decode(request.content)), 16))
+        body = decode_body(request)
         self.calls.append((path, deepcopy(body)))
         self.request_headers.append(dict(request.headers))
         if self.fail_path and path.endswith(self.fail_path) and not self.failed and not self.fail_after_write:

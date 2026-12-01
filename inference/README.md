@@ -1,6 +1,6 @@
 # Inference
 
-For the 527-question suite, use the **[combined benchmark guide](../data/combined_20261123/README.md)**.
+For the 569-question suite, use the **[combined benchmark guide](../data/combined_20261123/README.md)**.
 It documents the current commands, required files, evidence export and judging.
 
 `run_capability_comparison.py` calls `run_simulated_scenario.py --goal-driven` and
